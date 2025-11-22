@@ -1,0 +1,20 @@
+{
+  "item": {
+    "employeeId": 0,
+    "employeeCode": "employeeCode",
+    "employeeName": "employeeName",
+    "bu2Name": "bu2Name",
+    "bu3Name": "bu3Name",
+    "bu4Name": "bu4Name",
+    "bu5Name": "bu5Name",
+    "bu6Name": "bu6Name",
+    "bu7Name": "bu7Name",
+    "bu8Name": "strbu8Nameing",
+    "positionName": "positionName",
+    "jobLevelName": "jobLevelName",
+    "groupName": "groupName",
+    "employeePicture": "https://d2qp0siotla746.cloudfront.net/img/use-cases/profile-picture/template_0.jpg",
+    "startDate": "startDate",
+    "serviceYear": "serviceYear"
+  }
+}

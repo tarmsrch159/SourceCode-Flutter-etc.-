@@ -1,0 +1,13 @@
+TO DO
+	- order api 
+	- fund api
+	- create a services
+
+list is done
+
+	- BP18 / name Reduce Fund / model ModelReduceFund
+	- BP02 / name Fund List / model ModelFundList
+	- BP10 / name get Fund Compare List / model ModelFundCompareList
+	- BP02.1 / รอถามพรุ่งนี้
+	- BP11 / รอถามพรุ่งนี้
+	- BP09 / รอถามพรุ่งนี้

@@ -1,0 +1,11 @@
+{
+  "item": {
+    "employeeId": 0,
+    "actualAbsent": "string",
+    "actualLeave": "string",
+    "actualLate": "string",
+    "totalWorkingDay": "string",
+    "actualWorkingDay": "string",
+    "percentage": 0.0
+  }
+}

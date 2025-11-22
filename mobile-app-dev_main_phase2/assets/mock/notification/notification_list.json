@@ -1,0 +1,19 @@
+{
+  "contents": {
+    "items": [
+      {
+        "title": "string",
+        "typeName": "string",
+        "typeId": 0,
+        "notificationDate": "2024-02-03T13:46:41.345Z",
+        "keyId": 0,
+        "param": "string"
+      }
+    ],
+    "pageNo": 0,
+    "pageSize": 0,
+    "totalItemCount": 0,
+    "totalPage": 0,
+    "totalRecord": 0
+  }
+}

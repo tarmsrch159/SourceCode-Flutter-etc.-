@@ -1,0 +1,14 @@
+base_locale: en
+fallback_strategy: base_locale
+
+# Config
+input_directory: assets/i18n
+input_file_pattern: strings.i18n.csv
+
+# Config
+key_case: camel
+key_map_case: pascal
+param_case: snake
+
+# Config
+string_interpolation: braces

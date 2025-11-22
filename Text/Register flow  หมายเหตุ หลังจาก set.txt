@@ -1,0 +1,17 @@
+Claim flow // หมายเหตุ: Alert ของปุ่ม submit หลังจากกด  comfirm ไม่มีอะไรเกิดขึ้น
+Hospitol flow // หมายเหตุ: ไม่สามารถหาตำแหน่งและไม่สามารถทดลองปุ่ม กรมธรรม์
+Changelanguage flow // หมายเหตุ: ปุ่ม back to main ไม่มี alert
+
+---------------------------------------------------------------------
+Register flow // หมายเหตุ: หลังจาก setpincode ไม่เข้าหน้า Account // pass
+Sign in flow // หมายเหตุ: หลังจาก setpincode ไม่เข้าหน้า Account // pass
+Login flow // pass
+Add account flow // pass
+Forgot password flow // pass
+Authorize Flow // pass
+History flow // pass
+Setting flow // pass
+User Agreement // pass
+Privacy Policy // pass
+Notification // pass
+Biometric switch // pass

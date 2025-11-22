@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "492834883101",
+    "project_id": "hitech-apparel",
+    "storage_bucket": "hitech-apparel.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492834883101:android:f77ba51bb9bd97c73f68f4",
+        "android_client_info": {
+          "package_name": "com.higroup.app.portal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBG9TJV6_QUNH2LxTWQJ-sddgWGYtbUrg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

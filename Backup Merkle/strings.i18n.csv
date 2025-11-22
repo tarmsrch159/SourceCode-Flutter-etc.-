@@ -1,0 +1,803 @@
+,en,th
+Welcome,Welcome,ยินดีต้อนรับ
+SelectYourLanguage,Select your Language,เลือกภาษาของคุณ
+LanguageSuccessfullyChange,Language successfully change,เปลี่ยนภาษาเรียบร้อยแล้ว
+ChooseLanguage,Choose language,เลือกภาษา
+LetStart,"Let's start",เริ่มต้น
+QuickMenu,Quick Menu,เมนูลัด
+InvestmentWithMerkle,Investment,ลงทุน
+CompareStrategies,Compare,เปรียบเทียบ
+OurNews,News,ข่าวสาร
+Cryptomindarticles,Article by Cryptomind,บทความโดยคริปโตมายด์
+MerkleArticles,Merkle Articles,บทความ เมอร์เคิล
+Articles,Articles,บทความ
+ContactForInformation,Contact,ติดต่อ
+OurStrategy,Our strategies,กลยุทธ์ของเรา
+RecommendedStrategy,Recommended Strategy,กลยุทธ์แนะนำ
+ViewAll,More,ดูทั้งหมด
+Strategy,Strategy,กลยุทธ์
+Reward,Reward,ผลตอบแทน
+YTDROI,YTD ROI,ผลกำไรปีปัจจุบัน
+CurrentNAVPrice,Current NAV Price,ราตา NAV ปัจุบัน
+Profitfromthebeginning,MAX ROI,ผลกำไรตั้งแต่ต้น
+InvestmentGraph,Invest Value,มูลค่าลงทุน
+InvestmentProportion,Proportion,สัดส่วนลงทุน
+CoinPrice,Crypto Price,ราคาเหรียญ
+EmailAlreadyLoggedIn,This email address is already in the system.,อีเมลนี้มีผู้ใช้งานในระบบอยู่แล้ว	
+ArticlesBy,Articles by,บทความ โดย
+ActivityCalendar,Activity Calendar,ปฎิทินกิจกรรม
+NoActivity,No Activity,ยังไม่มีกิจกรรม
+WeAreUpdatingOurCalendarOfEventsForYouToAccessSoon,We are updating the article for you to read soon.,เรากำลังอัพเดตปฎิทินกิจกรรม เพื่อให้คุณได้เข้าถึงในไม่ช้า
+CryptoNewsFromAroundTheWorld,Crypto News from Around the World,ข่าวสาร Crypto จากทั่วโลก
+CryptoCoffee,Crypto Coffee,Crypto Coffee
+Home,Home,หน้าหลัก
+Port,Portfolio,พอร์ตลงทุน
+Order,Invest,ลงทุน
+InvestBar,Invest,ลงทุน
+History,History,ประวัติ
+Profile,Profile,โปรไฟล์
+Hello,Hello,สวัสดี
+Language,Language,ภาษา
+Notification,Notification,แจ้งเตือน
+Theme,Theme,ธีม
+personalinformation,Personal information,ข้อมูลส่วนตัว	
+ProfileSetting,Profile Setting,การตั้งค่าโปรไฟล์	
+Registeredinformation,Registered information,ข้อมูลที่ลงทะเบียนไว้
+Profilename,Profile name,ชื่อโปรไฟล์	
+ChangePIN,Change PIN,เปลี่ยน PIN
+UseFaceScan,Activate facial recognition,เปิดใช้แสกนใบหน้า
+UseFaceScanMassage,We will access your fingerprint scan to verify your identity when you log into Merkle Application or confirm your transactions.,เราจะเข้าถึงการสแกนลายนิ้วมือของคุณเพื่อยืนยันตัวตนของคุณเมื่อคุณเข้าสู่ระบบแอปพลิเคชัน Merkle หรือยืนยันธุรกรรมของคุณ
+ChangePassword,Change Password,เปลี่ยนรหัสผ่าน
+Email,Email,อีเมล
+Theoldpasswordisincorrect,The old password is incorrect.,รหัสผ่านเก่าไม่ถูกต้อง	
+Length816characters,Length 8 - 16 characters.,ความยาว 8 - 16 ตัวอักษร	
+Containatleast1letter,Contain at least 1 letter,มีตัวอักษรอย่างน้อย 1 ตัว	
+Containsatleast1symbol,Contains at least 1 symbol,มีสัญลักษณ์อย่างน้อย 1 ตัว	
+Containatleast1number,Contain at least 1 number,มีหมายเลขอย่างน้อย 1 ตัว	
+Confirmnewpassword,Confirm new password,ยืนยันรหัสผ่านใหม่	
+Confirmationwillbesenttoyouremail,Confirmation will be sent to your email.,การยืนยันจะถูกส่งไปยังอีเมลของคุณ	
+OTPVerification,OTP Verification,การยืนยัน OTP	
+EntertheVerificationCode,Enter the Verification Code,ป้อนรหัสยืนยัน	
+PleaseEntertheOTPsenttoyouremail,Please Enter the OTP sent to your email,กรุณากรอก OTP ที่ส่งไปยังอีเมลของคุณ	
+YourOTPwillexpirein,Your OTP will expire in 00:59 minutes. Please enter the code promptly.,OTP ของคุณจะหมดอายุใน 00:59 นาที กรุณากรอกรหัสทันที	
+DidntreceiveOTPcode,Didn't receive OTP code ? Please Resend,ไม่ได้รับรหัส OTP ? กรุณาส่งอีกครั้ง	
+Finishedsettingnewpassword,Finished setting new password.,ตั้งรหัสผ่านใหม่เสร็จสิ้น	
+Yourpasswordhasbeenreset,Your password has been reset. A new password has been sent to your email.,รหัสผ่านของท่านถูกตั้งใหม่แล้ว โดยรหัสผ่านใหม่ได้ถูกส่งไปยังอีเมลของท่าน	
+Returntoprofilepage,Return to profile page,กลับสู่หน้าโปรไฟล์	
+LastUpdate,Last updated on,อัพเดทล่าสุดเมื่อ
+Attachments,Attachments,ไฟล์แนบ
+Activated,Activated,เปิดใช้งานแล้ว
+Addadocument,Add a document,เพิ่มเอกสาร	
+send,Send,ส่ง	
+AddAccountBookDocuments,Please add documents to the account book page.,กรุณาเพิ่มเอกสารหน้าสมุดบัญชี	
+AddPhotoIDcard,Please add a photo along with your ID card.,กรุณาเพิ่มรูปถ่ายพร้อมบัตรประชาชน	
+EmailMassage,Verified emails are used to send login codes when suspicious activity is detected to remind you of your account ID and to send notifications when you receive money.,อีเมลที่ถูกยืนยันแล้วใช้เพื่อส่งรหัสเข้าสู่ระบบเมื่อมีการตรวจพบกิจกรรมที่น่าสงสัย เพื่อเตือนให้คุณทราบถึงรหัสบัญชีและส่งการแจ้งเตือนเมื่อคุณได้รับเงิน
+SMSAuthentication,SMS Authentication,การตรวจสอบสิทธิ์ทาง SMS
+SMSMessage,Identification will be verified by receiving a One-time password (OTP) code via SMS when activated. An SMS OTP will be sent every time a transaction is made.,การยืนยันตัวตน โดยการรับรหัส OTP (One time password) ผ่าน SMS เมื่อเปิดการใช้งานจะมี SMS OTP ทุกครั้งเมื่อทำธุรกรรม
+PINCode,PIN Code,รหัส PIN
+PINMassage,6-digit password identity verification (PINCODE). When enabled the pincode must be confirmed before every capital increase or decrease,การยืนยันตัวตนรหัสผ่าน 6 หลัก (PINCODE) เมื่อเปิดการใช้งานจะต้องทำการยืนยัน pincode ก่อนการเพิ่มลดทุนทุกครั้ง
+FACTORAUTHENTICATION,2-FACTOR AUTHENTICATION,การตรวจสอบยืนยันสองระดับ
+FactMassage,Two-step verification via Google Authentication: Once enabled you must use a code from Google Authenticate to confirm transaction providing an additional level of security.,การยืนยันตัวตน 2 ขั้นตอนผ่าน Google Authentication เมื่อเปิดการใช้งานจะต้องนำรหัสจาก Google Authenticate มายืนยันในการทำธุรกรรมเปรียบเสมือนเพิ่มเพื่อความปลอดภัยขั้นที่ 2
+Complaint,Complaint Channel,ช่องทางการร้องเรียน
+LearnFAQ,Learn more about investing (FAQ),เรียนรู้เพิ่มเติมเกี่ยวกับการลงทุน (FAQ)
+RightsRequestForm,Rights Request Form,แบบฟอร์มการขอใช้สิทธิ์
+CustomerSupportPrivileges,Customer Support and Privileges,การสนับสนุนลูกค้าและสิทธิพิเศษ
+ContactUs,Contact us,ติดต่อเรา
+UpdateConsents,Update Consents,ยืนยันความยินยอม
+TermsConditions,Terms and Conditions,ข้อกำหนดและเงื่อนไข
+PrivacyPolicy,Privacy Policy,นโยบายความเป็นส่วนตัว
+Identification,Verification,การยืนยันตัวตน
+IdentificationMassage,Processing 1/6 step \nPlease continue to complete.,กำลังประมวลผล 1/6 ขั้นตอน \nโปรดดำเนินการให้เสร็จสิ้นต่อไป
+Application,Application,แอปพลิเคชัน
+Security,Security,ความปลอดภัย
+CustomerService,Customer Service,บริการลูกค้า
+PrivacyandPolicy,Privacy & Policy,นโยบายความเป็นส่วนตัว
+ActivateFingerprint,Activate Fingerprint,เปิดใช้สแกนลายนิ้วมือ
+ActiveteFingerMassage,We will access your finger scan to verify your identity when you login to Merkle Application or confirm your transactions.,เราจะเข้าถึงการสแกนลายนิ้วมือของคุณเพื่อยืนยันตัวตนของคุณเมื่อคุณเข้าสู่ระบบแอปพลิเคชัน Merkle หรือยืนยันธุรกรรมของคุณ
+Logout,Log Out,ออกจากระบบ
+NoActivation,No Activation,ไม่มีการ เปิดใช้งาน
+Confirmed,Verified,ยืนยันแล้ว
+Setting,Settings,ตั้งค่า
+Next,Next,ถัดไป
+experienceinvesting,You have financial knowledge or experience investing in the capital market for 3 years or more,ท่านมีความรู้ทางการเงินหรือมีประสบการณ์ลงทุนในตลาดทุนตั้งแต่ 3 ปีขึ้นไป
+BankAccount,Bank Account,บัญชีธนาคาร
+PersonalInformation,Personal Information,ข้อมูลส่วนตัว
+PleaseFillTure,Please Fill in your Personal Information Truthfully,โปรดกรอกข้อมูลส่วนตัวตามความจริง
+PersonalinformationAssess,Part 1 Personal information,ส่วนที่ 1ข้อมูลส่วนตัว
+Howoldareyou,1. How old are you currently?,1. ปัจจุบันท่านอายุเท่าใด
+Education,2. ระดับการศึกษา,2. Education level
+financial obligations,3. ปัจจุบันท่านมีภาระทางการเงินและค่าใช้จ่ายเช่นค่าผ่อนบ้านรถค่าใช้จ่ายส่วนตัวและค่าเลี้ยงดูครอบครัวเป็นสัดส่วนเท่าใด,3. Currently what are the proportions of your financial burdens and regular expenses such as home instalments cars personal expenses? 
+From60andup,more than 60 years,ตั้งแต่ 60 ขึ้นไป
+fourtyfiveyears,45-59 years,45-59 ปี
+thirtyfiveyears,35-44 years,35-44 ปี
+lessthan35,less than 35 years old,น้อยกว่า 35 ปี
+bachelorsdegree,Bachelor's degree,ปริญญาตรี
+Mastersdegree,Master's degree,ปริญญาโท
+higherthanmastersdegree,Higher than master's degree,สูงกว่าปริญญาโท
+Underbachelorsdegree,Below bachelor's degree,ต่ำกว่าปริญญาตรี
+seventyfiveper,More than 75 percent of total income,มากกว่าร้อยละ 75 ของรายได้ทั้งหมด
+fiftyper,From 50 percent but not more than 75 percent of total income,ตั้งแต่ร้อยละ 50 แต่ได้เกินร้อยละ 75 ของรายได้ทั้งหมด
+twentyfiveper,From 25 percent but not more than 50 percent of total income.,ตั้งแต่ร้อยละ 25 แต่ได้เกินร้อยละ 50 ของรายได้ทั้งหมด
+lessthan25,Less than 25 percent of total income,น้อยกว่าร้อยละ 25 ของรายได้ทั้งหมด
+currentfinancialcondition,4. How is your current financial status,4. ท่านมีสภาพทางการเงินในปัจจุบันเป็นอย่างไร
+totalamountofassets,5. The total amount of assets owned by the customer.,5. ปริมาณทรัพย์สินทั้งหมดที่ลูกค้าครอบครอง
+Thevalueofsavingsandassets,6. The value of savings and assets available for investment in all securities (securities means investment units stocks debentures government bonds Derivatives or other similar financial instruments),6. มูลค่าเงินออมและสินทรัพย์ที่มีไว้เพื่อการลงทุนในหลักทรัพย์ทั้งหมดหลักทรัพย์หมายถึงหน่วยลงทุนหุ้นหุ้นกู้พันธบัตรรัฐบาลตราสารอนุพันธ์หรือเครื่องมือทางการเงินอื่นทำนางเดียวกัน
+Valueofsavingsandassets,7. Value of savings and assets available for digital asset allocation,7. มูลค่าเงินออมและสินทรัพย์ที่มีไว้เพื่อการจัดสรรมทุนสินทรัพย์ดิจิทัล
+Proportionofinvestment,8. The proportion between the investment funds intended to be allocated to digital asset investment and total assets.,8. สัดส่วนเงินลงทุนที่ประสงค์จะนำมาจัดสรรการลงทุนสินทรัพย์ดิจิทัลและสินทรัพย์ทั้งหมด
+experienceorknowledge,9. Do you have experience or knowledge investing in the following (Can select more than one),9. ท่านเคยมีประสบการณ์หรือมีความรู้ในการลงทุนในสินทรัพย์ใดต่อไปนี้บ้างเลือกได้มากกว่า 1 ข้อ
+Lengthofexperienceinvestinginsecurities,10. Have you ever had experience investing in securities? (Securities means investment units stocks debentures government bonds. Derivatives or other similar financial instruments),10. ระยะเวลาของประสบการณ์การลงทุนในหลักทรัพย์หลักทรัพย์คือหน่วยลงทุนหุ้นหุ้นกู้พันธบัตรรัฐบาลตราสารอนุพันธ์หรือเครื่องมืออื่นทางการเงินในทำนองเดียวกัน
+Youhaveknowledgeandunderstand,11. You have knowledge and understanding about investing. Characteristics and risks of digital assets,11. ท่านมีความรู้ความเข้าใจเกี่ยวกับการลงทุนคุณลักษณะและความเสี่ยงของสินทรัพย์ดิจิทัล
+Part2Knowledge,Part 2 Knowledge Experience and investment goals,ส่วนที่ 2 ความรู้ประสบการณ์และเป้าหมายในการลงทุน
+Haveyouhadanyexperienceinvesting,12. Have you had any experience investing in digital assets?,12. ท่านเคยมีประสบการณ์ในการลงทุนสินทรัพย์ดิจิทัลหรือไม่
+abilitytoacceptrisk,13. Your investment risk appetite,13. ความสามารถในการรับความเสี่ยงของท่านคือ
+Howlongdoyounotneedtousethisinvestment,14. The period during which you expect the business will not need to use this investment.,14. ระยะเวลาที่ท่านคาดว่าจะไม่มีความจำเป็นต้องใช้เงินลงทุนนี้
+Ifyouchoosetoinvest ,15. If you chose to invest in assets that had a high chance of earning a return but also a high chance of losing, how would you feel?,15. ถ้าท่านเลือกลงทุนในทรัพย์สินที่มีโอกาสได้รับผลตอบแทนมากแต่มีโอกาสขาดทุนสูงด้วยเช่นกันท่านจะรู้สึกอย่างไร
+Whichgroupareyoumostwilling,16. Acceptable level of investment risk,16. ท่านเต็มใจที่จะลงทุนกับกลุ่มใดมากที่สุด
+Howmuchwouldyoufeelworried,17. In which proportion will you be anxious or unacceptable when the value of your investment has decreased?,17. ท่านจะรู้สึกกังวล/รับไม่ได้เมื่อมูลค่าเงินลงทุนของท่านมีการปรับตัวลดลงในสัดส่วนเท่าใด
+Apartfrominvestmentrisk,18. In addition to investment risks how tolerant are you to exchange rate risks?,18. นอกเหนือจากความเสี่ยงในการลงทุนแล้วท่านสามารถรับความเสี่ยงด้านอัตราแลกเปลี่ยนได้เพียงใด
+Iflastyearyouinvested10000baht,19. If last year you invested 1000000 baht this year you found that the investment value decreased to 850000 baht what would you do?,19. หากปีที่แล้วท่านลงทุนไป 100000 บาท ปีนี้ท่านพบว่ามูลค่าเงินลงทุนลดลงเหลือ 85000 บาท ท่านจะทำอย่างไร
+Part3,Part 3 Investment attitude,ส่วนที่ 3 ทัศนคติในการลงทุน
+lessassetsthanliabilities,Having less assets than liabilities,มีทรัพย์สินน้อยกว่าหนี้สิน
+assetsequaltodebts,Assets equal to liabilities,มีทรัพย์เท่ากับหนี้สิน
+moreassetsthanliabilities,Have more assets than liabilities,มีทรัพย์สินมากกว่าหนี้สิน
+Confidentthatyouhavesufficientsavings,Have very little debt compared to the value of assets or no debt at all.,มั่นใจว่ามีเงินออมหรือเงินลงทุนเพียงพอสำหรับการใช้ชีวิตหลังเกษียณอายุแล้ว
+Lessthan500000baht,Less than 500000 baht,น้อยกว่า 500000 บาท
+a50000010000000baht,500000 - 10000000 baht,500000 - 10000000 บาท
+b1000000050000000baht,10000000 - 50000000 baht,10000000 - 50000000 บาท
+Morethan50000000baht,More than 50000000 bahtonality,มากกว่า 50000000 บาท
+c10000000until100000000baht,10000000 - 100000000 baht,10000000 - 100000000 บาท
+Morethan100000000baht,More than 100000000 baht,มากกว่า 100000000 บาท
+From80percentandup,From 80 percent or more,ตั้งแต่ร้อยละ 80 ขึ้นไป
+From4079percent,From 40 percent but not more than 80 percent.,ตั้งแต่ร้อยละ 40 แต่ไม่เกินร้อยละ 80
+From1039percent,From 10 percent but not more than 40 percent.,ตั้งแต่ร้อยละ 10 แต่ไม่เกินร้อยละ 40
+lessthan10percent,Less than 10 percent,น้อยกว่าร้อยละ 10
+Bankdepositsgovernmentbonds,Bank savings Government bonds or Mutual funds invested in government bonds,เงินฝากธนาคารพันธบัตรรัฐบาลหรือกองทุนรวมพันธบัตรรัฐบาล
+Debenturesordebtmutualfunds,Corporate bonds or mutual funds invested in bonds,หุ้นกู้หรือกองทุนรวมตราสารหนี้
+digitalassets,Digital assets,สินทรัพย์ดิจิทัล
+Commonstocksormutualfunds,Equities or mutual funds invested in stocks or high risk asset classes,หุ้นสามัญหรือกองทุนรวมหุ้นหรือสินทรัพย์อื่นที่มีความเสี่ยงสูง
+Noexperience,No experience at all,ไม่มีประสบการณ์เลย
+Experiencenotmorethan1year,Experience not more than 1 year,มีประสบการณ์ไม่เกิน 1 ปี
+Experienceofmorethan1year,Experience of more than 1 year but not more than 3 years,มีประะสบการณ์มากกว่า 1 ปีแต่ไม่เกิน 3 ปี
+Experiencefrom3yearsormore,Experience from 3 years or more,มีประสบการณ์์ตั้งแต่ 3 ปีขึ้นไป
+Youhavenotcompletedthisassessmentyet,You have not completed this assessment yet.,คุณยังไม่ได้ทำแบบประเมินข้อนี้
+Noknowledgeofdigitalassets,Lack of knowledge about digital assets,ไม่มีความรู้ในสินทรัพย์ดิจิทัล
+havebasicknowledge,Have basic knowledge about digital assets,มีความรู้เบื้องต้นในสินทรัพย์ดิจิทัล
+Haveafairamountofknowledge,Have a fair amount of knowledge about digital assets.,มีความรู้ในสินทรัพย์ดิจิทัลพอประมาณ
+Havegoodknowledge,Good knowledge and understanding of digital assets.,มีความรู้ในสินทรัพย์ดิจิทัลเป็นอย่างดี
+Noexperience,No experience at all,ไม่มีประสบการณ์เลย
+Experiencenotmorethan1year,Experience not more than 1 year,มีประสบการณ์ไม่เกิน 1 ปี
+Experienceofmorethan1year,Experience of more than 1 year but not more than 3 years,มีประะสบการณ์มากกว่า 1 ปีแต่ไม่เกิน 3 ปี
+Experiencefrom3yearsormore,Experience from 3 years or more,มีประสบการณ์ตั้งแต่ 3 ปีขึ้นไป
+principalmustbesafe,Emphasize that the principal must be safe and receive consistent but low returns.,เน้นเงินต้นต้องปลอดภัยและได้รับผลตอบแทนสม่ำเสมอแต่ต่ำได้
+opportunitytoreceiveconsistentreturns,Emphasize the opportunity to receive consistent returns but may risk losing some principal.,เน้นโอกาสได้รับผลตอบแทนที่สม่ำเสมอแต่อาจเสี่ยงที่จะสูญเสียเงินต้นได้บ้าง
+opportunitytoreceivehigherreturnsbutmaybemoreatrisk,Emphasize the opportunity to receive higher returns but may be more at risk of losing principal.,เน้นผลตอบแทนสูงสุดในระยะยาวแต่อาจเสี่ยงที่จะสูญเสียเงินต้นส่วนใหญ่ได้
+placedonmaximumlong,Emphasis on maximum long-term returns but may risk losing most of the principal.,เน้นโอกาสได้้รับผลตอบแทนที่สูงขึ้นแต่อาจเสี่ยงที่จะสูญเสียเงินต้นได้มากขึ้น
+Notmorethan1year,Not more than 1 year,ไม่เกิน 1 ปี
+a1until3years,1-3years,1-3 ปี
+b3until5years,3-5years,3-5 ปี
+morethan5years,More than 5 years,มากกว่า 5 ปี
+Worryandpanic,Worry and panic fear of loss.,กังวลและตื่นตระหนกกลัวขาดทุน
+Uncomfortable,Uneasy but somewhat understandable,ไม่สบายใจแต่พอเข้าใจได้บ้าง
+Understandandaccept,Understand and accept fluctuations to a certain extent.,เข้าใจและรับความผันผวนได้ในระดับหนึ่ง
+Donotworry,Do not worry about the possibility of high losses and hope for higher returns.,ไม่กังวลกับโอกาสขาดทุนสูงและหวังกับผลตอบแทนที่อาจจะได้รับสูงขึ้น
+Investmentgroup1,Investment portfolio 1 (has chance to receive 5% highest return but may lose up to 1%),กลุ่มการลงทุนที่ 1 มีโอกาสได้รับผลตอบแทน 5% แต่อาจมีผลขาดทุนได้ถึง 1%
+Investmentgroup2,Investment portfolio 2 (has chance to receive 10% highest return but may lose up to 5%),กลุ่มการลงทุนที่ 2 มีโอกาสได้รับผลตอบแทน 10% แต่อาจมีผลขาดทุนได้ถึง 5%
+Investmentgroup3,Investment portfolio 3 (has chance to receive 25% highest return but may lose up to 15%),กลุ่มการลงทุนที่ 3 มีโอกาสได้รับผลตอบแทน 25% แต่อาจมีผลขาดทุนได้ถึง 15%
+Investmentgroup4,Investment portfolio 3 (has chance to receive 50% highest return but may lose up to 100%),กลุ่มการลงทุนที่ 4 มีโอกาสได้รับผลตอบแทน 50% แต่อาจมีผลขาดทุนได้ถึง 100%
+a5perorless,5% or less,5% หรือน้อยกว่า
+Morethan10per15per,More than 10%-15%,มากกว่า 10%-15%
+Morethan15per25per,More than 15%-25%,มากกว่า 15%-25%
+Morethan25perormore,More than 25%,มากกว่า 25% ขึ้นไป
+Unabletomakeadecision,Unable to make a decision because there is not enough understanding of the matter.,ไม่สามารถตัดสินใจได้เพราะไม่มีความเข้าใจในเรื่องดังกล่าวมากพอ	
+Unabletoaccepttherisk,Unable to accept risks from such situations.,ไม่สามารถยอมรับความเสี่ยงจากสถานการณ์ดังกล่าวได้	
+Acceptsomeoftherisks,Accept some of the risks from such situations.,ยอมรับความเสี่ยงจากสถานการณ์ดังกล่าวได้บางส่วน	
+Abletoacceptrisks,Able to accept risks from such situations.,สามารถยอมรับความเสี่ยงจากสถานการณ์ดังกล่าวได้
+Panicked,Shocked and wants to sell all remaining investments.,ตกใจและต้องการขายการลงทุนที่เหลือทั้งหมด
+areconcerned,Worry and shift some investments to less risky assets.,กังวลและจะปรับการลงทุนบางส่วนไปในสินทรัพย์ที่เสี่ยงน้อยลง	
+Bepatient,Be patient and carry on. and wait for the returns to adjust back,อดทนถือต่อไปได้และรอผลตอบแทนปรับตัวกลับมา	
+Stillconfident,Still confident because I understand that I have to invest for the long term. and will increase investment in the traditional way to average costs,ยังมั่นใจเพราะเข้าใจว่าต้องลงทุนระยะยาวและจะเพิ่มเงินลงทุนในแบบเดิมเพื่อเฉลี่ยต้นทุน	
+Nationality,Nationality,สัญชาติ
+Riskassessment,Risk assessment,ประเมินความเสี่ยง
+Mediumrisk,Medium,เสี่ยงปานกลาง	
+score,Points, คะแนน	
+Result,Able to tolerate very high market volatility and accept significant losses in exchange for the potential of high returns. Suitable for investing in Bitcoin Alpha (M-BTCA) Large Cap (M-LCAP) Next Generation (M-NEXT) Blockchain Infrastructure (M-BLOCK) Metaverse (M-META) Trigger 3 (M-T3) Active (M-ACT) and Stablecoin Hold (M-STA). The recommended investment allocation is 30% or more of the total investment amount.,สามารถรับความเสี่ยงสูงมากจากการผันผวนของตลาดได้ โดยสามารถยอมรับผลขาดทุนได้จำนวนมากเพื่อแลกกับโอกาสได้รับผลตอบแทนระดับสูง เหมาะที่จะลงทุนใน Bitcoin Alpha (M-BTCA) Large Cap (M-LCAP) Next Generation (M-NEXT) Blockchain infrastructure (M-BLOCK) Metaverse (M-META) Trigger 3 (M-T3) Active (M-ACT) และ Stablecoin Hold (M-STA) โดยสัดส่วนการลงทุนแนะนำเป็นสัดส่วน 30% ขึ้นไปของเงินที่จะใช้ในการลงทุนทั้งหมด
+Gender,Gender,เพศ
+Male,Male,ชาย
+Female,Female,หญิง
+MaritalStatus,Marital Status,สถานะภาพสมรส
+TelephoneNumber,Telephone Number,หมายเลขโทรศัพท์
+KnowYourCustomer,KnowYourCustomer,การทำความรู้จักกับลูกค้า
+GeneralInformation,General Information,ข้อมูลทั่วไป
+Success,Success,สำเร็จ
+unrealized,Unrealized Gain/Loss,ผลกำไร / ขาดทุนที่ยังไม่เกิดขึ้นจริง
+strategyreturns,Strategy returns,ผลตอบแทนกลยุทธ์
+totalinvestment,Total investment,การลงทุนรวม
+investmentproportiongraph,Investment proportion graph,กราฟสัดส่วนการลงทุน
+accountingreport,Performance Report,รายงานเดินบัญชี
+myStrategies,Your strategies (__ strategies),กลยุทธ์ของคุณ  (__ กลยุทธ์)
+overall,Overall investment,การลงทุนโดยรวม
+relationshiptype,Relationship type,ประเภทความสัมพันธ์
+InvestmentCost,Investment Cost,มูลค่าต้นทุนการลงทุน
+MarketValue,Market Value,มูลค่าตลาด	
+UnrealizedPL,Profit/Loss,กำไร/ขาดทุน	
+Unit,Unit,หน่วย	
+Failed,Failed,ล้มเหลว
+AddDocument,Upload document,อัพโหลดเอกสาร
+Address,Address,ที่อยู่
+CurrentAddress,Current Address,ที่อยู่ปัจจุบัน
+AddressNationalID,The current address is the same as the address on the national ID card.,ที่อยู่ปัจจุบันเป็นที่อยู่เดียวกับที่อยู่ตามบัตรประชาชน
+CountryContactAddress,Country (contact address),ประเทศ (ที่อยู่ที่ติดต่อได้)
+Province,Province,จังหวัด
+District,District,เขต/อำเภอ
+Canton,Sub-district,แขวง/ตำบล
+Postcode,Postcode,รหัสไปรษณีย์
+PleaseInformation,Please fill in information,กรุณากรอกข้อมูล
+Occupation,Occupation,อาชีพ
+OccupationType,Occupation Type,ประเภทอาชีพ
+BusinessType,Business Type,ประเภทธุรกิจ
+PleaseTypeBusiness,Please specify type of business,กรุณาระบุประเภทธุรกิจ
+Specify,Please specify,โปรดระบุ
+Lastname,Lastname,นามสกุล
+Name,Name,ชื่อ
+Fullname,Full name,ชื่อเต็ม
+CompanyEmployerGovernment,Name of Company / Employer / Government Agency (if not enter -),ชื่อบริษัท / ผู้จ้างงาน / หน่วยงานรัฐ (ถ้าไม่มีให้ใส่ -)
+CompanyName,Company Name,ชื่อบริษัท
+WorkplaceAddress,Workplace Address,ที่อยู่สถานที่ทำงาน
+CountryWork,Country (of work),ประเทศ (ของที่ทำงาน)
+IncomeInvestmentInformation,Income and Investment Information,รายได้และข้อมูลด้านการลงทุน
+CountryIncome,Country of Source of Income,ประเทศแหล่งที่มาของเงินได้
+TypeAssetsPlan,Type of assets you plan to invest in,ประเภทสินทรัพย์ที่คิดว่าจะนำมาลงทุน
+AverageMonthlyIncome,Average monthly income,รายได้เฉลี่ยต่อเดือน
+IncomeMassage,What is the proportion of income between within the country where one lives and outside the country?,สัดส่วนเงินได้ระหว่างภายในประเทศที่ตนอาศัยอยู่และภายนอกประเทศเป็นจำนวนเท่าใด
+InformationSource,Customer income source information: Please specify the origin of your income,ข้อมูลแหล่งที่มาของเงินได้ของลูกค้า กล่าวคือข้อมูลแหล่งที่มาเงินได้ของลูกค้าว่ามาจากแหล่งใด
+PleaseSpecifySelected,Please specify if other is selected.,โปรดระบุถ้าเลือกอื่น ๆ
+WhatTypeIncome,What type of money is the source of income?,แหล่งเงินได้ที่ได้มาเป็นลักษณะเงินประเภทใด
+DataBusiness,Customer professional or business information: Please provide details about your professional or type of business including your employer's business type  job position nature of work or the type of business operated by the juristic person customer.,ข้อมูลด้านอาชีพหรือธุรกิจของลูกค้า กล่าวคือข้อมูลที่เกี่ยวกับอาชีพหรือประเภทธุรกิจของลูกค้า ได้แก่ ประเภทธุรกิจของนายจ้าง ตำแหน่ง ลักษณะงาน หรือประเภทธุรกิจที่ดำเนินการของลูกค้านิติบุคคล
+PleaseSpecify,Please Specify,โปรดระบุ
+OtherAdditional,Other additional attachments such as a copy of house registration water/electricity bill receipt driver's license or government-issued documents.,เอกสารแนบอื่นๆ เพิ่มเติม เช่น สำเนาทะเบียนบ้าน ใบเสร็จค่าน้ำ/ค่าไฟ ใบขับขี่ หรือเอกสารที่ออกโดยทางราชการ
+OpeningAccountMerkle,When opening an account with Merkle Capital are you the actual beneficiary or is this account being  opened for another person or on behalf of someone else?,การเปิดบัญชีเพื่อใช้บริการกับ Merkle Capital ในครั้งนี้ ท่านมีผู้รับผลประโยชน์ที่แท้จริง\nหรือเป็นไปเพื่อประโยชน์ของบุคคลอื่น\nหรือเป็นการเปิดบัญชีแทนคนอื่นหรือไม่
+NoteNominee,Note: Are you opening this account as a nominee for another person?,หมายเหตุเป็นเปิดบัญชี Nominee เพื่อผู้อื่นหรือไม่?
+PleaseName,Please specify the name and surname of the beneficiary.,โปรดระบุ ชื่อ นามสกุล ผู้รับผลประโยชน์
+BeneficiaryAge,Is your actual beneficiary under 20 years of age?,ผู้รับผลประโยชน์ที่แท้จริงของท่านมีอายุต่ำกว่า 20 ปีหรือไม่
+IncomeInvestmentInformation,Income and Investment Information,รายได้และข้อมูลด้านการลงทุน
+LetterMassage,"This document is provided to Merkle Capital Co. Ltd. (the "Company") its parent company its affiliates and its group companies collectively referred to in this document as the "Recipient." It is for the benefit of the Recipient and third parties mentioned in Section 4 of this document who shall also be considered as recipients of this document.","หนังสือฉบับนี้มอบให้แก่ บริษัท เมอร์เคิล แคปปิตอล จำกัด (“บริษัทฯ”) บริษัทแม่ รวมถึงบริษัทในเครือ และ บริษัทในกลุ่มของบริษัทฯ ไม่ว่าแต่ละรายหรือรวมกันใน หนังสือฉบับนี้รวมเรียกว่า “ผู้รับ” เพื่อประโยชน์ของผู้รับ และบุคคลที่สามตามที่กล่าวถึงในส่วนที่ 4 ของหนังสือ ฉบับนี้ โดยให้ถือว่าบุคคลดังกล่าวทั้งหมดเป็นผู้รับหนังสือ ฉบับนี้เช่นกัน"
+SectionCustomerStatus,Section 1 Customer Status,ส่วนที่ 1 สถานะลูกค้า
+PartOneQuestions,U.S. Person Status Check (If you answer “Yes” to any of the questions you are considered a U.S. Person under FATCA regulations and the Recipient reserves the right to refuse to manage digital asset funds for you.).,คำถามเพื่อตรวจสอบสถานะความเป็นบุคคลอเมริกัน / U.S. Person Status Check (หากท่านตอบว่า “ใช่” ในข้อใดข้อหนึ่งแสดงว่า ท่านเป็นบุคคล อเมริกัน ตามกฎหมาย FATCA และผู้รับขอสงวนสิทธิ์ในการปฏิเสธ การรับจัดการเงินทุนสินทรัพย์ดิจิทัลให้แก่ท่าน)
+AreYouCitizen,1. Are you a U.S. Citizen?,1. ท่านเป็นพลเมืองอเมริกัน ใช่หรือไม่ / Are you a U.S. Citizen ?
+YouPermanent,2. Are you a lawful permanent resident of the United States (Green Card holder)?,2. ท่านเป็นผู้ถือบัตรประจำตัวผู้มีถิ่นที่อยู่ถาวรอย่างถูก ต้องตามกฎหมายในสหรัฐอเมริกา (กรีนการ์ด) ใช่หรือไม่
+YouUnitedStates,3. Do you have the status of a U.S. resident for U.S. tax purposes?,3. ท่านมีสถานะเป็นผู้มีถิ่นที่อยู่ในสหรัฐอเมริกาเพื่อวัตถุประสงค์ในการเก็บภาษีอากรของสหรัฐอเมริกา
+YouConsidered,You may be considered a U.S. resident if you meet the “Substantial Physical Presence Test which generally means you have been physically present in the United States for at least 183 days during the current year. For further details please refer to the information available on the website of the Internal Revenue Service (IRS).https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test,ท่านอาจถูกพิจารณาว่าเป็นผู้มีถิ่นที่อยู่ในสหรัฐอเมริกาหากเป็นไปตามเกณฑ์ “Substantial Physical Presence Test” เช่น ในปีปัจจุบัน ท่านอยู่ในสหรัฐอเมริกาอย่างน้อย 183 วัน เป็นต้น และหากต้องการรายละเอียดเพิ่มเติม โปรดศึกษาข้อมูลในเว็บไซต์ของ หน่วยงานจัดเก็บภาษีอากรของสหรัฐอเมริกา (Internal Revenue Service: IRS) https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test
+SectionStatusChange,Section 2 Confirmation and status change,ส่วนที่ 2 การยืนยันและการเปลี่ยนแปลงสถานะ
+SectionConcent,Section 3\nConsent to Disclosure of Information and Account Deductions,ส่วนที่ 3\nการยินยอมให้เปิดเผยข้อมูลและการหักบัญชี
+SectionAllowing,Section 4 \nAuthorization for Third-Party Use and Agreement of this Document,ส่วนที่ 4 \nการอนุญาตให้บุคคลที่สามใช้ประโยชน์และ ข้อตกลงในเอกสารนี้
+questionCheckYourUS,Questions to check your U.S. person status / U.S. Person Status Check (If you answer “yes” to any of these it means You are an American person according to FATCA law and the recipient reserves the right to refuse. Providing digital asset fund management for you),คำถามเพื่อตรวจสอบสถานะความเป็นบุคคลอเมริกัน / U.S. Person Status Check (หากท่านตอบว่า “ใช่” ในข้อใดข้อหนึ่งแสดงว่า ท่านเป็นบุคคล อเมริกัน ตามกฎหมาย FATCA และผู้รับขอสงวนสิทธิ์ในการปฏิเสธ การรับจัดการเงินทุนสินทรัพย์ดิจิทัลให้แก่ท่าน)
+AdditionalQuestions,Additional Questions,คำถามเพิ่มเติม
+PleaseSkip,(Please skip this section if you have already indicated that you are a U.S. citizen as per questions 1-3),(โปรดข้ามคำถามในส่วนนี้หากท่านแสดงว่า เป็นคนอเมริกันตามข้อ 1-3 แล้ว)
+BornUS,4. Were you born in the United States (or a U.S. territory) but have legally renounced your U.S. citizenship?,4. ท่านเกิดในสหรัฐอเมริกา (หรือดินแดนที่เป็นของสหรัฐอเมริกา) แต่ได้สละความเป็นพลเมืองอเมริกันอย่างสมบูรณ์ตามกฎหมายแล้ว
+CurrentResidence,5. Do you have a current residence or mailing address in the United States for the investment fund account opened with/through the recipient?,5. ท่านมีที่อยู่อาศัยในปัจจุบันหรือที่อยู่เพื่อการติดต่อในสหรัฐอเมริกาสำหรับบัญชีกลยุทธ์จัดการเงินทุนที่เปิดไว้กับ/ผ่านผู้รับ ใช่หรือไม่
+TelephoneNumberUS,6. Do you have a U.S. phone number for contacting you or any other person associated with the investment fund account opened with/through or maintained with the recipient?,6. ท่านมีหมายเลขโทรศัพท์ในสหรัฐอเมริกา เพื่อการติดต่อท่านหรือบุคคลอื่นที่เกี่ยวข้องกับบัญชีกลยุทธ์จัดการเงินทุนที่เปิดไว้กับ/ผ่าน /หรือมีอยู่กับผู้รับ หรือไม่
+OrderAutomaticUS,7. Do you have standing instructions to make regular automatic transfers from the investment fund account opened with/through or maintained with the recipient to an account in the United States?,7. ท่านมีคำสั่งทำรายการโอนเงินเป็นประจำโดยอัตโนมัติจากบัญชีกลยุทธ์จัดการเงินทุนที่เปิดไว้กับ/ ผ่าน/ หรือ มีอยู่กับผู้รับ ไปยังบัญชีในสหรัฐอเมริกาใช่ หรือไม่
+AuthorizerdPerson,8. Have you granted power of attorney or signature authority to a person with a U.S. address for any matters related to the investment fund account opened with/through or maintained with the recipient?,8. ท่านมีการมอบอำนาจหรือให้อำนาจการลงลายมือชื่อแก่บุคคลที่มีที่อยู่ในสหรัฐอเมริกาเพื่อการใด ๆ ที่เกี่ยวข้องกับบัญชีกลยุทธ์จัดการเงินทุนที่เปิดไว้กับ/ ผ่าน/ หรือมีอยู่กับผู้รับ ใช่หรือไม่
+UsCoordinator,9. Do you have only one address for contact or transactions related to the account opened with the company and is that address a mailing address or forwarding address?,9. ท่านมีที่อยู่เพื่อการติดต่อหรือดำเนินการเกี่ยวกับบัญชีที่เปิดไว้กับบริษัทเพียงที่อยู่เดียว และที่อยู่นั้นเป็นที่อยู่สำหรับรับไปรษณีย์แทนหรือที่อยู่สำหรับการส่งต่อใช่หรือไม่?
+PleaseAnswerYes,"Please respond with "Yes" if any of the following conditions apply:","โปรดตอบ ใช่"
+AmericanCitizen,You are a U.S. citizen even if you reside outside the United States.,หากท่านเป็นพลเมืองอเมริกัน แม้ว่าจะอาศัยอยู่นอก สหรัฐอเมริกา
+SeveralCountry,You hold citizenship in multiple countries and one of those citizenships is U.S. citizenship.,หากท่านมีสถานะเป็นพลเมืองของหลายประเทศ และ หนึ่งในนั้นเป็นพลเมืองอเมริกัน
+BornUSRenounced,You were born in the United States (or a U.S. territory) and have not legally renounced your U.S. citizenship.,หากท่านเกิดในสหรัฐอเมริกา (หรือดินแดนที่เป็นของ สหรัฐอเมริกา) และยังไม่ได้สละความเป็นพลเมือง อเมริกันอย่างสมบูรณ์ตามกฎหมาย
+IAgree,I acknowledge and agree to comply with the terms  conditions  and agreements specified in this document  including the consent to the disclosure of information  account deductions  and the termination of the financial/business relationship with me. In evidence thereof  I have signed this document.,ข้าพเจ้ารับทราบและตกลงปฏิบัติตามข้อกำหนด ข้อตกลง เงื่อนไขต่าง ๆ ในเอกสารฉบับนี้ซึ่งรวมถึง ตกลงยินยอมให้มีการเปิดเผยข้อมูล การหักบัญชี และการยุติความสัมพันธ์ทางการเงิน/ทางธุรกิจกับ ข้าพเจ้า เพื่อเป็นหลักฐานแห่งการนี้ จึงได้ลงลายมือ ชื่อไว้เป็นสำคัญ
+USImmigration,The U.S. Citizenship and Immigration Services has issued you a lawful permanent resident card (Green Card) regardless of whether the card has expired as of the date you complete and sign this form.,หากสำนักงานตรวจคนเข้าเมืองและสัญชาติของสหรัฐอเมริกาได้ออกบัตรประจำตัวผู้มีถิ่นที่อยู่ถาวรอย่างถูกต้องตามกฎหมายในสหรัฐอเมริกาให้แก่ท่าน ไม่ว่าบัตรดังกล่าว ของท่านจะหมดอายุแล้วหรือไม่ ณ วันที่ท่านกรอกและลงลายมือชื่อในแบบฟอร์มนี้
+ShouldAnswerNo,"Should answer ""no""","ควรตอบ ""ไม่"""
+dateKyc,Date,วันที่
+youcanupdateitmanually,(you can update it manually),(คุณสามารถอัพเดตได้ด้วยตนเอง)
+OfficiallyCancle,If your card has been officially surrendered canceled or withdrawn as of the date you complete and sign this form.,หากบัตรดังกล่าวของท่านได้ถูกสละ ยกเลิก หรือถอดถอนอย่างเป็นทางการแล้ว ณ วันที่ ท่านกรอกและลงลายมือชื่อในแบบฟอร์มนี้
+ConfirmedInformation,You confirm that the above statements are true accurate and complete.,ท่านยืนยันว่า ข้อความข้างต้นเป็นความจริง ถูกต้อง และครบถ้วนสมบูรณ์
+YouAcknowledgeAgree,You acknowledge and agree that if you are a U.S. Person but the information provided in this form is false inaccurate or incomplete the Recipient has the sole discretion to terminate the financial/business relationship with you in whole or in part as deemed appropriate.," ท่านรับทราบและตกลงว่า หากท่านมีสถานะเป็นบุคคล อเมริกัน แต่ข้อมูลที่ให้ตามแบบฟอร์มนี้ เป็นข้อมูลอัน เป็นเท็จ ไม่ถูกต้องหรือ ไม่ครบถ้วนสมบูรณ์ผู้รับมีสิทธิ ใช้ดุลยพินิจแต่เพียงฝ่ายเดียวที่จะยุติความสัมพันธ์ทางการเงิน/ทางธุรกิจ กับท่าน ไม่ว่าทั้งหมดหรือบางส่วน ตามที่ผู้รับเห็น สมควร"
+YouRecipient,You agree to notify the Recipient and provide supporting documentation within 30 days after any event that causes the information you provided in this form to become incorrect. Additionally if the Recipient requests further documents/information/consent you agree to comply with such requests within the timeframe specified by the Recipient.,ท่านตกลงที่จะแจ้งให้ผู้รับ ได้ทราบและนำส่งเอกสาร ประกอบให้แก่ผู้รับ ภายใน 30 วัน หลังจากมีเหตุการณ์ เปลี่ยนแปลงอันทำให้ข้อมูลของท่านที่ระบุในแบบฟอร์มนี้ไม่ถูกต้อง และในกรณีที่ผู้รับมีการร้องขอเอกสาร/ข้อมูล/คำยินยอมเพิ่มเติม ท่านตกลงที่จะดำเนินการให้ แล้วเสร็จตามที่ได้รับการร้องขอภายในเวลาที่ผู้รับกำหนด
+YouAcknowledgeAgreeItem,You acknowledge and agree that if you fail to comply with point 3 above or if you provide false inaccurate or incomplete information regarding your status the Recipient has the sole discretion to terminate the financial/business relationship with you in whole or in part under the terms and conditions deemed appropriate by the Recipient.,ท่านรับทราบและตกลงว่า ในกรณีที่ท่านไม่ได้ดำเนินการ ตามข้อ 3 ข้างต้น หรือมีการนำส่งข้อมูลอันเป็นเท็จ ไม่ถูกต้อง หรือไม่ครบถ้วนสมบูรณ์ เกี่ยวกับสถานะ ของท่าน ผู้รับมีสิทธิใช้ดุลยพินิจแต่เพียงฝ่ายเดียวที่จะ ยุติความสัมพันธ์ทางการเงิน/ทางธุรกิจกับท่าน ไม่ว่า ทั้งหมดหรือบางส่วน ตามหลักเกณฑ์ และเงื่อนไขที่ผู้รับ เห็นสมควร
+YouAgreeGive,You irrevocably consent to the Recipient performing the following actions:,ท่านตกลงให้ความยินยอม ที่ไม่อาจยกเลิกเพิกถอนแก่ผู้รับ ในการดำเนินการดังต่อไปนี้
+DiscloseMassage,compliance with FATCA or any other laws)  tax authorities  and any governmental agencies both domestically and internationally  including the U.S. Internal Revenue Service (IRS). Such information includes your name  address  tax identification number  account number  FATCA status (whether compliant or non-compliant)  the amount of money  digital assets  or account balances  payments made to and from the account  account transaction details  the amount and type of financial products  digital assets  and/or other assets held with the Recipient and/or accounts opened through the Recipient  as well as income amounts and other information related to your financial/business relationship that may be requested by the Recipient’s group companies  domestic and/or international tax authorities  including the IRS.,เปิดเผยข้อมูลต่าง ๆ ของท่านให้แก่บริษัทในกลุ่มของ ผู้รับ (ในการปฏิบัติตาม FATCA หรือกฎหมายใดๆ) หน่วยงานจัดเก็บภาษีอากร และหน่วยงานราชการใดๆ ทั้งในประเทศ และ/หรือต่างประเทศ ซึ่งรวมถึง หน่วย งานจัดเก็บภาษีอากรของสหรัฐอเมริกา (Internal Revenue Service: IRS) ข้อมูลดังกล่าวรวมถึง ชื่อลูกค้า ที่อยู่ เลขประจำตัวผู้เสียภาษี หมายเลขบัญชี สถานะตามหลักเกณฑ์เรื่อง FATCA (คือ เป็นผู้ปฏิบัติ ตาม หรือผู้ไม่ให้ความร่วมมือ) จำนวนเงิน จำนวนสิน ทรัพย์ดิจิทัล หรือมูลค่าคงเหลือในบัญชี การจ่ายเงิน เข้า-ออกจากบัญชี รายการเคลื่อนไหวทางบัญชี จำนวนเงิน จำนวนสินทรัพย์ดิจิทัล ประเภทและมูลค่า ของผลิตภัณฑ์ทางการเงิน สินทรัพย์ดิจิทัล และ/หรือทรัพย์สินอื่น ๆ ที่มีอยู่กับผู้รับ และ/หรือเปิดบัญชี ผ่านผู้รับ ตลอดจนจำนวนรายได้ และข้อมูลอื่น ๆ ที่ เกี่ยวกับความสัมพันธ์ทางการเงิน/ทางธุรกิจที่อาจถูก ร้องขอโดยบริษัทในกลุ่มของผู้รับ หน่วยงานทางภาษี อากรในประเทศ และ/หรือต่างประเทศ ซึ่งรวมถึง IRS ด้วย
+DeductMoney,Deducting money or digital assets from your account held with or opened through the Recipient  including any income derived from such account  in the amount determined by domestic and/or international tax authorities  including the IRS  as required by law and/or regulations  including any agreements between the Recipient and such tax authorities.,หักเงินหรือสินทรัพย์ดิจิทัลจากบัญชีของท่านที่มี กับผู้ รับหรือเปิดผ่านผู้รับ รวมถึงเงินได้ที่ท่านได้รับจากบัญชี ดังกล่าวในจำนวนที่กำหนดโดยหน่วยงานจัดเก็บภาษีอากรในประเทศ และ/หรือต่างประเทศ ซึ่งรวมถึง IRS ภายใต้บังคับของกฎหมาย และ/หรือ กฎเกณฑ์ต่างๆ รวมถึงข้อตกลงใด ๆ ระหว่างผู้รับกับหน่วยงานจัดเก็บ ภาษีอากรดังกล่าว
+NecessaryDetermine,If you fail to provide the necessary information for determining your U.S. person status or the information required to be reported to the Recipient  or if you do not consent to the Recipient performing any actions  including the disclosure of information and withholding as specified in this document  the Recipient reserves the right to terminate the financial/business relationship with you  in whole or in part  at the Recipient’s sole discretion.,หากท่านไม่ให้ข้อมูลที่จำเป็นต่อการพิจารณาสถานะความเป็นบุคคลอเมริกัน (U.S. person) หรือข้อมูลที่จำเป็น ต้องรายงานให้แก่ผู้รับ หรือไม่ให้คำยินยอมให้ผู้รับดำ เนินการอื่นใดรวมถึงการเปิดเผยข้อมูลและกำรหัก ณ ที่จ่าย ตามที่ระบุในหนังสือฉบับนี้ ผู้รับมีสิทธิใช้ดุลยพินิจแต่เพียงฝ่ายเดียวที่จะยุติความสัมพันธ์ทางการเงิน/ทางธุรกิจกับท่าน ไม่ว่าทั้งหมดหรือบางส่วน ตาม ที่ผู้รับเห็นสมควร
+ConvenienceMassage,For your convenience (the assignor of digital asset fund management/customer) and to reduce your burden of submitting documents/information/consents to various companies and financial institutions that own the products represented by the Recipient individually  and in the case that you open an account with any company/financial institution through the Recipient  by this document  you acknowledge and consent to the following persons:,เพื่อความสะดวกของท่าน (ผู้มอบหมายการจัดการเงินทุน สินทรัพย์ดิจิทัล/ลูกค้า) และเป็นการลดภาระความซ้ำซ้อน ของท่านในการนำส่งเอกสาร/ข้อมูล/คำยินยอมให้กับบริษัท และสถาบันการเงินต่างๆ ที่เป็นเจ้าของผลิตภัณฑ์ที่ผู้รับ เป็นตัวแทนขายเป็นราย ๆ ไป รวมทั้งกรณีที่ท่านเปิดบัญชี กับบริษัท/สถาบันการเงินใดๆ ผ่านผู้รับ โดยหนังสือฉบับนี้ ท่านรับทราบและยินยอมให้บุคคลดังต่อไปนี้้ทั้งหมดอันได้แก่
+ManagementMassage,Management companies/funds/digital asset fund managers/any financial institutions through which you conduct financial transactions  or open deposit accounts  securities trading accounts  digital asset trading accounts  digital asset fund management accounts  digital asset custodial accounts  or use any other financial services directly or through the Recipient.,บริษัทจัดการ/กองทุน/ผู้จัดการเงินทุนสิน ทรัพย์ดิจิทัล /สถาบันการเงินใด ๆ ที่ท่านทำธุรกรรมทาง การเงินผ่าน หรือเปิดบัญชีเงินฝาก หรือ บัญชีลงทุน-ลดทุนหลัก ทรัพย์ บัญชีลงทุน-ลดทุนสินทรัพย์ดิจิทัล บัญชีกลยุทธ์จัดการ เงิน ทุนสินทรัพย์ดิจิทัล บัญชีเก็บรักษาสินทรัพย์ดิจิทัล หรือใช้บริการทางการเงินอื่นใดทั้งโดยตรงหรือผ่านผู้รับ
+SaleMassage,Other sales support persons and related parties of the aforementioned management companies/funds/digital asset fund managers/financial institutions.,ผู้สนับสนุนการขายฯ รายอื่น และผู้เกี่ยวข้องกับบริษัท จัดการ /กองทุน/ผู้จัดการเงินทุนสินทรัพย์ดิจิทัล/สถาบันการเงินดังกล่าวข้างต้น
+MemberMassage,Members of the Recipient’s financial or digital asset business group.,สมาชิกของกลุ่มธุรกิจทางการเงินหรือสินทรัพย์ดิจิทัลของผู้รับ
+AgentMassage,Representatives  related persons  or affiliates of all the aforementioned persons  both present and future.,ตัวแทน หรือผู้ที่เกี่ยวข้อง หรือบริษัทในเครือ ของบุค คลดังกล่าวข้างต้นทั้งหมด ทั้งในปัจจุบันและอนาคต
+UseInformationMassage,They have the right to use documents  information  confirmations  and consents regarding identity verification  disclosure of information  or withholding as stated in this document and referenced documents/information (hereinafter collectively referred to as “documents and information”) under relevant laws both domestic and international (including FATCA and anti-money laundering and counter-terrorism financing laws)  as if you had provided such documents and information and given confirmations/consents to all such persons. These persons and government agencies  both domestic and international  as well as all related persons  can transmit/use any of your documents and information among themselves  whether in the form of copies or original documents  and it shall be binding upon you in all respects.,มีสิทธิใช้เอกสารข้อมูล คำยืนยันและคำยินยอมใด ๆ เกี่ยวกับการแสดงตนและการเปิดเผยข้อมูล หรือหัก ณ ที่จ่าย ตามเอกสารฉบับนี้และเอกสาร/ข้อมูลที่อ้างถึง (ซึ่งต่อไปนี้จะรวมเรียกว่า “เอกสารและข้อมูล”) ตาม กฎหมายที่เกี่ยวข้องทั้งในและต่างประเทศ (รวมถึง กฎหมาย FATCA และกฎหมายป้องกันและปราบปราม การฟอกเงินและการสนับสนุนทางการเงินแก่การก่อการร้าย) เสมือนหนึ่งว่า ท่านได้มอบเอกสารและข้อมูลนั้น และได้ให้คำยืนยัน/คำยินยอมกับบุคคลดังกล่าวข้างต้น ทุกราย และให้บุคคลดังกล่าวข้างต้นและหน่วยงานราช การทั้งในและต่างประเทศและบุคคลที่เกี่ยวข้องทุกราย สามารถนำส่ง / ใช้เอกสารและข้อมูลใดๆของท่าน ระหว่างกันได้ ไม่ว่าจะอยู่ในรูปสำเนำหรือเอกสารฉบับ จริง ก็ให้มีผลผูกพันกับท่านทุกประการ
+AssessRisk,Assess Risk,ประเมินความเสี่ยง
+Riskassessmentscorer,Risk assessment scorer,ผลคะแนนประเมินความเสี่ยง	
+VerifyYourIdentity,contract agreement,ข้อตกลงสัญญา
+ConfirmEmail,Confirm Email,ยืนยันอีเมล
+IdentificationPhoto,Identification photo,ภาพถ่ายยืนยันตัวตน
+IdentityWell,Identity Verification,การยืนยันตัวตนด้วย
+ApplicantsService,Applicants for service must have 4 qualifications to provide services as follows:,ผู้ขอใช้บริการต้องมีคุณสมบัติ 4 ข้อในการให้บริการดังนี้
+ServiceMassage,1. Have an account with an identity verification service provider (IdP) \n2. Have previously made transactions with an identity verification service provider By inserting your ID card through the card reader\n3. There is a MobileApplication. of the service provider confirms Your identity on your smartphone and ready for use\n4. Have you ever taken a photo of your face on the Mobtle Application or taken a photo at a branch of an identity verification service provider?,1. มีบัญชีกับผู้ให้บริการยืนยันตัวตน (IdP) \n2. เคยทําธุรกรรมกับผู้ให้บริการยืนยันตัวตน โดยการเสียบบัตรประชาชนผ่านเครื่องอ่านบัตร\n3. มี MobileApplication ของผู้ให้บริการยืนยัน ตัวตนไว้ในสมาร์ตโฟนและพร้อมใช้งาน\n4. เคยถ่ายรูปหน้าตัวเองบน Mobtle Application หรือเคยถ่ายรูปทีสาขาของผู้ให้บริการยืนยันตัวตน
+VerifyNow,Verify Now,ยืนยันตอนนี้
+Accept,Accept,ยอมรับ
+Decline,Decline,ปฏิเสธ
+Purposes,You are verifying your identity to use \nFor the purposes of Merkle Capital \n and wish to send information from an identity verification service provider.,คุณกำลังยืนยันตัวตนเพื่อใช้ \nตามวัตถุประสงค์ของ Merkle Capital \n และประสงค์ให้ส่งข้อมูลจากผู้ให้บริการยืนยันตัวตน
+PleaseSelect,Please select a previously registered identity verification service provider. for identity verification and there is a mobile application from the service provider to confirm said identity,กรุณาเลือกผู้ให้บริการยืนยันตัวตนที่เคยลงทะเบียน ไว้เพื่อยืนยันตัวตนและมีโมบายแอปพลิเคชันของผู้ให้บริการยืนยันตัวตนดังกล่าว
+ServiceProviders,Service providers with whom you have already registered NDID can verify your identity immediately.,ผู้ให้บริการที่คุณได้ลงทะเบียน NDID ไว้แล้ว สามารถยืนยันตัวตนได้ทันที
+ServiceProvidersRequire,Service providers require you to register an NDID first and then your identity can be verified.,ผู้ให้บริการที่คุณต้องลงทะเบียน NDID ก่อน จากนั้นจึงสามารถยืนยันตัวตนได้
+PleaseProceed,Please proceed with identity verification. \nThrough the mobile application of your choice \nWithin 60 minutes and return to continue your transaction here.,กรุณาดำเนินการยืนยันตัวตน \nผ่านโมบายแอปพลิเคชั่นที่คุณเลือก \nภายใน 60 นาที และ กลับาทำรายการต่อที่นี่
+IdentityCompleted,Identity Verification Completed,การยืนยันตัวตนเรียบร้อย
+FailedIdentity,Failed to Verify Identity,ยืนยันตัวตนไม่สำเร็จ
+Cancel,Cancel,ยกเลิก
+Confirmationstepsby,Fill in OTP code sent to the registered email to verify email address,กรอกยืนยันรหัส OTP จาก email เพื่อทำการยืนยันความเป็นเจ้าของอีเมล
+ConfirmemailKYC,1. Email confirmation,1. ยืนยันอีเมล
+Forinformationpleasecontact,For information please contact customer service,สอบถามข้อมูลกรุณาติดต่อฝ่ายบริการลูกค้า
+ExampleofKYC,Example,ตัวอย่างการ KYC
+KYCstep,KYC step 1/6,KYC ขั้นตอน 1/6
+Ifyouhaveanyquestions,If you have any questions please contact us,หากมีข้อสงสัยโปรดติดต่อ
+Youraccountopeninghasnotbeencompleted,Your account opening has not been completed,การเปิดบัญชีของท่านยังไม่เสร็จสมบูรณ์
+Pleasecheckthenotesbelow,Please check the notes below,กรุณาตรวจสอบหมายเหตุด้านล่าง
+Yourinvestreducecapital,Your investment-reduced capital will be suspended.(Unapproved credentials from this date may also result in transactions being suspended.),การลงทุน-ลดทุนของคุณจะถูกระงับ (ข้อมูลยืนยันตัวตนที่ไม่ผ่านการอนุมัติตั้งแต่วันที่ดังกล่าวอาจทำให้การทำธุรกรรมถูกระงับด้วยเช่นกัน)
+Youcanupdateitmanually,(You can update it manually),(คุณสามารถอัปเดตได้ด้วยตนเอง)
+Pleaseupdateyouridentity,Please update your identity verification information before,โปรดอัพเดทช้อมูลยืนยันตัวตนของคุณก่อนวันที่
+Verifiedsuccessfully,Verified successfully,ยืนยันตัวสำเร็จ
+Pendingapproval,Pending approval,อยู่ระหว่างการอนุมัติ
+Youcantrackyouridentity,You can track your identity verification progress here. Once  all sections below are complete and all required documentation has been provided our operation team will begin reviewing your information and approving your account,คุณสามารถติดตามความคืบหน้าในการยืนยันตัวตนได้ที่นี่หลังจากทุกส่วนด้านล่างเสร็จสมบูรณ์และมีการจัดเตรียมเอกสารทั้งหมดแล้วฝ่ายปฏิบัติการจะเริ่มตรวจสอบข้อมูลและอนุมัติบัญชีของคุณ
+Proceedwithidentity ,Proceed with identity verification,ดำเนินการยืนยันตัวตน
+Transaction,Transaction,ธุรกรรม
+Ref,Ref,อ้างอิง
+Invalidcode,Invalid code Please specify again.,รหัสไม่ถูกต้อง กรุณาระบุใหม่อีกครั้ง
+EnterTheOTPsendtoyouremail,Enter The OTP fron your email at,กรอก OTP ที่ถูกส่งไปยังอีเมลของคุณที่
+EntertheverificationCode,Enter the verification Code,ป้อนรหัสยืนยัน
+enteryouremailtoverifyyouraccount,Please enter your email address to complete account verification. Ensure that the email address provided is correct and accessible. This step will enhance your security and verify your identity.,ระบุอีเมลเพื่อดำเนินการยืนยันบัญชี โปรดตรวจสอบให้แน่ใจว่าอีเมลที่ระบุนั้นถูกต้องและสามารถเข้าถึงได้ โดยขั้นตอนนี้จะช่วยยกระดับความปลอดภัยและยืนยันตัวตนของคุณ
+AddYourEmail,Add Your Email,เพิ่มอีเมลของคุณ
+InformationSent,Information requesting account opening has been sent.,ข้อมูลขอเปิดบัญชีถูกส่งไปเรียบร้อยแล้ว
+ReferenceNumber,Reference Number,หมายเลขอ้างอิง
+YourInformation,Your Information,ข้อมูลของคุณ
+NameSurname,Name - Surname,ชื่อ - นามสกุล
+Completed,Completed,เสร็จสิ้น
+TheSystemFail,The system has failed to verify your identity. \nPlease try again.,ระบบตรวจสอบการยืนยันตัวตนของท่านไม่สำเร็จ \nกรุณาลองใหม่อีกครั้ง
+TryAgain,Try again,ลองใหม่อีกครั้ง
+DoCancelNDID,Do you want to cancel your NDID?,คุณต้องการยกเลิกการทำ NDID ใช่หรือไม่
+Close,No,ไม่ใช่
+Confirm,Yes,ใช่
+additionaldetails,Please provide additional details  regarding your physical disability,โปรดระบุรายละเอียดความบกพร่องทางร่างกายเพิ่มเติม
+Disabledpeople,Do you have limitations in communication or judgment or any health impairment such as a hearing or vision impairment? which includes people with disabilities according to the Quality of Life Promotion and Development Act Disabled people B.E. 2550.,ท่านมีข้อจำกัดในการสื่อสารหรือในการตัดสินด้วยตนเองหรือมีภาวะบกพร่องทางสุขภาพอาทิผู้มีความบกพร่องทาการได้ยินหรือการมองเห็นเป็นต้นซึ่งรวมถึงคนพิการตามพระราชบัญัติส่งเสริมและพัฒนาคุณภาพชีวิตคนพิการ พ.ศ.2550
+confirmtheabilitytotransactandinvest,Do you confirm that you have the ability to transact and invest in digital assets?,ท่านยืนยันว่ามีความสามารถในการทำธุรกรรมและลงทุนสินทรัพย์ดิจิทัลหรือไม่?
+Deletedata,Delete attachments?,ลบไฟล์แนบ?
+deletetheattachmentdata,Do you want to remove the attached file?,คุณต้องการลบข้อมูลไฟล์แนบใช่หรือไม่
+Update,Updated successfully,บันทึกข้อมูลสำเร็จ	
+CannotInvest,You cannot invest.,ท่านไม่สามารถลงทุนได้
+SubmitRequestForm,Submit a request form,ส่งแบบฟอร์มคำขอ	
+ConfirmComplaint,Do you want to confirm your complaint?,ท่านต้องการยืนยันที่จะส่งคำร้องเรียนหรือไม่	
+UpdateConsent,Update Consent,อัพเดท Consent	
+EnteredWrongPasswordMoreTthan,You cannot invest.\nBecause you entered the wrong password more than 3 times.\nPlease contact admin,	ท่านไม่สามารถลงทุนได้\nเนื่องจากท่านกรอกรหัสผิดเกิน 3 ครั้ง\nกรุณาติดต่อ admin	
+BecauseIdentityNotCompleted,You cannot invest.\nBecause your identity verification has not yet been completed.\nPlease complete your identity verification.,ท่านไม่สามารถลงทุนได้\nเนื่องจากท่านยืนยันตัวตนยังไม่เสร็จสมบูรณ์\nกรุณายืนยันตัวตนให้เสร็จสมบูรณ์
+UpdatedSuccessfully,Data updated successfully,อัพเดทข้อมูลสำเร็จ	
+DownloadContract,Download Contract,ดาวโหลดสัญญาฉบับเต็ม
+AccountOpenedSuccessfully,Account Opened successfully,เปิดบัญชีสำเร็จ
+AccountOpenedSuccessfullySent,Successfully Submitted Account Opening Information.,ส่งข้อมูลเปิดบัญชีสำเร็จ
+YouWillReceive,You will receive the account opening results within 2-3 days.\n(During the company's information verification. Additional information may be requested),คุณจะได้รับผลการเปิดบัญชีภายใน 2-3 วัน \n(ระหว่างการตรวจสอบข้อมูลทางบริษัท อาจจะมีการขอข้อมูลเพิ่ม)
+GoHomePage,Go to Home Page,เข้าสู่หน้าหลัก
+DipShipMassage,1. After you have completed filling in the information to open an account until The process of verifying your identity using the Dip Ship method requires you to bring your original ID card. to the employee along with the QR Code image obtained from the Merkle system\n2. Inform the employee at the store that you want to make a Dip chip to verify your identity when opening an account\n3. Employees will scan the QR Code that customers get from Merkle's system\n4. Employees insert their ID card into the machine\n5. An employee takes your photo. While the machine reads information from the card\n6. If the employee has verified that the information and images obtained are correct and complete then the employee will Confirm your identity in the system completely\n7. The system will display the identity verification results on the Application screen.,1. หลังจากที่ท่านกรอกข้อมูลเพื่อเปิดบัญชีบนเรียบร้อยแล้วจนถึง ขั้นตอนการยืนยันตัวตนด้วยวิธี Dip ship ให้ท่านนำบัตรประชาชนตัวจริง ให้กับพนักงานพร้อมรูป QR Code ที่ได้จากระบบ Merkle\n2. แจ้งพนักงานที่ร้านว่าต้องการทำ Dip chip เพื่อยืนยันตัวตนในการเปิดบัญชี\n3. พนักงานจะสแกน QR Code ที่ลูกค้าได้จากระบบของ Merkle\n4. พนักงานนำบัตรประชาชนเสียบเข้ากับเครื่อง\n5. พนักงานทำการถ่ายรูปของท่าน ระหว่างที่เครื่องอ่านข้อมูลจากบัตร\n6. หากพนักงานตรวจสอบแล้วว่าข้อมูลและรูปภาพที่ได้มีความถูกต้องครบถ้วนดีแล้วพนักงานจะทำการ ยืนยันข้อมูลตัวตนของท่านในระบบให้เรียบร้อย\n7. ระบบจะแสดงผลการยืนยันตัวตนในหน้าจอ Application
+VerifyingBy,Verifying your Identity by,การยันยืนตัวตนด้วยวิธี
+ShowQRCode,Please show this QR Code to the staff to proceed. Confirm your identity,กรุณานำ QR Code นี้แสดงกับเจ้าหน้าที่เพื่อทำการ ยืนยันตัวตนของท่าน
+VerificationSuccessful,Identity verification  successful.,ยืนยันตัวตนสำเร็จ
+DipShipNextStep,The officer has already verified your identity with the Dip Ship process. You can press the Next button to go to the next step.,เจ้าหน้าที่ได้ทำการยืนยันตัวตนของท่านด้วย กระบวนการ Dip ship เรียบร้อยแล้ว ท่านสามารถกดปุ่ม ถัดไป เพื่อไปยังขั้นตอนถัดไป
+SystemFailVerify,The system has failed to verify your identity. Please try again.,ระบบตรวจสอบการยืนยันตัวตนของท่านไม่สำเร็จ กรุณาลองใหม่อีกครั้ง
+ThaiIDMassage,It is a Thai government application used to verify your identity online. It is convenient and safe to access government services online. It uses your national identification number as an identity certifier.,เป็นแอปพลิเคชันรัฐบาลไทยที่ใช้\nในการยืนยันตัวตนออนไลน์มีความสะดวก\nและปลอดภัยในการเข้าถึงบริการราชการออนไลน์ใช้หมายเลขประจำตัวประชาชนเป็นตัวรับรองตัวตน
+StartVerifying,Start verifying your identity,เริ่มยืนยันตัวตน
+ChooseVerification,Choose your Identity Verification,เลือกรูปแบบยืนยันตัวตน
+ConfirmIdentityThrough,Confirm your identity through an identity verification service provider.,ยืนยันตัวตนผ่านผู้ให้บริการยืนยันตัวตน
+ConfirmIDCard,Confirm your identity through the ID card reader with the official.,ยืนยันตัวตนผ่านเครื่องอ่านบัตร ปชช กับเจ้าหน้าที่
+VerifyYourThrough,Verify your identity through,ยืนยันตัวตนผ่าน
+SingIn,Sign in,เข้าสู่ระบบ
+HelloWelcomeBack,Hello Welcome back to Merkle,สวัสดี ยินดีต้อนรับสู่ Merkle
+Password,Password,รหัสผ่าน
+EnterValidemail,Please enter valid email,กรุณากรอกอีเมลที่ถูกต้อง
+Entervalidpassword,Please enter valid Password,กรุณากรอกรหัสผ่านที่ถูกต้อง
+ForgotPassword,Forgot Password?,ลืมรหัสผ่าน?
+Login,Login,เข้าสู่ระบบ
+OrSignWith,Or sign in with,หรือเข้าสู่ระบบด้วย
+Skip,Skip,ข้าม
+GuestMode,Guest Mode,โหมดผู้เยี่ยมชม
+DontAccount,Don't have an account?,ยังไม่มีบัญชี?
+Register,Register,การลงทะเบียน
+DisclosureInformation,Disclosing information and reporting risks of digital asset business operators,การเปิดเผยข้อมูลและการแจ้งความเสี่ยงของ \nผู้ประกอบธุรกิจสินทรัพย์ดิจิทัล
+Acknowledge,Acknowledge,รับทราบ
+PleaseFillDetailsRegister,Create Account,สร้างบัญชี
+ConfirmPassword,Confirm Password,ยืนยันรหัสผ่าน
+AgentCode,Sale Code (Optional),รหัสตัวแทนขาย (ถ้ามี)
+WhatMember,Which type of account do you want to register?,ท่านต้องการสมัครสมาชิกในรูปแบบใด
+Individual,Individual,บุคคลธรรมดา
+CurrentVersion,Current Version,เวอร์ชั่นปัจจุบัน
+Corporation,Corporate,นิติบุคคล
+IReadAccept,I have read,ฉันได้อ่านและยอมรับ
+Requirements,Terms & Conditions,ข้อกำหนด
+MerkleServices,with Merkle Capital services,การให้บริการของ Merkle Capital แล้ว
+SignUp,Register,ลงทะเบียน
+UserAgreement,User Agreement,ข้อตกลงผู้ใช้บริการ
+InformationRequired,Information Required to Verify Identity,ข้อมูลที่ต้องใช้ยืนยันตัวตน
+IDCard,ID card,บัตรประจำตัวประชาชน
+FaceConfirmsIdentity,Face Confirms Identity,ใบหน้ายืนยันตัวตน
+BankAccount,Bank Account,บัญชีธนาคาร
+DisclosureAndRisk,Disclosing information and reporting risks of digital asset business operators,การเปิดเผยข้อมูลและแจ้งความเสี่ยงของผู้ประกอบธุรกิจสินทรัพย์ดิจิทัล
+MerkleAccountA,Merkle Account B,Merkle Account B
+Merkle_Account_A,Merkle Account A,Merkle Account A
+disclosureInformationText,"<p><strong>การเปิดเผยข้อมูลและการแจ้งความเสี่ยงของผู้ประกอบธุรกิจสินทรัพย์ดิจิทัล</strong></p><p><br /><strong>1. การประเมินความแข็งแกร่งของผู้ประกอบธุรกิจสินทรัพย์ดิจิทัล</strong><br />ผู้ใช้บริการสามารถตรวจสอบฐานะทางการเงินของผู้ประกอบธุรกิจสินทรัพย์ดิจิทัลได้จากงบการเงินและผลประกอบการของผู้ประกอบธุรกิจที่เผยแพร่บนเว็บไซต์ของผู้ประกอบธุรกิจ นอกจากนี้ ควรพิจารณาข้อมูลอื่นๆ ประกอบการตัดสินใจใช้บริการด้วย เช่น คุณภาพของการให้บริการ และการจัดการข้อร้องเรียน เป็นต้น</p><p><br /><strong>2. การเก็บรักษาทรัพย์สินของผู้ใช้บริการ</strong><br />ผู้ประกอบธุรกิจสินทรัพย์ดิจิทัลไม่ได้เป็นสถาบันการเงินตามกฎหมายว่าด้วยสถาบันคุ้มครองเงินฝาก และการฝากเงินและสินทรัพย์ดิจิทัลไว้กับผู้ประกอบธุรกิจสินทรัพย์ดิจิทัลไม่ใช่เงินฝากที่ได้รับความคุ้มครองตามกฎหมายว่าด้วยสถาบันคุ้มครองเงินฝาก โดยหากเกิดความเสียหายใดๆ กับผู้ประกอบธุรกิจสินทรัพย์ดิจิทัลผู้ใช้บริการอาจไม่ได้รับคืนทรัพย์สินจากผู้ประกอบธุรกิจครบทั้งจำนวนในทันที</p><p><br /><strong>3. การเก็บรักษาสินทรัพย์ดิจิทัลไว้กับผู้ให้บริการอื่น</strong><br />ผู้ประกอบธุรกิจมีการเก็บรักษาสินทรัพย์ดิจิทัลไว้กับผู้ให้บริการรับฝากสินทรัพย์ดิจิทัล (third-party custodian) ดังต่อไปนี้</p><p>การกํากับดูแลของหน่วยงานกํากับดูแลในประเทศที่จดทะเบียนจัดตั้ง<br />ชื่อผู้ให้บริการ<br /><strong>Coinbase Custody Trust Company&comma LLC</strong></p><p>ประเทศหรือมลรัฐที่จดทะเบียนจัดตั้ง<br /><strong>The United States of America/ New York</strong></p><p>หน่วยงานกํากับดูแลในประเทศที่จดทะเบยีนจัดตั้ง<br /><strong>New York Department of Financial Service</strong></p><p>ใบอนุญาตที่ได้รับ<br /><strong>Limited Purpose Trust Charter</strong></p><p>เว็บไซต์ของผู้ให้บริการ/ข้อมูลอื่นที่เกี่ยวข้อง<br /><a href=""https://www.coinbase.com/prime/custody""><strong>https://www.coinbase.com/prime/custody</strong></a></p>","<p><strong>การเปิดเผยข้อมูลและการแจ้งความเสี่ยงของผู้ประกอบธุรกิจสินทรัพย์ดิจิทัล</strong></p><p><br /><strong>1. การประเมินความแข็งแกร่งของผู้ประกอบธุรกิจสินทรัพย์ดิจิทัล</strong><br />ผู้ใช้บริการสามารถตรวจสอบฐานะทางการเงินของผู้ประกอบธุรกิจสินทรัพย์ดิจิทัลได้จากงบการเงินและผลประกอบการของผู้ประกอบธุรกิจที่เผยแพร่บนเว็บไซต์ของผู้ประกอบธุรกิจ นอกจากนี้ ควรพิจารณาข้อมูลอื่นๆ ประกอบการตัดสินใจใช้บริการด้วย เช่น คุณภาพของการให้บริการ และการจัดการข้อร้องเรียน เป็นต้น</p><p><br /><strong>2. การเก็บรักษาทรัพย์สินของผู้ใช้บริการ</strong><br />ผู้ประกอบธุรกิจสินทรัพย์ดิจิทัลไม่ได้เป็นสถาบันการเงินตามกฎหมายว่าด้วยสถาบันคุ้มครองเงินฝาก และการฝากเงินและสินทรัพย์ดิจิทัลไว้กับผู้ประกอบธุรกิจสินทรัพย์ดิจิทัลไม่ใช่เงินฝากที่ได้รับความคุ้มครองตามกฎหมายว่าด้วยสถาบันคุ้มครองเงินฝาก โดยหากเกิดความเสียหายใดๆ กับผู้ประกอบธุรกิจสินทรัพย์ดิจิทัลผู้ใช้บริการอาจไม่ได้รับคืนทรัพย์สินจากผู้ประกอบธุรกิจครบทั้งจำนวนในทันที</p><p><br /><strong>3. การเก็บรักษาสินทรัพย์ดิจิทัลไว้กับผู้ให้บริการอื่น</strong><br />ผู้ประกอบธุรกิจมีการเก็บรักษาสินทรัพย์ดิจิทัลไว้กับผู้ให้บริการรับฝากสินทรัพย์ดิจิทัล (third-party custodian) ดังต่อไปนี้</p><p>การกํากับดูแลของหน่วยงานกํากับดูแลในประเทศที่จดทะเบียนจัดตั้ง<br />ชื่อผู้ให้บริการ<br /><strong>Coinbase Custody Trust Company&comma LLC</strong></p><p>ประเทศหรือมลรัฐที่จดทะเบียนจัดตั้ง<br /><strong>The United States of America/ New York</strong></p><p>หน่วยงานกํากับดูแลในประเทศที่จดทะเบยีนจัดตั้ง<br /><strong>New York Department of Financial Service</strong></p><p>ใบอนุญาตที่ได้รับ<br /><strong>Limited Purpose Trust Charter</strong></p><p>เว็บไซต์ของผู้ให้บริการ/ข้อมูลอื่นที่เกี่ยวข้อง<br /><a href=""https://www.coinbase.com/prime/custody""><strong>https://www.coinbase.com/prime/custody</strong></a></p>"
+TermsOfServiceText,"<p>ข้อตก​​ลงผู้ใช้บริการ<br />ข้อตกลงฉบับนี้ทำขึ้นระหว่าง บริษัท เมอร์เคิล แคปปิตอล จำกัด (ซึ่งต่อไปนี้เรียกว่า """"บริษัท"""") สำนักงานใหญ่ตั้งอยู่เลขที่ 944 มิตรทาวน์ ออฟฟิศ ทาวเวอร์ ชั้น 16 ห้องเลขที่ 1605 ถนนพระราม 4 แขวงวังใหม่ เขตปทุมวัน กรุงเทพฯ 10330 ฝ่ายหนึ่ง กับ ลูกค้าซึ่งเป็นผู้ใช้บริการ (ซึ่งต่อไปนี้เรียกว่า """"ลูกค้า""""อีกฝ่ายหนึ่ง<br />โดยลูกค้ามีความประสงค์จะให้บริษัทจัดการเงินทุนสินทรัพย์ดิจิทัล โดยยินยอมที่จะปฏิบัติตามกฎระเบียบข้อบังคับเกี่ยวกับสินทรัพย์ดิจิทัลและ ผู้จัดการเงินทุนสินทรัพย์ดิจิทัล บริษัทและลูกค้าจึงได้ตกลงทำข้อตกลงกันโดยมีเงื่อนไขและรายละเอียดดังต่อไปนี้<br />1. ในข้อตกลงนี้ คำว่า<br /><br />""""สินทรัพย์ดิจิทัล"""" ให้หมายความรวมถึงคริปโทเคอร์เรนซีและโทเคนดิจิทัลหรือสินทรัพย์ดิจิทัลอื่นใดที่สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์จะกำหนด<br />""""ผู้จัดการเงินทุนสินทรัพย์ดิจิทัล"""" ให้หมายความรวมถึง<br />บุคคลซึ่งเข้าจัดการเงินทุนหรือแสดงต่อบุคคลทั่วไปว่าพร้อมจะรับจัดการเงินทุนให้แก่บุคคลอื่นเพื่อแสวงหาประโยชน์จากสินทรัพย์ดิจิทัลโดยกระทำเป็นทางค้าปกติแต่ไม่รวมถึงการจัดการเงินทุนสินทรัพย์ดิจิทัลในลักษณะที่คณะกรรมการ ก.ล.ต. ประกาศกำหนด<br />""""บริการ"""" ให้หมายความรวมถึง การรับจัดการเงินทุนสินทรัพย์ดิจิทัล<br />""""ลูกค้า"""" ให้หมายความรวมถึง ลูกค้าที่ได้ลงทะเบียนสร้างบัญชีผ่านทางเว็บไซต์บริษัทโดยตกลงและยอมรับเงื่อนไขและข้อกำหนดที่ระบุไว้ภายใต้ข้อตกลงฉบับนี้และยอมรับว่าลูกค้าจะรับความเสี่ยงเรื่องผลตอบแทนในการลงทุนจากการจัดการเงินทุนสินทรัพย์ดิจิทัลในเว็บไซต์และ Application ของบริษัท<br />""""เว็บไซต์"""" (Website) หมายถึง merkle.capial หรือเว็บไซต์อื่น ๆ ที่บริษัทจะแจ้งให้ลูกค้าทราบ<br />""""สำนักงาน ก.ล.ต."""" หมายถึง สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์<br />""""หมายเลขยืนยันส่วนบุคคล"""" (PINs) หมายถึง หมายเลขรหัสประจำตัวส่วนบุคคลทางอิเล็กทรอนิกส์ของลูกค้าที่บริษัทกำหนดไว้ เพื่อให้บริษัทจัดการเงินทุนสินทรัพย์ดิจิทัลภายใต้เงื่อนไขตามข้อตกลงฉบับนี้<br />2. การสร้างบัญชีผู้ใช้งาน<br />2.1 คุณสมบัติลูกค้า<br /><br />&nbsp;&nbsp;1.บุคคลธรรมดาที่มีอายุตั้งแต่ 20 (ยี่สิบ) ปีบริบูรณ์แต่ไม่รวมถึงบุคคลธรรมดาที่มีสัญชาติอเมริกัน<br /><br />&nbsp;&nbsp;2.นิติบุคคลซึ่งจัดตั้งขึ้นตามกฎหมายไทย หรือนิติบุคคลต่างประเทศแต่ไม่รวมถึงนิติบุคคลที่จดทะเบียนในประเทศสหรัฐอเมริกา<br /><br />2.2 การลงทะเบียนบัญชีผู้ใช้<br />(1) เพื่อใช้บริการของบริษัท ลูกค้าต้องลงทะเบียนในเว็บไซต์ของบริษัทด้วย<br />การสร้างบัญชีผู้ใช้ โดยกรอกข้อมูล ส่วนบุคคล (ข้อมูลการแสดงตน) ตามนโยบายการรับลูกค้าของบริษัทและการปฏิบัติตามกฎหมายฟอกเงินและกฎหมายป้องกันและปราบปรามการสนับสนุนทางการเงินแก่การก่อการร้าย และการแพร่ขยายอาวุธที่มีอานุภาพทำลายล้างสูง เช่น ชื่อนามสกุล สัญชาติ เลขประจำตัวประชาชน เลขที่หนังสือเดินทาง หมายเลขโทรศัพท์มือถือ ที่อยู่ วันเกิด อาชีพ ที่มาระดับรายได้ อีเมลและข้อมูลอื่น ๆ ที่เกี่ยวข้องให้ถูกต้อง<br />&nbsp;&nbsp;1.ลูกค้าตกลงและยอมรับว่าเป็นดุลยพินิจฝ่ายเดียวของบริษัทในการอนุมัติบัญชีผู้ใช้งาน และบริษัทอาจปฏิเสธการสร้างบัญชีผู้ใช้ของลูกค้าหรือจำกัดการแลกเปลี่ยนที่ลูกค้ามีสิทธิและรักษาไว้ตลอดการถือบัญชี<br /><br />&nbsp;&nbsp;2.ลูกค้าต้องให้ข้อมูลส่วนบุคคลของลูกค้า และในการส่งข้อมูลส่วนบุคคลดังกล่าวให้บริษัทนั้น ลูกค้ารับรองว่า ข้อมูลทั้งหมดนั้น ถูกต้องเป็นจริง และลูกค้าตกลงที่จะแจ้งปรับปรุงข้อมูลดังกล่าวให้เป็นปัจจุบัน กรณีมีการเปลี่ยนแปลงข้อมูล<br /><br />&nbsp;&nbsp;3.ลูกค้ายินยอมที่จะแจ้งและจัดหาข้อมูลดังนี้ พร้อมทั้งจัดทำคำชี้แจงเพื่ออธิบายรายละเอียดเกี่ยวกับข้อมูลดังกล่าวให้แก่บริษัท สำนักงานก.ล.ต. หรือหน่วยของรัฐอื่นใดที่มีอำนาจตามกฎหมาย เมื่อบริษัท และ/หรือ หน่วยงานต่าง ๆ ดังกล่าวร้องขอ หรือเพื่อให้เป็นไปตามหลักเกณฑ์ที่หน่วยงานดังกล่าวกำหนด<br /><br />(4.1) ข้อมูลที่สามารถระบุความมีตัวตนที่แท้จริงของลูกค้า และ/หรือผู้รับประโยชน์จากการจัดการเงินทุนสินทรัพย์ดิจิทัลของลูกค้า ทุกรายทุกทอด<br />(4.2) วัตถุประสงค์ในการลงทุนของลูกค้า<br />2.3 การใช้งานบัญชี<br /><br />&nbsp;&nbsp;1.ลูกค้าตกลงที่จะผูกพันตามเงื่อนไขและข้อตกลงบนเว็บไซด์ทุกประการ ทั้งนี้ ให้รวมไปถึง แต่ไม่จำกัดเพียงการใช้งานบนเว็บไซต์ การใช้ลายมือชื่ออิเล็กทรอนิกส์ การใช้ข้อตกลงการคลิกผ่าน (clickwarp) เพื่อตกลงตามข้อสัญญา การแก้ไขสัญญา ข้อตกลง เงื่อนไข ข้อบังคับรายละเอียดอื่นใดที่มีลักษณะคล้ายคลึงกันที่ปรากฏบนเว็บไซต์ และเพื่อการทำธุรกรรมหรือยกเลิกการทำธุรกรรม หรือกระทำการอื่นใดที่เป็นการแสดงเจตนาของลูกค้าผ่านทางเว็บไซต์ โดยลูกค้าตกลงว่าการกดยอมรับหรือตกลง หรือกระทำการอื่นใดบนนเว็บไซต์ เป็นการลงลายมือชื่อ อิเล็กทรอนิกส์ที่สามารถแสดงเจตนาของลูกค้าเข้าผูกพันตามสัญญารวมไปถึงยอมรับว่าการนำเข้าข้อมูลส่วนตัวของลูกค้า ลูกค้าแสดงเจตนา ด้วยตนเองที่จะส่งมอบเอกสารหรือข้อมูลส่วนตัวเพื่อให้เกิดความผูกพันธ์<br /><br />&nbsp;&nbsp;2.ลูกค้าตกลงที่จะรับผิดชอบในการเก็บรักษารหัสประจำตัว(Pins) รหัสประจำตัวผู้ใช้ (""""User ID"""") และรหัสผ่าน (""""Password"""")โปรแกรมเชื่อมต่อระหว่างเครื่องคอมพิวเตอร์ (API) ของตนไว้เป็นความลับ หากมีผู้ใดนำรหัสประจำตัว รหัสประจำตัวผู้ใช้ และรหัสผ่านของลูกค้าไปใช้ในการดูข้อมูล และ/หรือส่งคำสั่งดำเนินการจัดการเงินทุนสินทรัพย์ดิจิทัลไม่ว่าในกรณีใด ๆ ลูกค้าตกลงที่จะรับผิดชอบสำหรับการกระทำดังกล่าวเองทั้งสิ้นลูกค้าตกลงและยอมรับว่าลูกค้ามีหน้าที่เก็บรักษารหัสประจำตัว รหัสประจำตัวผู้ใช้และรหัสผ่านของตนไว้เป็นความลับ และป้องกันไม่ให้บุคคลอื่นนำรหัสประจำตัว รหัสประจำตัวผู้ใช้ และรหัสผ่านไปใช้<br /><br />&nbsp;&nbsp;3.ลูกค้าต้องรับผิดชอบเพียงฝ่ายเดียวต่อการสูญหาย หรือการถูกล่วงละเมิดในข้อมูลและ/หรือข้อมูลส่วนตัวที่อาจส่งผลให้เกิดการเข้าถึงบัญชีผู้ใช้ของลูกค้าโดยไม่ได้รับอนุญาตจากบุคคลภายนอก รวมถึงความเสี่ยงจากการสูญเสียเงินที่มีอยู่ในบัญชีของลูกค้าและบัญชีธนาคารใด ๆ และบัตรเครดิตที่เชื่อมกับบัญชีผู้ใช้ของลูกค้า แต่ทั้งนี้บริษัทจะรับผิดชอบกรณีการสูญหาย หรือการถูกล่วงละเมิดในข้อมูล ดังกล่าวเกิดจากความผิดพลาดของบริษัท<br />&nbsp;&nbsp;4.ลูกค้าต้องรับผิดชอบเพียงฝ่ายเดียวในการปรับปรุงที่อยู่อีเมล และข้อมูลการติดต่อให้เป็นปัจจุบัน ในหน้าบัญชีผู้ใช้ของลูกค้า<br /><br />&nbsp;&nbsp;5.บริษัทจะไม่รับผิดชอบไม่ว่ากรณีใดต่อการสูญหายใด ๆ ที่ลูกค้าได้รับจากการถูกล่วงละเมิดบัญชีผู้ใช้ การเข้าสู่ระบบ หรือข้อมูลส่วนตัวยกเว้นเป็นกรณีที่เกิดจากความผิดอย่างร้ายแรง หรือการจงใจละเลยการปฏิบัติหน้าที่ของบริษัท<br /><br />&nbsp;&nbsp;6.ในกรณีที่ลูกค้ามีเหตุอันควรสงสัยว่า ข้อมูลของลูกค้าในบัญชีผู้ใช้ถูกล่วงละเมิดลูกค้าต้องติดต่อหาบริษัทในทันทีที่ merkle.capital หรือตามช่องทางที่บริษัทกำหนด โดยหากมีการเปลี่ยนแปลงในอนาคต บริษัทขอสงวนสิทธิ์ที่จะไม่แจ้งล่วงหน้า โดยจะประกาศบนเว็บไซต์ของบริษัทต่อไป<br /><br />การให้สิทธิแบบจำกัด<br /><br />(7.1) บริษัทอนุญาตให้สิทธิแก่ลูกค้าอย่างจำกัด ไม่ใช่สิทธิแต่เพียงผู้เดียวและไม่สามารถโอนเปลี่ยนมือได้ ในการเข้าถึงและใช้เนื้อหารวมถึงข้อมูลที่แสดงไว้บนเว็บไซต์ (ซึ่งต่อไปนี้รวมเรียกว่า """"เนื้อหา"""") เฉพาะเพื่อจุดประสงค์ที่อนุญาต และสำหรับการใช้บริการของบริษัท ภายใต้เงื่อนไขและข้อกำหนดที่บริษัทระบุไว้เป็นการเฉพาะ ทั้งนี้ ห้ามลูกค้าใช้เนื้อหาดังกล่าว เพื่อจุดประสงค์อื่นนอกเหนือจากที่ระบุไว้<br />(7.2) ลูกค้าตกลงและยินยอมว่า สิทธิและสิทธิประโยชน์ในเนื้อหา โลโก้เกี่ยวกับบริการของบริษัท หรือทุกข้อมูลที่นำเสนอไว้บนเว็บไซต์รวมถึงทรัพย์สินทางปัญญาอื่น เช่น ลิขสิทธิ์ เครื่องหมายการค้าเครื่องหมายจดทะเบียน หรือไม่จดทะเบียนอื่น ๆ (เรียกรวมกันว่า """"IPRE"""") ยังคงเป็นทรัพย์สินของบริษัทและผู้ให้ใช้สิทธิอื่น<br />(7.3) ลูกค้าตกลงและยอมรับว่าจะไม่คัดลอก โอน จำหน่าย ขาย อนุญาต วิศวกรรมย้อนกลับ ดัดแปลง เผยแพร่ หรือมีส่วนในการโอนหรือการขาย หรือสร้างงานต่อเนื่อง หรือใช้ประโยชน์จาก IPRS ไม่ว่าทั้งหมดหรือบางส่วน โดยไม่ได้รับความยินยอมเป็นลายลักษณ์อักษรจากบริษัท และ/หรือผู้ให้ใช้สิทธิ<br />(8) ความถูกต้องของเว็บไซต์<br />(8.1) บริษัทจะรับผิดชอบต่อข้อมูลที่เปิดเผยทั้งหมดบนเว็บไซต์ ซึ่งลูกค้าอาจใช้ข้อมูลในการใช้บริการกรณีเกิดข้อผิดพลาดทางด้านเทคนิค หรือความผิดพลาดจากการพิมพ์ที่เกิดจากบริษัท แต่ทั้งนี้ ทางบริษัทไม่ได้ให้คำรับรอง หรือคำยืนยันเพื่อจูงใจให้ลูกค้าตัดสินใจดำเนินธุรกรรมใด ๆ ซึ่งเป็นการตัดสินใจโดยใช้คุลยพินิจของลูกค้าแต่ฝ่ายเดียว<br />(8.2) กรณีบริษัทเปลี่ยนแปลงข้อมูลเกี่ยวกับนโยบายผลิตภัณฑ์และการให้บริการ หรือข้อมูลสำคัญที่เกี่ยวข้องกับการใช้บริการของบริษัทเช่น ค่าธรรมเนียม หลักการกัดเลือกสินทรัพย์ หรือข้อมูลสำคัญเกี่ยวกับบริษัท บริษัทจะแจ้งให้ลูกค้าทราบล่วงหน้า<br />(8.3) กรณีมีการเชื่อมโยงข้อมูลไปยังเนื้อหาของบุคคลภายนอก (เช่น เว็บไซต์ของบุคคลภายนอก) เพื่อความสะดวกของเว็บไซต์ของบริษัท แต่เนื้อหาข้อมูลดังกล่าวไม่ได้ถูกควบคุมโดยบริษัท กรณีดังกล่าว ลูกค้ารับทราบและยินยอมว่า บริษัทจะไม่รับผิดชอบ หรือรับผิดในลักษณะใด ๆ ต่อข้อมูล เนื้อหา หรือการบริการที่มีอยู่ในเนื้อหาหรือเว็บไซต์ของบุคคลภายนอกที่เข้าถึงหรือเชื่อมต่อ กับเว็บไซต์ของบริษัท<br />(9) การใช้งานต้องห้าม<br />(0.1) การใช้บริการของบริษัท และปฏิสัมพันธ์ระหว่างลูกค้า ผู้ใช้รายอื่น และบุคคลภายนอก ลูกค้ารับประกันว่า ลูกค้าจะไม่ดำเนินการใดๆ ที่เกี่ยวข้องการใช้งานต้องห้าม ที่กำหนดไว้ในภาคผนวก 1<br />10.2) บริษัทสงวนสิทธิ์ในการติดตาม ทบทวน คืน ยับยั้ง และ/หรือ เปิดเผยข้อมูลใด ๆ ที่จำเป็นได้ตลอดเวลาตามกฎหมาย ข้อบังคับมาตรการลงโทษ กระบวนการดำเนินการตามกฎหมาย หรือคำสั่งของรัฐที่เหมาะสม ในส่วนที่เกี่ยวข้องกับการใช้งานต้องห้าม<br />(9.3) บริษัทขอสงวนสิทธิและเป็นดุลยพินิจฝ่ายเดียวในการยกเลิก และ/หรือ ยับยั้งบัญชีผู้ใช้ และ/หรือ ปิดกั้นธุรกรรมใด ๆหรือระงับและรักษาเงินทันที กรณีบัญชีผู้ใช้งานของลูกค้าถูกใช้เกี่ยวข้องกับการใช้งานต้องห้าม โดยไม่ต้องบอกกล่าวล่วงหน้า (10) การระงับชั่วคราว การสิ้นสุด และการยกเลิกการเข้าใช้บริการ<br />(10.1) เป็นดุลยพินิจฝ่ายเดียวของบริษัท ซึ่งบริษัทอาจ (ก) ระงับชั่วคราว จำกัด หรือยุติการเข้าถึงการบริการทั้งหมดหรือบางส่วนและ/หรือ (ข) ปิด หรือ ยกเลิกบัญชีผู้ใช้ของลูกค้า ในกรณีต่าง ๆ เช่น<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;1.บริษัทถูกกำหนดให้ดำเนินการดังกล่าว ตามหมายศาล คำสั่งศาล หรือคำสั่งที่ออกโดยรัฐ หรือ<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;2.บริษัทสงสัยว่า ลูกค้าใช้บัญชีผู้ใช้ของลูกค้า ในการดำเนินธุรกิจที่ต้องห้าม การใช้งานต้องห้าม หรือการใช้งานที่มีเงื่อนไข หรือ<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;3.การใช้บัญชีผู้ใช้ของลูกค้าอยู่ระหว่างการดำเนินคดี การสอบสวน หรือการดำเนินการโดยรัฐ หรือ<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;4.บริษัทได้ประเมินความเสี่ยงของการไม่ปฏิบัติตามระเบียบกฎหมายที่เกิดจากกิจกรรมที่ลูกค้าดำเนินการผ่านบัญชีผู้ใช้ของลูกค้าที่สูงขึ้น หรือ<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;5.ผู้ให้บริการแก่บริษัทไม่สามารถรองรับการใช้งานของลูกค้า หรือ<br />&nbsp;&nbsp;&nbsp;&nbsp;6.ลูกค้ากระทำการที่บริษัทเห็นว่าขัดขวางการควบคุมของบริษัทไม่ว่ากรณีใด เช่น การเปิดบัญชีผู้ใช้หลายบัญชีหรือใช้โปรโมชันที่บริษัทเสนอในทางที่ผิด เป็นต้น<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;7.ลูกค้าฝ่าฝืนนโยบายหรือคำสั่งใด ๆ ที่บริษัทแจ้งให้ลูกค้าทราบตามแต่ระยะเวลา<br /><br />(10.2) หากบริษัทระงับการใช้ชั่วคราว หรือปิดบัญชีผู้ใช้ของลูกค้า หรือยุติการใช้บริการของบริษัท ไม่ว่าด้วยเหตุผลใดบริษัทจะแจ้งการดำเนินการดังกล่าวไปยังลูกค้า ยกเว้นเป็นกรณีที่มีคำสั่งศาล หรือกระบวนการทางกฎหมายกำหนด ห้ามไม่ให้บริษัทแจ้งเตือนลูกค้า ลูกค้ารับทราบว่าการตัดสินใจของบริษัทในการดำเนินการใดๆ ตามที่ระบุไว้ในข้อ 10อาจดำเนินการภายใต้กฎเกณฑ์ที่เป็นความลับ ซึ่งจำเป็นต่อการจัดการความเสี่ยง และนโยบายความปลอดภัยอื่นของบริษัท ลูกค้าตกลงว่าบริษัทไม่มีหน้าที่เปิดเผยรายละเอียดของการจัดการความเสี่ยง และกระบวนการรักษาความปลอดภัยต่อลูกค้า<br /><br />&nbsp;&nbsp;(10.3) ลูกค้าอาจยกเลิกบัญชีผู้ใช้ของลูกค้าในเวลาใดก็ได้ โดยติดต่อบริษัทด้วยตนเอง แจ้งความประสงค์จะขอปิดบัญชีและดำเนินการการถอนเงินออกจากบัญชีให้หมด โดยลูกค้าจะไม่เสียค่าใช้จ่ายสำหรับการยกเลิกบัญชีผู้ใช้นั้นแต่การยกเลิกบัญชีผู้ใช้นี้ลูกค้าจะไม่หลุดพ้นจากความรับผิด หรือความรับผิดชอบในการชำระเงินที่ยังค้างชำระกับบริษัท<br /><br />&nbsp;&nbsp;(10.4)ลูกค้าอนุญาตให้บริษัทยกเลิกและระงับธุรกรรมที่กำลังดำเนินการในขณะที่แจ้งยกเลิกบัญชีผู้ใช้ของลูกค้า<br /><br />(11) ความเป็นส่วนตัวของผู้ใช้รายอื่น<br />&nbsp;&nbsp;(11.1) หากลูกค้าได้รับข้อมูลเกี่ยวกับผู้ใช้งานรายอื่นผ่านการใช้บริการของบริษัท ลูกค้าจะต้องเก็บข้อมูลดังกล่าวเป็นความลับและใช้ข้อมูลนั้นเฉพาะเกี่ยวข้องกับการบริการของบริษัท<br /><br />&nbsp;&nbsp;(11.2) ลูกค้าต้องรับประกันและปกป้องบริษัทจากการฟ้องร้อง การร้องเรียนจากผู้ใช้อื่น สำหรับความเสียหายและค่าชดเชยที่เกิดจากการใช้ข้อมูลที่ได้รับของลูกค้า<br /><br />3.ความคิดเห็นของลูกค้า แบบสอบถาม ข้อร้องเรียน<br />หากลูกค้ามีความคิดเห็น คำถาม หรือ ข้อร้องเรียน โปรคติดต่อบริษัทผ่านทางเว็บไซต์ของบริษัท ที่ merklecapital หรือที่ บริษัท เมอร์เคิล แคปปิตอลจำกัด ตั้งอยู่เลขที่ 944 มิตรทาวน์ ออฟฟิศ ทาวเวอร์ ชั้น 16 ห้องเลขที่ 1608 ถนนพระราม 4 แขวงวังใหม่ เขตปทุมวัน กรุงเทพฯ 10330<br />เมื่อติดต่อบริษัทโปรดแจ้งชื่อ ที่อยู่ และข้อมูลที่บริษัทอาจต้องใช้ระบุตัวตนของลูกค้า บัญชีผู้ใช้ของลูกค้า และธุรกรรม ที่เกี่ยวข้องกับความคิดเห็นคำถาม หรือข้อร้องเรียนที่ส่งมา<br />4.ข้อกำหนดทั่วไป<br />&nbsp;&nbsp;4.1 ข้อตกลงการเปิดเผยข้อมูล<br />ในกรณีที่บริษัทต้องปฏิบัติตามกฎหมาย คำสั่ง คำพิพากษา พันธะสัญญา หรือข้อตกลงใด ๆ หรือในกรณีมีเหตุอันควร ไม่ว่าจะเกิดขึ้นแล้วในขณะนี้ หรือจะเกิดขึ้นในอนาคต ลูกค้าตกลงยินยอมให้บริษัทสามารถเปิดเผยข้อมูล เกี่ยวกับ (1) ความมีตัวตนที่แท้จริงของลูกค้า และ/หรือ ผู้รับผลประโยชน์ที่แท้จริงจากการใช้บริการหรือทำธุรกรรมกับบริษัท (2) การใช้บริการหรือทำธุรกรรมกับบริษัทตามคำขอฉบับนี้ (3)<br />วัตถุประสงค์ในการทำธุรกรรมตามคำขอฉบับนี้ และ (4) ข้อมูลหรือเอกสารใด ๆ ที่เกี่ยวข้องกับการทำธุรกรรมตามคำขอฉบับนี้ ให้แก่ (ก) รัฐหรือหน่วยงานของรัฐ ทั้งในและต่างประเทศ (ข) หน่วยงานกำกับดูแล (ค) คู่สัญญาของบริษัท (ง) บุคคลหรือบริษัทที่เกี่ยวข้อง (Afliates) (จ)พนักงาน ลูกจ้าง หรือผู้รับจ้างของบริษัทและบริษัทที่เกี่ยวข้องได้ รวมถึงยินยอมให้บริษัทตรวจสอบข้อมูลของลูกค้า หรือดำเนินการใด ๆเท่าที่จำเป็นสำหรับการปฏิบัติตามกฎหมาย คำสั่ง คำพิพากษา พันธะสัญญา หรือข้อตกลงใดๆ ดังกล่าว<br />&nbsp;&nbsp;4.2 การบอกกล่าว<br />&nbsp;&nbsp;บรรดาหนังสือติดต่อ คำบอกกล่าว ทวงถาม เอกสารหรือหนังสืออื่นใดที่จะส่งให้แก่ลูกค้า ไม่ว่าจะส่งทางไปรษณีย์ลงทะเบียนหรือไม่ลงทะเบียน หรือให้คนของบริษัทนำไปส่งเองก็ดี ถ้าหากได้นำส่งไปยังที่อยู่ซึ่งลูกค้าได้ให้ไว้เป็นลายลักษณ์อักษรแก่บริษัทหรือที่อยู่ตามทะเบียนราษฎร์ หรือสำนักทำการงานของลูกค้า หรือได้ส่งทางโทรสาร หรือโดยทางไปรษณีย์อิเล็กทรอนิกส์ (email)ไปยังหมายเลขโทรสารหรือที่อยู่ไปรษณีย์อิเล็กทรอนิกส์ (email address) ที่ลูกค้าได้ให้ไว้แล้ว ให้ถือว่าได้ส่งให้ลูกค้าแล้วโดยชอบแล้ว ทั้งนี้โดยไม่ต้องคำนึงว่าจะมีผู้รับไว้หรือไม่ และถึงแม้ส่งให้แก่ลูกค้าไม่ได้ เพราะที่อยู่ของลูกค้านั้นเปลี่ยนแปลงหรือรื้อถอนไปโดยลูกค้าไม่ได้แจ้งการเปลี่ยนแปลงหรือรื้อถอนนั้นให้บริษัททราบเป็นลายลักษณ์อักษร หรือส่งให้ไม่ได้เพราะหาที่อยู่ไม่พบก็ดี ให้ถือว่าลูกค้าได้รับและทราบหนังสือติดต่อ คำบอกกล่าว ทวงถาม เอกสาร หรือหนังสืออื่นใดของบริษัทโดยชอบแล้วในวันที่พนักงานไปรษณีย์หรือคนของบริษัทได้ไปส่ง ณ ภูมิลำเนานั้น หรือในวันที่ส่งโทรสาร หรือส่งไปรษณีย์อิเล็กทรอนิกส์ได้ อนึ่งการแจ้งหรือบอกกล่าวใด ๆ ซึ่งตามข้อตกลงนี้ มิได้บังคับให้ทำเป็นลายลักษณ์อักษร หากบริษัทได้ดำเนินการแจ้งหรือบอกกล่าวแก่ลูกค้าด้วยวาจา หรือทางโทรศัพท์แล้วให้ถือเป็นการแจ้งหรือบอกกล่าวโดยชอบและลูกค้าได้รับทราบโดยชอบแล้ว<br />ในกรณีที่บริษัทได้จัดส่งหนังสือ และ/หรือเอกสารที่เกี่ยวกับการจัดการเงินทุนสินทรัพย์ดิจิทัลให้แก่ลูกค้า เพื่อให้ลูกค้าลงนามรับรองและลูกค้าไม่ดำเนินการใด ๆ ภายในระยะเวลาที่บริษัทกำหนด ลูกค้าตกลงยินยออมให้บริษัทมีสิทธิที่จะระงับการจัดการเงินทุนสินทรัพย์ดิจิทัลของลูกค้า โดยลูกค้าตกลงไม่เรียกร้องค่าเสียหายใด ๆ จากบริษัท<br />&nbsp;&nbsp;4.3 ไวรัสคอมพิวเตอร์ และความขัดข้องอื่น<br />บริษัทจะไม่รับผิดไม่ว่าลักษณะใดจากความเสียหาย หรือความขัดข้องใด ๆ อันเกิดจากไวรัสคอมพิวเตอร์ สปายแวร์ สแกร์แวร์ โทรจัน เวิร์มและ โปรแกรมมัลแวร์ต่าง ๆ ที่อาจส่งผลกระทบต่อ คอมพิวเตอร์ หรืออุปกรณ์ หรือการล้วงข้อมูลด้วยวิธีฟิชชิ่ง การปลอมแปลงหน้าเว็บไซต์และการโจมตีต่าง ๆ<br />บริษัทแนะนำให้ลูกค้าใช้โปรแกรมป้องกันไวรัส และซอฟต์แวร์ป้องกันที่มีมาตรฐาน และสามารถเชื่อถือได้ ลูกค้าควรทราบว่าบริการ SMS อีเมลอาจถูกปลอมแปลงหรือล้วงข้อมูลได้ ดังนั้น ลูกค้าควรใช้ความระมัดระวัง ในการดูข้อความที่ส่งมาว่ามาจากบริษัทจริงหรือไม่<br />โปรดล็อกอินเข้าสู่ระบบผ่านเว็บไซต์ของบริษัท เพื่อตรวจสอบธุรกรรม หรือดำเนินการใด หากลูกค้าไม่แน่ใจเกี่ยวกับความถูกต้องแม่นยำในการสื่อสาร หรือการแจ้งเตือนจากบริษัท<br />บริษัทแนะนำให้ลูกค้าใช้ระบบการยืนยันการเข้าระบบ 2 ชั้น (2-step authentication) ที่บริษัทมีเพื่อการเข้าใช้ บัญชีผู้ใช้ ทั้งนี้ ระบบการยื่นยันการเข้าระบบดังกล่าว เป็นการสมัครใจ ซึ่งลูกค้าจะเป็นผู้ตัดสินใจเองว่าจะใช้การปกป้องนี้ หรือจะรับความเสี่ยงที่อาจเกิดขึ้นนั้นเอง<br />&nbsp;&nbsp;4.4 ความรับผิดชอบและชดใช้ค่าเสียหาย<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;หากลูกค้ามีข้อพิพาทกับผู้ใช้งานอื่น หรือบุคคลภายนอกจากการบริการของบริษัท ลูกค้าตกลงและยินยอมที่จะไม่เรียกร้องหรือเรียกให้บริษัท ต้องรับผิด อันเกิดจากข้อพิพาทที่เกิดขึ้นดังกล่าว ไม่ว่าลักษณะใดและประเภทใดที่เกิดขึ้นเกี่ยวข้องกับกรณีพิพาทนั้น<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;ลูกค้ายินยอมที่จะชดใช้และปกป้อง บริษัทจากข้อเรียกร้องและการฟ้องร้อง (รวมถึง ค่าทนายความ และ ค่าปรับ ค่าธรรมเนียมลงโทษจากหน่วยงานผู้ออกกฎระเบียบ) ซึ่งเกิดขึ้นหรือเกี่ยวข้องกับการฝ่าฝืนข้อตกลงฉบับนี้ รวมถึงข้อตกลงที่แก้ไขที่เกิดขึ้น หรือการละเมิดกฎหมายกฎ หรือระเบียบของลูกค้า รวมถึงการละเมิดสิทธิของบุคคลภายนอก<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;นอกเหนือจากสิทธิต่าง ๆ ที่บริษัทมีต่อลูกค้าตามข้อตกลงนี้ บริษัทมีสิทธิที่จะเรียกให้ลูกค้ารับผิดชอบบรรดาความเสียหายและค่าใช้จ่ายใด ๆ ที่บริษัทอาจได้รับอันเนื่องมาจากหรือเกี่ยวกับข้อตกลงนี้ หรือเกี่ยวกับการกระทำหรืองดเว้นการกระทำของลูกค้าหรือตัวแทนของลูกค้ารวมตลอดถึงค่าบรรดาความเสียหายและค่าใช้จ่ายใดๆ ที่บริษัทอาจได้รับอันเนื่องมาจากการเรียกร้อง หรือฟ้องร้องโดยบุคคลอื่นให้บริษัทต้องรับผิดเกี่ยวกับข้อตกลงนี้ ซึ่งมิได้เกิดขึ้นจากการกระทำงดเว้นการกระทำหรือความผิดของบริษัทแต่ประการใด<br /><br />4.5 การจำกัดความรับผิด<br />&nbsp;&nbsp;ลูกค้าตกลงและยินยอมว่า บริษัทจะไม่ต้องรับผิดใด สำหรับความเสียหายจากการขาดทุน หรือค่าเสียหายกรณีพิเศษ ค่าเสียหายทางอ้อม ค่าเสียหายที่จับต้องไม่ได้ หรือค่าเสียหายต่อเนื่องอื่น ไม่ว่าจะเป็นมูลเหตุจากการทำละเมิด หรือการกระทำอื่นใดที่เกิดจาก หรือเกี่ยวข้องกับการใช้งานที่ได้รับอนุญาต หรือไม่ได้รับอนุญาตบนเว็บไซต์ หรือการใช้บริการของบริษัทที่ไม่ถูกต้อง หรือการละเมิดข้อตกลงฉบับนี้ของลูกค้าเว้นแต่จะเป็นกรณีที่เกิดจากความผิดพลาดในการให้บริการของบริษัท<br />4.6 ข้อตกลงทั้งหมด<br />ข้อตกลงฉบับนี้ และเอกสารแนบท้ายข้อตกลงฉบับนี้ ประกอบเป็นข้อตกลงและความเข้าใจทั้งหมดที่ถูกต้องตรงกันระหว่างบริษัทและลูกค้าในส่วนที่ระบุไว้ในข้อตกลงฉบับนี้และจะมีผลบังคับใช้ การปรึกษาหารือ การตกลง และความเข้าใจ ไม่ว่าลักษณะใด เช่น ข้อตกลงฉบับก่อน ทั้งนี้ หัวข้อในแต่ละส่วนของข้อตกลงฉบับนี้ ถูกกำหนดขึ้นเพื่อจุดประสงค์ในการสื่อสารเท่านั้น และจะไม่มีผลบังคับเหนือการตีความ ข้อกำหนดในแต่ละหัวข้อดังกล่าว<br />4.7 การแก้ไขเพิ่มเติม<br /><br />&nbsp;&nbsp;บริษัทอาจใช้คุลยพินิจแต่เพียงผู้เดียว และไม่ต้องแจ้งให้ทราบล่วงหน้าในการแก้ไขหรือปรับเปลี่ยน ข้อตกลงฉบับนี้ และเอกสารแนบท้ายนี้ทั้งนี้ บริษัทจะคำนึงถึงผลประโยชน์ของลูกค้าเป็นสำคัญ โดยจะมีการเผยแพร่การแก้ไขผ่านเว็บไซต์ของบริษัท หรือส่งอีเมลถึงลูกค้าการเปลี่ยนแปลงแก้ไขดังกล่าว จะมีผลบังคับสมบูรณ์เมื่อมีการลงนามหรือยอมรับเป็นลายลักษณ์อักษรระหว่างบริษัทและลูกค้าโดยลูกค้าตกลงและยินยอมที่จะปฏิบัติตามเงื่อนไขที่บริษัทกำหนดอย่างเคร่งครัด<br /><br />&nbsp;&nbsp;หากลูกค้าไม่ได้ตกลงและยินยอมในการแก้ไขเพิ่มเติมใด ลูกค้ามีสิทธิในการยกเลิกการใช้บริการของบริษัทและปิดบัญชีผู้ใช้<br /><br />&nbsp;&nbsp;ลูกค้ายินยอมว่า บริษัทจะไม่ต้องรับผิดต่อลูกค้าหรือบุคคลภายนอก สำหรับการปรับเปลี่ยนหรือการยุติการบริการของบริษัทรวมถึงการระงับชั่วคราวและการยุติการเข้าถึงบัญชีของลูกค้า เว้นแต่มีการกำหนดไว้เป็นอย่างอื่นเป็นการเฉพาะ<br /><br />4.8 การโอนสิทธิและหน้าที่<br /><br />&nbsp;&nbsp;ลูกค้าต้องไม่โอนสิทธิหรือหน้าที่ภายใต้ข้อตกลงฉบับนี้ และที่เกี่ยวข้องกับการบริการของบริษัท ไม่ว่าในกรณีใดโดยไม่ได้รับความยินยอมเป็นลายลักษณ์อักษรเป็นการเฉพาะจากบริษัท<br /><br />&nbsp;&nbsp;บริษัทสงวนสิทธิ์ที่จะโอนสิทธิของบริษัทได้ โดยปราศจากข้อจำกัด เช่น การโอนสิทธิให้แก่บริษัทในเครือ หรือผู้รับโอนอื่น ๆ ซึ่งมีผลประโยชน์ได้เสียกับธุรกิจและบริการของบริษัท<br /><br />&nbsp;&nbsp;ในกรณีใดที่บริษัทได้เข้าสู่การควบรวมกิจการกับบุคคลภายนอก บริษัทสงวนสิทธิ์ในกรณีใดๆ ในการโอนหรือมอบข้อมูลที่บริษัทได้เก็บรวบรวมจากลูกค้า หรือบุคคลภายนอกที่จำเป็นสำหรับการควบกิจการ หรือการซื้อขายเปลี่ยนแปลงการควบคุมบริษัทดังกล่าว<br /><br />&nbsp;&nbsp;ความพยายามในการโอนหรือมอบสิทธิ ที่เป็นการละเมิดข้อกำหนดนี้ ที่เป็นโมฆะและไม่มีผลบังคับ<br /><br />&nbsp;&nbsp;ภายใต้เงื่อนไขที่ระบุไว้ข้างต้น ข้อตกลงฉบับนี้จะมีผลผูกพันต่อเนื่อง เพื่อประโยชน์ของคู่สัญญาที่ระบุไว้ในข้อตกลงและผู้รับโอนสิทธิที่ได้รับอนุญาต<br /><br />4.9 การเป็นโมฆะบางส่วน<br />หากบทบัญญัติใด ๆ ในข้อตกลงฉบับนี้ ได้รับการพิจารณาว่า ไม่สมบูรณ์ หรือไม่มีผลบังคับ ภายใต้ระเบียบกฎหมาย หรือกฎใด ๆหรือโดยหน่วยงานรัฐ หน่วยงานท้องถิ่น มลรัฐ หรือ รัฐบาลกลางใด ให้ถือว่าข้อกำหนดดังกล่าวจะถูกแก้ไขและตีความไปในทางที่มีผลใช้บังกับอยู่ได้มากที่สุดเท่าที่กฎหมายที่เกี่ยวข้องอนุญาต และการเป็นโมฆะของบางบทบัญญัติดังกล่าว จะไม่กระทบกับความสมบูรณ์หรือการบังคับใช้ข้อกำหนดอื่น ๆ ของข้อตกลงฉบับนี้และบทบัญญัติอื่น ๆ<br />4.10 ข้อตกลงที่ให้มีผลบังคับต่อไปแม้การยกเลิกข้อตกลง<br />ข้อตกลงฉบับนี้ ซึ่งโดยลักษณะมีผลบังคับไปภายหลังการยกเลิกข้อตกลงฉบับนี้ เช่น บทบัญญัติ เกี่ยวกับการระงับใช้ หรือการยกเลิกบัญชีู้ใช้หรือหนี้สินที่ลูกค้ามีต่อบริษัท การใช้เว็บไซต์ของบริษัทเป็นการทั่วไป ข้อพิพาท และบทบัญญัติทั่วไป จะยังคงมีผลบังคับต่อไปแม้ว่าข้อตกลงฉบับนี้จะสิ้นสุดและยกเลิกไปแล้ว<br />4.11 การบอกเลิกข้อตกลง<br /><br />&nbsp;&nbsp;ข้อตกลงนี้ไม่มีกำหนดระยะเวลา และให้ถือว่าข้อตกลงนี้มีผลบังคับใช้ต่อไปจนกว่าจะได้มีการบอกเลิกสัญญาโดยฝ่ายใดฝ่ายหนึ่ง<br /><br />&nbsp;&nbsp;ลูกค้าจะบอกเลิกข้อตกลงได้ก็ต่อเมื่อปรากฏว่าลูกค้าไม่มีหนี้สินใด ๆ ค้างชำระกับบริษัท การบอกเลิกข้อตกลงในกรณีนี้ ลูกค้าจะต้องแจ้งเป็นหนังสือให้บริษัททราบ ถ้าปรากฏว่าลูกค้าไม่มีหนี้สินใด ๆ ล้างชำระกับบริษัทก็ให้ข้อตกลงมีผลเลิกกัน ในวันทำการที่เจ็ด ถัดจากวันที่บริษัทได้รับหนังสือดังกล่าว อนึ่ง ตั้งแต่วันที่บริษัทได้รับหนังสือดังกล่าวเป็นต้นไป ลูกค้าตกลงยินยอม ให้บริษัทมีสิทธิใช้คุลยพินิจที่จะสั่งพัก หรือระงับการจัดการเงินทุนสินทรัพย์ดิจิทัลของลูกค้าได้ โดยลูกค้าจะไม่เรียกร้องค่าเสียหายใดๆ จากบริษัท<br /><br />&nbsp;&nbsp;หากลูกค้ามิได้ใช้บริการจัดการลงทุนสินทรัพย์ดิจิทัลกับบริษัทเป็นระยะเวลาที่บริษัทพิจารณาเห็นสมควร และ/หรือลูกค้าไม่มีภาระหนี้ใด ๆ ค้างชำระกับบริษัท และ/หรือไม่มีทรัพย์สินใด ๆ กงเหลืออยู่กับบริษัท ลูกค้าตกลงยินยอมให้บริษัทใช้คุลยพินิจที่จะสั่งพัก และ/หรือปิดบัญชีของลูกค้าได้ ในกรณีที่บริษัทยังไม่ปิดบัญชีของลูกค้า บริษัทมีสิทธิเรียกให้ลูกค้าชำระค่ารักษาบัญชีเป็นจำนวนเงินและภายในระยะเวลาที่<br /><br />บริษัทกำหนด<br />(4) ในกรณีที่บริษัทเป็นฝ่ายบอกเลิกข้อตกลงกับลูกค้า<br />บริษัทจะแจ้งให้ลูกค้าทราบเป็นลายลักษณ์อักษรและลูกค้าตกลงยินยอมที่จะชำระหนี้ทุกชนิดของลูกค้า รวมทั้งดอกเบี้ยและ ค่าแห่งอุปกรณ์แห่งหนี้ให้แก่บริษัทภายในระยะเวลาที่บริษัทจะแจ้งให้ทราบ<br />4.12 กฎหมายที่บังคับใช้ และการระงับข้อพิพาท<br />ข้อตกลงฉบับนี้ให้อยู่ภายใต้บังคับและการตีความตามกฎหมายไทย ในกรณีที่มีข้อพิพาททางแพ่งที่เกี่ยวกับ หรือเนื่องจากการประกอบธุรกิจ ผู้จัดการเงินทุนสินทรัพย์ดิจิทัล ลูกค้าอาจขอให้มีการระงับข้อพิพาทโดยอนุญาโตตุลาการของไทย โดยบริษัทยินดีเข้าสู่กระบวนการอนุญาโตตุลาการตามที่ลูกค้าร้องขอ<br /><br />4.13 เหตุวิสัย<br />บริษัทไม่ต้องรับผิดชอบต่อความล่าช้า หรือความบกพร่องในการดำเนินการ หรือการหยุดชะงักของบริการของบริษัท ซึ่งเกิดขึ้นโดยตรงหรือทางอ้อมจากเหตุปัจจัยที่เหนือความควบคุมอย่างสมเหตุสมผล เช่น ความล่าช้า หรือ ความบกพร่อง อันเนื่องมาจากภัยธรรมชาติ อำนาจทางพลเรือนหรือทหาร การก่อการร้าย การก่อความไม่สงบ สงคราม การนัดหยุดงาน หรือเหตุพิพาทด้านแรงงานอื่น อัคคีภัย น้ำท่วม ความขัดข้องของระบบโทรคมนาคม หรือบริการอินเทอร์เน็ต หรือผู้ให้บริการเครือข่ายความบกพร่องของอุปกรณ์ และ/หรือ ซอฟต์แวร์ หรือภัยพิบัติ หรือปรากฏการณ์อื่นที่เหนือความควบคุมทางพาณิชย์ของบริษัทและเหตุสุดวิสัยทั้งหมด จะต้องไม่ส่งผลต่อการบังคับใช้และการปฏิบัติตามข้อตกลงอื่น ๆ<br />ภาคผนวก 1: การใช้งานต้องห้าม<br />ลูกค้าไม่สามารถใช้บัญชีผู้ใช้ในการดำเนินการประเภทดังต่อไปนี้ (""""การใช้งานต้องห้าม"""" ทั้งนี้ การใช้งานที่ระบุไว้ เป็นเพียงตัวอย่างเท่านั้นและด้วยการเปิดบัญชีผู้ใช้บริการลูกค้ารับประกันว่า ลูกค้าจะไม่ใช้บัญชีผู้ใช้ของลูกค้ากระทำการ ดังต่อไปนี้:<br /><br />&nbsp;&nbsp;กิจกรรมที่ผิดกฎหมาย: กิจกรรมที่อาจละเมิด หรืออาจถูกพิจารณาว่าละเมิด หรือมีส่วนช่วยในการละเมิดกฎหมาย กฎ ข้อบัญญัติหรือระเบียบข้อบังกับใด ๆ ที่บังกับใช้ในประเทศไทย หรือภายใต้กฎหมายประเทศที่บริษัทดำเนินธุรกิจ หรือ กิจกรรมที่อาจเกี่ยวข้องกับกิจกรรมผิดกฎหมาย ในลักษณะอื่น หรือกิจกรรมที่เกี่ยวข้องกับการ โฆษณา หรือการเผยแพร่วัสดุหรือข้อมูลที่ผิดกฎหมาย กิจกรรมที่ไม่ถูกต้อง: การกระทำที่ก่อให้เกิดการถ่ายโอนข้อมูลในปริมาณที่มากเกินสมควร หรือที่ไม่ได้สัดส่วนหรือการกระทำที่อาจส่งผลกระทบด้านลบอย่างร้ายแรง รวมถึงขัดขวาง หรือยืดระบบข้อมูลหรือข้อมูลต่าง ๆ รวมไปถึง การส่งหรือถ่ายโอนข้อมูลบนเว็บไซต์ของบริษัท ซึ่งอาจมีไวรัสคอมพิวเตอร์ โทรจัน เวิร์ม หรือโปรแกรมคอมพิวเตอร์ซึ่งเป็นอันตรายหรือเป็นภัยหรือการพยายามที่จะเข้าถึงเว็บไซต์อื่น บัญชีผู้ใช้ของลูกค้า ระบบคอมพิวเตอร์ หรือเครือข่ายที่เชื่อมต่อกับเว็บไซต์ของบริษัทโดยไม่ได้รับอนุญาตผ่านการพยายามหารหัสผ่าน หรือวิธีการอื่น หรือการใช้ข้อมูลบัญชีผู้ใช้ของผู้อื่น เพื่อเข้าถึงหรือใช้เว็บไซต์ของบริษัทหรือโอนสิทธิการเข้าถึงบัญชีผู้ใช้ของลูกค้า หรือโอนสิทธิในบัญชีผู้ใช้ของลูกค้าให้กับบุคคลภายนอกเว้นแต่เป็นการดำเนินการตามกฎหมายที่เกี่ยวข้อง หรือได้รับอนุญาตโดยชัดแจ้งจากบริษัทการใช้สิทธิที่กระทบสิทธิของผู้ใช้อื่น: การรบกวนการเข้าสู่ระบบของบุคคลอื่นหรือขององค์กรอื่น ในการใช้บริการของบริษัท การหมิ่นประมาท ข่มเหง บู่เข็ญ ข่มขู่ เฝ้าติดตาม คุกคาม หรือ กระทำการใดที่เป็นการละเมิด หรือฝ่าฝืนสิทธิทางกฎหมาย (เช่น สิทธิในความเป็นส่วนตัว สิทธิในการเผยแพร่ข้อมูล และ สิทธิในทรัพย์สินทางปัญญา) ของผู้อื่น รวมถึง ดำเนินการยั่วยุ ข่มขู่ กระตุ้น สนับสนุน หรือ ส่งเสริมความเกลียดชังการไม่ยอมรับความแตกต่างในเชื้อชาติ หรือการกระทำรุนแรงต่อผู้อื่น เก็บ หรือ ทำการอื่นใด ในการรวบรวมข้อมูลจากเว็บไซต์ของบริษัท อันเกี่ยวกับบุคคลอื่น เช่น ที่อยู่อีเมล โดยไม่ได้รับอนุญาตอย่างถูกต้อง<br /><br />&nbsp;&nbsp;การฉ้อโกง: กิจกรรมที่ก่อให้เกิดการหลอกลวงบริษัท ผู้ใช้อื่นที่ใช้เว็บไซต์ของบริษัทหรือบุคคลอื่นใด หรือให้ข้อมูลที่ผิด หรือไม่ถูกต้องหรือข้อมูลที่สร้างความเข้าใจผิดแก่บริษัท<br /><br />&nbsp;&nbsp;การพนัน: การซื้อสลากกินรวบ การประมูลแบบต้องเสียเงินค่าธรรมเนียม การทายผลกีฬา หรือ การพนัน เกมกีฬาแฟนตาซีที่มีเงินเป็นรางวัลเกมทางอินเตอร์เน็ต การประกวด การชิงโชค การละเล่นที่เสี่ยงโชค<br /><br />&nbsp;&nbsp;การละเมิดทรัพย์สินทางปัญญา: การกระทำเกี่ยวข้องกับ ธุรกรรมที่ฝ่าฝืน หรือ ละเมิดลิขสิทธิ์ เครื่องหมายการค้า สิทธิในการทำให้ปรากฏต่อสาธารณะ สิทธิในความเป็นส่วนตัว การรักษาความลับ หรือ สิทธิในการเป็นเจ้าของทรัพย์สิน ภายใต้กฎหมาย เช่นการขาย การจำหน่าย หรือ การเข้าถึงเพลง ภาพยนตร์ ซอฟต์แวร์ที่ละเมิดลิขสิทธิ์ หรือวัตถุใด ๆ ซึ่งต้องได้รับอนุญาตจากเจ้าของสิทธิ แต่ไม่ได้รับการอนุญาตที่ถูกต้องจากเจ้าของสิทธิ หรือการใช้ทรัพย์สินทางปัญญา ชื่อ หรือ เครื่องหมาย รวมถึงการใช้เครื่องหมายการค้าหรือเครื่องหมายบริการของบริษัท โดยไม่ได้รับการอนุญาตชัดแจ้ง เป็นลายลักษณ์ อักษรจากบริษัท หรือ จากการกระทำใด ๆหรือ การกระทำที่อาจตีความเป็นนัยให้เข้าใจผิดได้ว่า ได้รับความ ยินยอมจากบริษัท</p>","<p>ข้อตก​​ลงผู้ใช้บริการ<br />ข้อตกลงฉบับนี้ทำขึ้นระหว่าง บริษัท เมอร์เคิล แคปปิตอล จำกัด (ซึ่งต่อไปนี้เรียกว่า """"บริษัท"""") สำนักงานใหญ่ตั้งอยู่เลขที่ 944 มิตรทาวน์ ออฟฟิศ ทาวเวอร์ ชั้น 16 ห้องเลขที่ 1605 ถนนพระราม 4 แขวงวังใหม่ เขตปทุมวัน กรุงเทพฯ 10330 ฝ่ายหนึ่ง กับ ลูกค้าซึ่งเป็นผู้ใช้บริการ (ซึ่งต่อไปนี้เรียกว่า """"ลูกค้า""""อีกฝ่ายหนึ่ง<br />โดยลูกค้ามีความประสงค์จะให้บริษัทจัดการเงินทุนสินทรัพย์ดิจิทัล โดยยินยอมที่จะปฏิบัติตามกฎระเบียบข้อบังคับเกี่ยวกับสินทรัพย์ดิจิทัลและ ผู้จัดการเงินทุนสินทรัพย์ดิจิทัล บริษัทและลูกค้าจึงได้ตกลงทำข้อตกลงกันโดยมีเงื่อนไขและรายละเอียดดังต่อไปนี้<br />1. ในข้อตกลงนี้ คำว่า<br /><br />""""สินทรัพย์ดิจิทัล"""" ให้หมายความรวมถึงคริปโทเคอร์เรนซีและโทเคนดิจิทัลหรือสินทรัพย์ดิจิทัลอื่นใดที่สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์จะกำหนด<br />""""ผู้จัดการเงินทุนสินทรัพย์ดิจิทัล"""" ให้หมายความรวมถึง<br />บุคคลซึ่งเข้าจัดการเงินทุนหรือแสดงต่อบุคคลทั่วไปว่าพร้อมจะรับจัดการเงินทุนให้แก่บุคคลอื่นเพื่อแสวงหาประโยชน์จากสินทรัพย์ดิจิทัลโดยกระทำเป็นทางค้าปกติแต่ไม่รวมถึงการจัดการเงินทุนสินทรัพย์ดิจิทัลในลักษณะที่คณะกรรมการ ก.ล.ต. ประกาศกำหนด<br />""""บริการ"""" ให้หมายความรวมถึง การรับจัดการเงินทุนสินทรัพย์ดิจิทัล<br />""""ลูกค้า"""" ให้หมายความรวมถึง ลูกค้าที่ได้ลงทะเบียนสร้างบัญชีผ่านทางเว็บไซต์บริษัทโดยตกลงและยอมรับเงื่อนไขและข้อกำหนดที่ระบุไว้ภายใต้ข้อตกลงฉบับนี้และยอมรับว่าลูกค้าจะรับความเสี่ยงเรื่องผลตอบแทนในการลงทุนจากการจัดการเงินทุนสินทรัพย์ดิจิทัลในเว็บไซต์และ Application ของบริษัท<br />""""เว็บไซต์"""" (Website) หมายถึง merkle.capial หรือเว็บไซต์อื่น ๆ ที่บริษัทจะแจ้งให้ลูกค้าทราบ<br />""""สำนักงาน ก.ล.ต."""" หมายถึง สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์<br />""""หมายเลขยืนยันส่วนบุคคล"""" (PINs) หมายถึง หมายเลขรหัสประจำตัวส่วนบุคคลทางอิเล็กทรอนิกส์ของลูกค้าที่บริษัทกำหนดไว้ เพื่อให้บริษัทจัดการเงินทุนสินทรัพย์ดิจิทัลภายใต้เงื่อนไขตามข้อตกลงฉบับนี้<br />2. การสร้างบัญชีผู้ใช้งาน<br />2.1 คุณสมบัติลูกค้า<br /><br />&nbsp;&nbsp;1.บุคคลธรรมดาที่มีอายุตั้งแต่ 20 (ยี่สิบ) ปีบริบูรณ์แต่ไม่รวมถึงบุคคลธรรมดาที่มีสัญชาติอเมริกัน<br /><br />&nbsp;&nbsp;2.นิติบุคคลซึ่งจัดตั้งขึ้นตามกฎหมายไทย หรือนิติบุคคลต่างประเทศแต่ไม่รวมถึงนิติบุคคลที่จดทะเบียนในประเทศสหรัฐอเมริกา<br /><br />2.2 การลงทะเบียนบัญชีผู้ใช้<br />(1) เพื่อใช้บริการของบริษัท ลูกค้าต้องลงทะเบียนในเว็บไซต์ของบริษัทด้วย<br />การสร้างบัญชีผู้ใช้ โดยกรอกข้อมูล ส่วนบุคคล (ข้อมูลการแสดงตน) ตามนโยบายการรับลูกค้าของบริษัทและการปฏิบัติตามกฎหมายฟอกเงินและกฎหมายป้องกันและปราบปรามการสนับสนุนทางการเงินแก่การก่อการร้าย และการแพร่ขยายอาวุธที่มีอานุภาพทำลายล้างสูง เช่น ชื่อนามสกุล สัญชาติ เลขประจำตัวประชาชน เลขที่หนังสือเดินทาง หมายเลขโทรศัพท์มือถือ ที่อยู่ วันเกิด อาชีพ ที่มาระดับรายได้ อีเมลและข้อมูลอื่น ๆ ที่เกี่ยวข้องให้ถูกต้อง<br />&nbsp;&nbsp;1.ลูกค้าตกลงและยอมรับว่าเป็นดุลยพินิจฝ่ายเดียวของบริษัทในการอนุมัติบัญชีผู้ใช้งาน และบริษัทอาจปฏิเสธการสร้างบัญชีผู้ใช้ของลูกค้าหรือจำกัดการแลกเปลี่ยนที่ลูกค้ามีสิทธิและรักษาไว้ตลอดการถือบัญชี<br /><br />&nbsp;&nbsp;2.ลูกค้าต้องให้ข้อมูลส่วนบุคคลของลูกค้า และในการส่งข้อมูลส่วนบุคคลดังกล่าวให้บริษัทนั้น ลูกค้ารับรองว่า ข้อมูลทั้งหมดนั้น ถูกต้องเป็นจริง และลูกค้าตกลงที่จะแจ้งปรับปรุงข้อมูลดังกล่าวให้เป็นปัจจุบัน กรณีมีการเปลี่ยนแปลงข้อมูล<br /><br />&nbsp;&nbsp;3.ลูกค้ายินยอมที่จะแจ้งและจัดหาข้อมูลดังนี้ พร้อมทั้งจัดทำคำชี้แจงเพื่ออธิบายรายละเอียดเกี่ยวกับข้อมูลดังกล่าวให้แก่บริษัท สำนักงานก.ล.ต. หรือหน่วยของรัฐอื่นใดที่มีอำนาจตามกฎหมาย เมื่อบริษัท และ/หรือ หน่วยงานต่าง ๆ ดังกล่าวร้องขอ หรือเพื่อให้เป็นไปตามหลักเกณฑ์ที่หน่วยงานดังกล่าวกำหนด<br /><br />(4.1) ข้อมูลที่สามารถระบุความมีตัวตนที่แท้จริงของลูกค้า และ/หรือผู้รับประโยชน์จากการจัดการเงินทุนสินทรัพย์ดิจิทัลของลูกค้า ทุกรายทุกทอด<br />(4.2) วัตถุประสงค์ในการลงทุนของลูกค้า<br />2.3 การใช้งานบัญชี<br /><br />&nbsp;&nbsp;1.ลูกค้าตกลงที่จะผูกพันตามเงื่อนไขและข้อตกลงบนเว็บไซด์ทุกประการ ทั้งนี้ ให้รวมไปถึง แต่ไม่จำกัดเพียงการใช้งานบนเว็บไซต์ การใช้ลายมือชื่ออิเล็กทรอนิกส์ การใช้ข้อตกลงการคลิกผ่าน (clickwarp) เพื่อตกลงตามข้อสัญญา การแก้ไขสัญญา ข้อตกลง เงื่อนไข ข้อบังคับรายละเอียดอื่นใดที่มีลักษณะคล้ายคลึงกันที่ปรากฏบนเว็บไซต์ และเพื่อการทำธุรกรรมหรือยกเลิกการทำธุรกรรม หรือกระทำการอื่นใดที่เป็นการแสดงเจตนาของลูกค้าผ่านทางเว็บไซต์ โดยลูกค้าตกลงว่าการกดยอมรับหรือตกลง หรือกระทำการอื่นใดบนนเว็บไซต์ เป็นการลงลายมือชื่อ อิเล็กทรอนิกส์ที่สามารถแสดงเจตนาของลูกค้าเข้าผูกพันตามสัญญารวมไปถึงยอมรับว่าการนำเข้าข้อมูลส่วนตัวของลูกค้า ลูกค้าแสดงเจตนา ด้วยตนเองที่จะส่งมอบเอกสารหรือข้อมูลส่วนตัวเพื่อให้เกิดความผูกพันธ์<br /><br />&nbsp;&nbsp;2.ลูกค้าตกลงที่จะรับผิดชอบในการเก็บรักษารหัสประจำตัว(Pins) รหัสประจำตัวผู้ใช้ (""""User ID"""") และรหัสผ่าน (""""Password"""")โปรแกรมเชื่อมต่อระหว่างเครื่องคอมพิวเตอร์ (API) ของตนไว้เป็นความลับ หากมีผู้ใดนำรหัสประจำตัว รหัสประจำตัวผู้ใช้ และรหัสผ่านของลูกค้าไปใช้ในการดูข้อมูล และ/หรือส่งคำสั่งดำเนินการจัดการเงินทุนสินทรัพย์ดิจิทัลไม่ว่าในกรณีใด ๆ ลูกค้าตกลงที่จะรับผิดชอบสำหรับการกระทำดังกล่าวเองทั้งสิ้นลูกค้าตกลงและยอมรับว่าลูกค้ามีหน้าที่เก็บรักษารหัสประจำตัว รหัสประจำตัวผู้ใช้และรหัสผ่านของตนไว้เป็นความลับ และป้องกันไม่ให้บุคคลอื่นนำรหัสประจำตัว รหัสประจำตัวผู้ใช้ และรหัสผ่านไปใช้<br /><br />&nbsp;&nbsp;3.ลูกค้าต้องรับผิดชอบเพียงฝ่ายเดียวต่อการสูญหาย หรือการถูกล่วงละเมิดในข้อมูลและ/หรือข้อมูลส่วนตัวที่อาจส่งผลให้เกิดการเข้าถึงบัญชีผู้ใช้ของลูกค้าโดยไม่ได้รับอนุญาตจากบุคคลภายนอก รวมถึงความเสี่ยงจากการสูญเสียเงินที่มีอยู่ในบัญชีของลูกค้าและบัญชีธนาคารใด ๆ และบัตรเครดิตที่เชื่อมกับบัญชีผู้ใช้ของลูกค้า แต่ทั้งนี้บริษัทจะรับผิดชอบกรณีการสูญหาย หรือการถูกล่วงละเมิดในข้อมูล ดังกล่าวเกิดจากความผิดพลาดของบริษัท<br />&nbsp;&nbsp;4.ลูกค้าต้องรับผิดชอบเพียงฝ่ายเดียวในการปรับปรุงที่อยู่อีเมล และข้อมูลการติดต่อให้เป็นปัจจุบัน ในหน้าบัญชีผู้ใช้ของลูกค้า<br /><br />&nbsp;&nbsp;5.บริษัทจะไม่รับผิดชอบไม่ว่ากรณีใดต่อการสูญหายใด ๆ ที่ลูกค้าได้รับจากการถูกล่วงละเมิดบัญชีผู้ใช้ การเข้าสู่ระบบ หรือข้อมูลส่วนตัวยกเว้นเป็นกรณีที่เกิดจากความผิดอย่างร้ายแรง หรือการจงใจละเลยการปฏิบัติหน้าที่ของบริษัท<br /><br />&nbsp;&nbsp;6.ในกรณีที่ลูกค้ามีเหตุอันควรสงสัยว่า ข้อมูลของลูกค้าในบัญชีผู้ใช้ถูกล่วงละเมิดลูกค้าต้องติดต่อหาบริษัทในทันทีที่ merkle.capital หรือตามช่องทางที่บริษัทกำหนด โดยหากมีการเปลี่ยนแปลงในอนาคต บริษัทขอสงวนสิทธิ์ที่จะไม่แจ้งล่วงหน้า โดยจะประกาศบนเว็บไซต์ของบริษัทต่อไป<br /><br />การให้สิทธิแบบจำกัด<br /><br />(7.1) บริษัทอนุญาตให้สิทธิแก่ลูกค้าอย่างจำกัด ไม่ใช่สิทธิแต่เพียงผู้เดียวและไม่สามารถโอนเปลี่ยนมือได้ ในการเข้าถึงและใช้เนื้อหารวมถึงข้อมูลที่แสดงไว้บนเว็บไซต์ (ซึ่งต่อไปนี้รวมเรียกว่า """"เนื้อหา"""") เฉพาะเพื่อจุดประสงค์ที่อนุญาต และสำหรับการใช้บริการของบริษัท ภายใต้เงื่อนไขและข้อกำหนดที่บริษัทระบุไว้เป็นการเฉพาะ ทั้งนี้ ห้ามลูกค้าใช้เนื้อหาดังกล่าว เพื่อจุดประสงค์อื่นนอกเหนือจากที่ระบุไว้<br />(7.2) ลูกค้าตกลงและยินยอมว่า สิทธิและสิทธิประโยชน์ในเนื้อหา โลโก้เกี่ยวกับบริการของบริษัท หรือทุกข้อมูลที่นำเสนอไว้บนเว็บไซต์รวมถึงทรัพย์สินทางปัญญาอื่น เช่น ลิขสิทธิ์ เครื่องหมายการค้าเครื่องหมายจดทะเบียน หรือไม่จดทะเบียนอื่น ๆ (เรียกรวมกันว่า """"IPRE"""") ยังคงเป็นทรัพย์สินของบริษัทและผู้ให้ใช้สิทธิอื่น<br />(7.3) ลูกค้าตกลงและยอมรับว่าจะไม่คัดลอก โอน จำหน่าย ขาย อนุญาต วิศวกรรมย้อนกลับ ดัดแปลง เผยแพร่ หรือมีส่วนในการโอนหรือการขาย หรือสร้างงานต่อเนื่อง หรือใช้ประโยชน์จาก IPRS ไม่ว่าทั้งหมดหรือบางส่วน โดยไม่ได้รับความยินยอมเป็นลายลักษณ์อักษรจากบริษัท และ/หรือผู้ให้ใช้สิทธิ<br />(8) ความถูกต้องของเว็บไซต์<br />(8.1) บริษัทจะรับผิดชอบต่อข้อมูลที่เปิดเผยทั้งหมดบนเว็บไซต์ ซึ่งลูกค้าอาจใช้ข้อมูลในการใช้บริการกรณีเกิดข้อผิดพลาดทางด้านเทคนิค หรือความผิดพลาดจากการพิมพ์ที่เกิดจากบริษัท แต่ทั้งนี้ ทางบริษัทไม่ได้ให้คำรับรอง หรือคำยืนยันเพื่อจูงใจให้ลูกค้าตัดสินใจดำเนินธุรกรรมใด ๆ ซึ่งเป็นการตัดสินใจโดยใช้คุลยพินิจของลูกค้าแต่ฝ่ายเดียว<br />(8.2) กรณีบริษัทเปลี่ยนแปลงข้อมูลเกี่ยวกับนโยบายผลิตภัณฑ์และการให้บริการ หรือข้อมูลสำคัญที่เกี่ยวข้องกับการใช้บริการของบริษัทเช่น ค่าธรรมเนียม หลักการกัดเลือกสินทรัพย์ หรือข้อมูลสำคัญเกี่ยวกับบริษัท บริษัทจะแจ้งให้ลูกค้าทราบล่วงหน้า<br />(8.3) กรณีมีการเชื่อมโยงข้อมูลไปยังเนื้อหาของบุคคลภายนอก (เช่น เว็บไซต์ของบุคคลภายนอก) เพื่อความสะดวกของเว็บไซต์ของบริษัท แต่เนื้อหาข้อมูลดังกล่าวไม่ได้ถูกควบคุมโดยบริษัท กรณีดังกล่าว ลูกค้ารับทราบและยินยอมว่า บริษัทจะไม่รับผิดชอบ หรือรับผิดในลักษณะใด ๆ ต่อข้อมูล เนื้อหา หรือการบริการที่มีอยู่ในเนื้อหาหรือเว็บไซต์ของบุคคลภายนอกที่เข้าถึงหรือเชื่อมต่อ กับเว็บไซต์ของบริษัท<br />(9) การใช้งานต้องห้าม<br />(0.1) การใช้บริการของบริษัท และปฏิสัมพันธ์ระหว่างลูกค้า ผู้ใช้รายอื่น และบุคคลภายนอก ลูกค้ารับประกันว่า ลูกค้าจะไม่ดำเนินการใดๆ ที่เกี่ยวข้องการใช้งานต้องห้าม ที่กำหนดไว้ในภาคผนวก 1<br />10.2) บริษัทสงวนสิทธิ์ในการติดตาม ทบทวน คืน ยับยั้ง และ/หรือ เปิดเผยข้อมูลใด ๆ ที่จำเป็นได้ตลอดเวลาตามกฎหมาย ข้อบังคับมาตรการลงโทษ กระบวนการดำเนินการตามกฎหมาย หรือคำสั่งของรัฐที่เหมาะสม ในส่วนที่เกี่ยวข้องกับการใช้งานต้องห้าม<br />(9.3) บริษัทขอสงวนสิทธิและเป็นดุลยพินิจฝ่ายเดียวในการยกเลิก และ/หรือ ยับยั้งบัญชีผู้ใช้ และ/หรือ ปิดกั้นธุรกรรมใด ๆหรือระงับและรักษาเงินทันที กรณีบัญชีผู้ใช้งานของลูกค้าถูกใช้เกี่ยวข้องกับการใช้งานต้องห้าม โดยไม่ต้องบอกกล่าวล่วงหน้า (10) การระงับชั่วคราว การสิ้นสุด และการยกเลิกการเข้าใช้บริการ<br />(10.1) เป็นดุลยพินิจฝ่ายเดียวของบริษัท ซึ่งบริษัทอาจ (ก) ระงับชั่วคราว จำกัด หรือยุติการเข้าถึงการบริการทั้งหมดหรือบางส่วนและ/หรือ (ข) ปิด หรือ ยกเลิกบัญชีผู้ใช้ของลูกค้า ในกรณีต่าง ๆ เช่น<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;1.บริษัทถูกกำหนดให้ดำเนินการดังกล่าว ตามหมายศาล คำสั่งศาล หรือคำสั่งที่ออกโดยรัฐ หรือ<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;2.บริษัทสงสัยว่า ลูกค้าใช้บัญชีผู้ใช้ของลูกค้า ในการดำเนินธุรกิจที่ต้องห้าม การใช้งานต้องห้าม หรือการใช้งานที่มีเงื่อนไข หรือ<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;3.การใช้บัญชีผู้ใช้ของลูกค้าอยู่ระหว่างการดำเนินคดี การสอบสวน หรือการดำเนินการโดยรัฐ หรือ<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;4.บริษัทได้ประเมินความเสี่ยงของการไม่ปฏิบัติตามระเบียบกฎหมายที่เกิดจากกิจกรรมที่ลูกค้าดำเนินการผ่านบัญชีผู้ใช้ของลูกค้าที่สูงขึ้น หรือ<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;5.ผู้ให้บริการแก่บริษัทไม่สามารถรองรับการใช้งานของลูกค้า หรือ<br />&nbsp;&nbsp;&nbsp;&nbsp;6.ลูกค้ากระทำการที่บริษัทเห็นว่าขัดขวางการควบคุมของบริษัทไม่ว่ากรณีใด เช่น การเปิดบัญชีผู้ใช้หลายบัญชีหรือใช้โปรโมชันที่บริษัทเสนอในทางที่ผิด เป็นต้น<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;7.ลูกค้าฝ่าฝืนนโยบายหรือคำสั่งใด ๆ ที่บริษัทแจ้งให้ลูกค้าทราบตามแต่ระยะเวลา<br /><br />(10.2) หากบริษัทระงับการใช้ชั่วคราว หรือปิดบัญชีผู้ใช้ของลูกค้า หรือยุติการใช้บริการของบริษัท ไม่ว่าด้วยเหตุผลใดบริษัทจะแจ้งการดำเนินการดังกล่าวไปยังลูกค้า ยกเว้นเป็นกรณีที่มีคำสั่งศาล หรือกระบวนการทางกฎหมายกำหนด ห้ามไม่ให้บริษัทแจ้งเตือนลูกค้า ลูกค้ารับทราบว่าการตัดสินใจของบริษัทในการดำเนินการใดๆ ตามที่ระบุไว้ในข้อ 10อาจดำเนินการภายใต้กฎเกณฑ์ที่เป็นความลับ ซึ่งจำเป็นต่อการจัดการความเสี่ยง และนโยบายความปลอดภัยอื่นของบริษัท ลูกค้าตกลงว่าบริษัทไม่มีหน้าที่เปิดเผยรายละเอียดของการจัดการความเสี่ยง และกระบวนการรักษาความปลอดภัยต่อลูกค้า<br /><br />&nbsp;&nbsp;(10.3) ลูกค้าอาจยกเลิกบัญชีผู้ใช้ของลูกค้าในเวลาใดก็ได้ โดยติดต่อบริษัทด้วยตนเอง แจ้งความประสงค์จะขอปิดบัญชีและดำเนินการการถอนเงินออกจากบัญชีให้หมด โดยลูกค้าจะไม่เสียค่าใช้จ่ายสำหรับการยกเลิกบัญชีผู้ใช้นั้นแต่การยกเลิกบัญชีผู้ใช้นี้ลูกค้าจะไม่หลุดพ้นจากความรับผิด หรือความรับผิดชอบในการชำระเงินที่ยังค้างชำระกับบริษัท<br /><br />&nbsp;&nbsp;(10.4)ลูกค้าอนุญาตให้บริษัทยกเลิกและระงับธุรกรรมที่กำลังดำเนินการในขณะที่แจ้งยกเลิกบัญชีผู้ใช้ของลูกค้า<br /><br />(11) ความเป็นส่วนตัวของผู้ใช้รายอื่น<br />&nbsp;&nbsp;(11.1) หากลูกค้าได้รับข้อมูลเกี่ยวกับผู้ใช้งานรายอื่นผ่านการใช้บริการของบริษัท ลูกค้าจะต้องเก็บข้อมูลดังกล่าวเป็นความลับและใช้ข้อมูลนั้นเฉพาะเกี่ยวข้องกับการบริการของบริษัท<br /><br />&nbsp;&nbsp;(11.2) ลูกค้าต้องรับประกันและปกป้องบริษัทจากการฟ้องร้อง การร้องเรียนจากผู้ใช้อื่น สำหรับความเสียหายและค่าชดเชยที่เกิดจากการใช้ข้อมูลที่ได้รับของลูกค้า<br /><br />3.ความคิดเห็นของลูกค้า แบบสอบถาม ข้อร้องเรียน<br />หากลูกค้ามีความคิดเห็น คำถาม หรือ ข้อร้องเรียน โปรคติดต่อบริษัทผ่านทางเว็บไซต์ของบริษัท ที่ merklecapital หรือที่ บริษัท เมอร์เคิล แคปปิตอลจำกัด ตั้งอยู่เลขที่ 944 มิตรทาวน์ ออฟฟิศ ทาวเวอร์ ชั้น 16 ห้องเลขที่ 1608 ถนนพระราม 4 แขวงวังใหม่ เขตปทุมวัน กรุงเทพฯ 10330<br />เมื่อติดต่อบริษัทโปรดแจ้งชื่อ ที่อยู่ และข้อมูลที่บริษัทอาจต้องใช้ระบุตัวตนของลูกค้า บัญชีผู้ใช้ของลูกค้า และธุรกรรม ที่เกี่ยวข้องกับความคิดเห็นคำถาม หรือข้อร้องเรียนที่ส่งมา<br />4.ข้อกำหนดทั่วไป<br />&nbsp;&nbsp;4.1 ข้อตกลงการเปิดเผยข้อมูล<br />ในกรณีที่บริษัทต้องปฏิบัติตามกฎหมาย คำสั่ง คำพิพากษา พันธะสัญญา หรือข้อตกลงใด ๆ หรือในกรณีมีเหตุอันควร ไม่ว่าจะเกิดขึ้นแล้วในขณะนี้ หรือจะเกิดขึ้นในอนาคต ลูกค้าตกลงยินยอมให้บริษัทสามารถเปิดเผยข้อมูล เกี่ยวกับ (1) ความมีตัวตนที่แท้จริงของลูกค้า และ/หรือ ผู้รับผลประโยชน์ที่แท้จริงจากการใช้บริการหรือทำธุรกรรมกับบริษัท (2) การใช้บริการหรือทำธุรกรรมกับบริษัทตามคำขอฉบับนี้ (3)<br />วัตถุประสงค์ในการทำธุรกรรมตามคำขอฉบับนี้ และ (4) ข้อมูลหรือเอกสารใด ๆ ที่เกี่ยวข้องกับการทำธุรกรรมตามคำขอฉบับนี้ ให้แก่ (ก) รัฐหรือหน่วยงานของรัฐ ทั้งในและต่างประเทศ (ข) หน่วยงานกำกับดูแล (ค) คู่สัญญาของบริษัท (ง) บุคคลหรือบริษัทที่เกี่ยวข้อง (Afliates) (จ)พนักงาน ลูกจ้าง หรือผู้รับจ้างของบริษัทและบริษัทที่เกี่ยวข้องได้ รวมถึงยินยอมให้บริษัทตรวจสอบข้อมูลของลูกค้า หรือดำเนินการใด ๆเท่าที่จำเป็นสำหรับการปฏิบัติตามกฎหมาย คำสั่ง คำพิพากษา พันธะสัญญา หรือข้อตกลงใดๆ ดังกล่าว<br />&nbsp;&nbsp;4.2 การบอกกล่าว<br />&nbsp;&nbsp;บรรดาหนังสือติดต่อ คำบอกกล่าว ทวงถาม เอกสารหรือหนังสืออื่นใดที่จะส่งให้แก่ลูกค้า ไม่ว่าจะส่งทางไปรษณีย์ลงทะเบียนหรือไม่ลงทะเบียน หรือให้คนของบริษัทนำไปส่งเองก็ดี ถ้าหากได้นำส่งไปยังที่อยู่ซึ่งลูกค้าได้ให้ไว้เป็นลายลักษณ์อักษรแก่บริษัทหรือที่อยู่ตามทะเบียนราษฎร์ หรือสำนักทำการงานของลูกค้า หรือได้ส่งทางโทรสาร หรือโดยทางไปรษณีย์อิเล็กทรอนิกส์ (email)ไปยังหมายเลขโทรสารหรือที่อยู่ไปรษณีย์อิเล็กทรอนิกส์ (email address) ที่ลูกค้าได้ให้ไว้แล้ว ให้ถือว่าได้ส่งให้ลูกค้าแล้วโดยชอบแล้ว ทั้งนี้โดยไม่ต้องคำนึงว่าจะมีผู้รับไว้หรือไม่ และถึงแม้ส่งให้แก่ลูกค้าไม่ได้ เพราะที่อยู่ของลูกค้านั้นเปลี่ยนแปลงหรือรื้อถอนไปโดยลูกค้าไม่ได้แจ้งการเปลี่ยนแปลงหรือรื้อถอนนั้นให้บริษัททราบเป็นลายลักษณ์อักษร หรือส่งให้ไม่ได้เพราะหาที่อยู่ไม่พบก็ดี ให้ถือว่าลูกค้าได้รับและทราบหนังสือติดต่อ คำบอกกล่าว ทวงถาม เอกสาร หรือหนังสืออื่นใดของบริษัทโดยชอบแล้วในวันที่พนักงานไปรษณีย์หรือคนของบริษัทได้ไปส่ง ณ ภูมิลำเนานั้น หรือในวันที่ส่งโทรสาร หรือส่งไปรษณีย์อิเล็กทรอนิกส์ได้ อนึ่งการแจ้งหรือบอกกล่าวใด ๆ ซึ่งตามข้อตกลงนี้ มิได้บังคับให้ทำเป็นลายลักษณ์อักษร หากบริษัทได้ดำเนินการแจ้งหรือบอกกล่าวแก่ลูกค้าด้วยวาจา หรือทางโทรศัพท์แล้วให้ถือเป็นการแจ้งหรือบอกกล่าวโดยชอบและลูกค้าได้รับทราบโดยชอบแล้ว<br />ในกรณีที่บริษัทได้จัดส่งหนังสือ และ/หรือเอกสารที่เกี่ยวกับการจัดการเงินทุนสินทรัพย์ดิจิทัลให้แก่ลูกค้า เพื่อให้ลูกค้าลงนามรับรองและลูกค้าไม่ดำเนินการใด ๆ ภายในระยะเวลาที่บริษัทกำหนด ลูกค้าตกลงยินยออมให้บริษัทมีสิทธิที่จะระงับการจัดการเงินทุนสินทรัพย์ดิจิทัลของลูกค้า โดยลูกค้าตกลงไม่เรียกร้องค่าเสียหายใด ๆ จากบริษัท<br />&nbsp;&nbsp;4.3 ไวรัสคอมพิวเตอร์ และความขัดข้องอื่น<br />บริษัทจะไม่รับผิดไม่ว่าลักษณะใดจากความเสียหาย หรือความขัดข้องใด ๆ อันเกิดจากไวรัสคอมพิวเตอร์ สปายแวร์ สแกร์แวร์ โทรจัน เวิร์มและ โปรแกรมมัลแวร์ต่าง ๆ ที่อาจส่งผลกระทบต่อ คอมพิวเตอร์ หรืออุปกรณ์ หรือการล้วงข้อมูลด้วยวิธีฟิชชิ่ง การปลอมแปลงหน้าเว็บไซต์และการโจมตีต่าง ๆ<br />บริษัทแนะนำให้ลูกค้าใช้โปรแกรมป้องกันไวรัส และซอฟต์แวร์ป้องกันที่มีมาตรฐาน และสามารถเชื่อถือได้ ลูกค้าควรทราบว่าบริการ SMS อีเมลอาจถูกปลอมแปลงหรือล้วงข้อมูลได้ ดังนั้น ลูกค้าควรใช้ความระมัดระวัง ในการดูข้อความที่ส่งมาว่ามาจากบริษัทจริงหรือไม่<br />โปรดล็อกอินเข้าสู่ระบบผ่านเว็บไซต์ของบริษัท เพื่อตรวจสอบธุรกรรม หรือดำเนินการใด หากลูกค้าไม่แน่ใจเกี่ยวกับความถูกต้องแม่นยำในการสื่อสาร หรือการแจ้งเตือนจากบริษัท<br />บริษัทแนะนำให้ลูกค้าใช้ระบบการยืนยันการเข้าระบบ 2 ชั้น (2-step authentication) ที่บริษัทมีเพื่อการเข้าใช้ บัญชีผู้ใช้ ทั้งนี้ ระบบการยื่นยันการเข้าระบบดังกล่าว เป็นการสมัครใจ ซึ่งลูกค้าจะเป็นผู้ตัดสินใจเองว่าจะใช้การปกป้องนี้ หรือจะรับความเสี่ยงที่อาจเกิดขึ้นนั้นเอง<br />&nbsp;&nbsp;4.4 ความรับผิดชอบและชดใช้ค่าเสียหาย<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;หากลูกค้ามีข้อพิพาทกับผู้ใช้งานอื่น หรือบุคคลภายนอกจากการบริการของบริษัท ลูกค้าตกลงและยินยอมที่จะไม่เรียกร้องหรือเรียกให้บริษัท ต้องรับผิด อันเกิดจากข้อพิพาทที่เกิดขึ้นดังกล่าว ไม่ว่าลักษณะใดและประเภทใดที่เกิดขึ้นเกี่ยวข้องกับกรณีพิพาทนั้น<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;ลูกค้ายินยอมที่จะชดใช้และปกป้อง บริษัทจากข้อเรียกร้องและการฟ้องร้อง (รวมถึง ค่าทนายความ และ ค่าปรับ ค่าธรรมเนียมลงโทษจากหน่วยงานผู้ออกกฎระเบียบ) ซึ่งเกิดขึ้นหรือเกี่ยวข้องกับการฝ่าฝืนข้อตกลงฉบับนี้ รวมถึงข้อตกลงที่แก้ไขที่เกิดขึ้น หรือการละเมิดกฎหมายกฎ หรือระเบียบของลูกค้า รวมถึงการละเมิดสิทธิของบุคคลภายนอก<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;นอกเหนือจากสิทธิต่าง ๆ ที่บริษัทมีต่อลูกค้าตามข้อตกลงนี้ บริษัทมีสิทธิที่จะเรียกให้ลูกค้ารับผิดชอบบรรดาความเสียหายและค่าใช้จ่ายใด ๆ ที่บริษัทอาจได้รับอันเนื่องมาจากหรือเกี่ยวกับข้อตกลงนี้ หรือเกี่ยวกับการกระทำหรืองดเว้นการกระทำของลูกค้าหรือตัวแทนของลูกค้ารวมตลอดถึงค่าบรรดาความเสียหายและค่าใช้จ่ายใดๆ ที่บริษัทอาจได้รับอันเนื่องมาจากการเรียกร้อง หรือฟ้องร้องโดยบุคคลอื่นให้บริษัทต้องรับผิดเกี่ยวกับข้อตกลงนี้ ซึ่งมิได้เกิดขึ้นจากการกระทำงดเว้นการกระทำหรือความผิดของบริษัทแต่ประการใด<br /><br />4.5 การจำกัดความรับผิด<br />&nbsp;&nbsp;ลูกค้าตกลงและยินยอมว่า บริษัทจะไม่ต้องรับผิดใด สำหรับความเสียหายจากการขาดทุน หรือค่าเสียหายกรณีพิเศษ ค่าเสียหายทางอ้อม ค่าเสียหายที่จับต้องไม่ได้ หรือค่าเสียหายต่อเนื่องอื่น ไม่ว่าจะเป็นมูลเหตุจากการทำละเมิด หรือการกระทำอื่นใดที่เกิดจาก หรือเกี่ยวข้องกับการใช้งานที่ได้รับอนุญาต หรือไม่ได้รับอนุญาตบนเว็บไซต์ หรือการใช้บริการของบริษัทที่ไม่ถูกต้อง หรือการละเมิดข้อตกลงฉบับนี้ของลูกค้าเว้นแต่จะเป็นกรณีที่เกิดจากความผิดพลาดในการให้บริการของบริษัท<br />4.6 ข้อตกลงทั้งหมด<br />ข้อตกลงฉบับนี้ และเอกสารแนบท้ายข้อตกลงฉบับนี้ ประกอบเป็นข้อตกลงและความเข้าใจทั้งหมดที่ถูกต้องตรงกันระหว่างบริษัทและลูกค้าในส่วนที่ระบุไว้ในข้อตกลงฉบับนี้และจะมีผลบังคับใช้ การปรึกษาหารือ การตกลง และความเข้าใจ ไม่ว่าลักษณะใด เช่น ข้อตกลงฉบับก่อน ทั้งนี้ หัวข้อในแต่ละส่วนของข้อตกลงฉบับนี้ ถูกกำหนดขึ้นเพื่อจุดประสงค์ในการสื่อสารเท่านั้น และจะไม่มีผลบังคับเหนือการตีความ ข้อกำหนดในแต่ละหัวข้อดังกล่าว<br />4.7 การแก้ไขเพิ่มเติม<br /><br />&nbsp;&nbsp;บริษัทอาจใช้คุลยพินิจแต่เพียงผู้เดียว และไม่ต้องแจ้งให้ทราบล่วงหน้าในการแก้ไขหรือปรับเปลี่ยน ข้อตกลงฉบับนี้ และเอกสารแนบท้ายนี้ทั้งนี้ บริษัทจะคำนึงถึงผลประโยชน์ของลูกค้าเป็นสำคัญ โดยจะมีการเผยแพร่การแก้ไขผ่านเว็บไซต์ของบริษัท หรือส่งอีเมลถึงลูกค้าการเปลี่ยนแปลงแก้ไขดังกล่าว จะมีผลบังคับสมบูรณ์เมื่อมีการลงนามหรือยอมรับเป็นลายลักษณ์อักษรระหว่างบริษัทและลูกค้าโดยลูกค้าตกลงและยินยอมที่จะปฏิบัติตามเงื่อนไขที่บริษัทกำหนดอย่างเคร่งครัด<br /><br />&nbsp;&nbsp;หากลูกค้าไม่ได้ตกลงและยินยอมในการแก้ไขเพิ่มเติมใด ลูกค้ามีสิทธิในการยกเลิกการใช้บริการของบริษัทและปิดบัญชีผู้ใช้<br /><br />&nbsp;&nbsp;ลูกค้ายินยอมว่า บริษัทจะไม่ต้องรับผิดต่อลูกค้าหรือบุคคลภายนอก สำหรับการปรับเปลี่ยนหรือการยุติการบริการของบริษัทรวมถึงการระงับชั่วคราวและการยุติการเข้าถึงบัญชีของลูกค้า เว้นแต่มีการกำหนดไว้เป็นอย่างอื่นเป็นการเฉพาะ<br /><br />4.8 การโอนสิทธิและหน้าที่<br /><br />&nbsp;&nbsp;ลูกค้าต้องไม่โอนสิทธิหรือหน้าที่ภายใต้ข้อตกลงฉบับนี้ และที่เกี่ยวข้องกับการบริการของบริษัท ไม่ว่าในกรณีใดโดยไม่ได้รับความยินยอมเป็นลายลักษณ์อักษรเป็นการเฉพาะจากบริษัท<br /><br />&nbsp;&nbsp;บริษัทสงวนสิทธิ์ที่จะโอนสิทธิของบริษัทได้ โดยปราศจากข้อจำกัด เช่น การโอนสิทธิให้แก่บริษัทในเครือ หรือผู้รับโอนอื่น ๆ ซึ่งมีผลประโยชน์ได้เสียกับธุรกิจและบริการของบริษัท<br /><br />&nbsp;&nbsp;ในกรณีใดที่บริษัทได้เข้าสู่การควบรวมกิจการกับบุคคลภายนอก บริษัทสงวนสิทธิ์ในกรณีใดๆ ในการโอนหรือมอบข้อมูลที่บริษัทได้เก็บรวบรวมจากลูกค้า หรือบุคคลภายนอกที่จำเป็นสำหรับการควบกิจการ หรือการซื้อขายเปลี่ยนแปลงการควบคุมบริษัทดังกล่าว<br /><br />&nbsp;&nbsp;ความพยายามในการโอนหรือมอบสิทธิ ที่เป็นการละเมิดข้อกำหนดนี้ ที่เป็นโมฆะและไม่มีผลบังคับ<br /><br />&nbsp;&nbsp;ภายใต้เงื่อนไขที่ระบุไว้ข้างต้น ข้อตกลงฉบับนี้จะมีผลผูกพันต่อเนื่อง เพื่อประโยชน์ของคู่สัญญาที่ระบุไว้ในข้อตกลงและผู้รับโอนสิทธิที่ได้รับอนุญาต<br /><br />4.9 การเป็นโมฆะบางส่วน<br />หากบทบัญญัติใด ๆ ในข้อตกลงฉบับนี้ ได้รับการพิจารณาว่า ไม่สมบูรณ์ หรือไม่มีผลบังคับ ภายใต้ระเบียบกฎหมาย หรือกฎใด ๆหรือโดยหน่วยงานรัฐ หน่วยงานท้องถิ่น มลรัฐ หรือ รัฐบาลกลางใด ให้ถือว่าข้อกำหนดดังกล่าวจะถูกแก้ไขและตีความไปในทางที่มีผลใช้บังกับอยู่ได้มากที่สุดเท่าที่กฎหมายที่เกี่ยวข้องอนุญาต และการเป็นโมฆะของบางบทบัญญัติดังกล่าว จะไม่กระทบกับความสมบูรณ์หรือการบังคับใช้ข้อกำหนดอื่น ๆ ของข้อตกลงฉบับนี้และบทบัญญัติอื่น ๆ<br />4.10 ข้อตกลงที่ให้มีผลบังคับต่อไปแม้การยกเลิกข้อตกลง<br />ข้อตกลงฉบับนี้ ซึ่งโดยลักษณะมีผลบังคับไปภายหลังการยกเลิกข้อตกลงฉบับนี้ เช่น บทบัญญัติ เกี่ยวกับการระงับใช้ หรือการยกเลิกบัญชีู้ใช้หรือหนี้สินที่ลูกค้ามีต่อบริษัท การใช้เว็บไซต์ของบริษัทเป็นการทั่วไป ข้อพิพาท และบทบัญญัติทั่วไป จะยังคงมีผลบังคับต่อไปแม้ว่าข้อตกลงฉบับนี้จะสิ้นสุดและยกเลิกไปแล้ว<br />4.11 การบอกเลิกข้อตกลง<br /><br />&nbsp;&nbsp;ข้อตกลงนี้ไม่มีกำหนดระยะเวลา และให้ถือว่าข้อตกลงนี้มีผลบังคับใช้ต่อไปจนกว่าจะได้มีการบอกเลิกสัญญาโดยฝ่ายใดฝ่ายหนึ่ง<br /><br />&nbsp;&nbsp;ลูกค้าจะบอกเลิกข้อตกลงได้ก็ต่อเมื่อปรากฏว่าลูกค้าไม่มีหนี้สินใด ๆ ค้างชำระกับบริษัท การบอกเลิกข้อตกลงในกรณีนี้ ลูกค้าจะต้องแจ้งเป็นหนังสือให้บริษัททราบ ถ้าปรากฏว่าลูกค้าไม่มีหนี้สินใด ๆ ล้างชำระกับบริษัทก็ให้ข้อตกลงมีผลเลิกกัน ในวันทำการที่เจ็ด ถัดจากวันที่บริษัทได้รับหนังสือดังกล่าว อนึ่ง ตั้งแต่วันที่บริษัทได้รับหนังสือดังกล่าวเป็นต้นไป ลูกค้าตกลงยินยอม ให้บริษัทมีสิทธิใช้คุลยพินิจที่จะสั่งพัก หรือระงับการจัดการเงินทุนสินทรัพย์ดิจิทัลของลูกค้าได้ โดยลูกค้าจะไม่เรียกร้องค่าเสียหายใดๆ จากบริษัท<br /><br />&nbsp;&nbsp;หากลูกค้ามิได้ใช้บริการจัดการลงทุนสินทรัพย์ดิจิทัลกับบริษัทเป็นระยะเวลาที่บริษัทพิจารณาเห็นสมควร และ/หรือลูกค้าไม่มีภาระหนี้ใด ๆ ค้างชำระกับบริษัท และ/หรือไม่มีทรัพย์สินใด ๆ กงเหลืออยู่กับบริษัท ลูกค้าตกลงยินยอมให้บริษัทใช้คุลยพินิจที่จะสั่งพัก และ/หรือปิดบัญชีของลูกค้าได้ ในกรณีที่บริษัทยังไม่ปิดบัญชีของลูกค้า บริษัทมีสิทธิเรียกให้ลูกค้าชำระค่ารักษาบัญชีเป็นจำนวนเงินและภายในระยะเวลาที่<br /><br />บริษัทกำหนด<br />(4) ในกรณีที่บริษัทเป็นฝ่ายบอกเลิกข้อตกลงกับลูกค้า<br />บริษัทจะแจ้งให้ลูกค้าทราบเป็นลายลักษณ์อักษรและลูกค้าตกลงยินยอมที่จะชำระหนี้ทุกชนิดของลูกค้า รวมทั้งดอกเบี้ยและ ค่าแห่งอุปกรณ์แห่งหนี้ให้แก่บริษัทภายในระยะเวลาที่บริษัทจะแจ้งให้ทราบ<br />4.12 กฎหมายที่บังคับใช้ และการระงับข้อพิพาท<br />ข้อตกลงฉบับนี้ให้อยู่ภายใต้บังคับและการตีความตามกฎหมายไทย ในกรณีที่มีข้อพิพาททางแพ่งที่เกี่ยวกับ หรือเนื่องจากการประกอบธุรกิจ ผู้จัดการเงินทุนสินทรัพย์ดิจิทัล ลูกค้าอาจขอให้มีการระงับข้อพิพาทโดยอนุญาโตตุลาการของไทย โดยบริษัทยินดีเข้าสู่กระบวนการอนุญาโตตุลาการตามที่ลูกค้าร้องขอ<br /><br />4.13 เหตุวิสัย<br />บริษัทไม่ต้องรับผิดชอบต่อความล่าช้า หรือความบกพร่องในการดำเนินการ หรือการหยุดชะงักของบริการของบริษัท ซึ่งเกิดขึ้นโดยตรงหรือทางอ้อมจากเหตุปัจจัยที่เหนือความควบคุมอย่างสมเหตุสมผล เช่น ความล่าช้า หรือ ความบกพร่อง อันเนื่องมาจากภัยธรรมชาติ อำนาจทางพลเรือนหรือทหาร การก่อการร้าย การก่อความไม่สงบ สงคราม การนัดหยุดงาน หรือเหตุพิพาทด้านแรงงานอื่น อัคคีภัย น้ำท่วม ความขัดข้องของระบบโทรคมนาคม หรือบริการอินเทอร์เน็ต หรือผู้ให้บริการเครือข่ายความบกพร่องของอุปกรณ์ และ/หรือ ซอฟต์แวร์ หรือภัยพิบัติ หรือปรากฏการณ์อื่นที่เหนือความควบคุมทางพาณิชย์ของบริษัทและเหตุสุดวิสัยทั้งหมด จะต้องไม่ส่งผลต่อการบังคับใช้และการปฏิบัติตามข้อตกลงอื่น ๆ<br />ภาคผนวก 1: การใช้งานต้องห้าม<br />ลูกค้าไม่สามารถใช้บัญชีผู้ใช้ในการดำเนินการประเภทดังต่อไปนี้ (""""การใช้งานต้องห้าม"""" ทั้งนี้ การใช้งานที่ระบุไว้ เป็นเพียงตัวอย่างเท่านั้นและด้วยการเปิดบัญชีผู้ใช้บริการลูกค้ารับประกันว่า ลูกค้าจะไม่ใช้บัญชีผู้ใช้ของลูกค้ากระทำการ ดังต่อไปนี้:<br /><br />&nbsp;&nbsp;กิจกรรมที่ผิดกฎหมาย: กิจกรรมที่อาจละเมิด หรืออาจถูกพิจารณาว่าละเมิด หรือมีส่วนช่วยในการละเมิดกฎหมาย กฎ ข้อบัญญัติหรือระเบียบข้อบังกับใด ๆ ที่บังกับใช้ในประเทศไทย หรือภายใต้กฎหมายประเทศที่บริษัทดำเนินธุรกิจ หรือ กิจกรรมที่อาจเกี่ยวข้องกับกิจกรรมผิดกฎหมาย ในลักษณะอื่น หรือกิจกรรมที่เกี่ยวข้องกับการ โฆษณา หรือการเผยแพร่วัสดุหรือข้อมูลที่ผิดกฎหมาย กิจกรรมที่ไม่ถูกต้อง: การกระทำที่ก่อให้เกิดการถ่ายโอนข้อมูลในปริมาณที่มากเกินสมควร หรือที่ไม่ได้สัดส่วนหรือการกระทำที่อาจส่งผลกระทบด้านลบอย่างร้ายแรง รวมถึงขัดขวาง หรือยืดระบบข้อมูลหรือข้อมูลต่าง ๆ รวมไปถึง การส่งหรือถ่ายโอนข้อมูลบนเว็บไซต์ของบริษัท ซึ่งอาจมีไวรัสคอมพิวเตอร์ โทรจัน เวิร์ม หรือโปรแกรมคอมพิวเตอร์ซึ่งเป็นอันตรายหรือเป็นภัยหรือการพยายามที่จะเข้าถึงเว็บไซต์อื่น บัญชีผู้ใช้ของลูกค้า ระบบคอมพิวเตอร์ หรือเครือข่ายที่เชื่อมต่อกับเว็บไซต์ของบริษัทโดยไม่ได้รับอนุญาตผ่านการพยายามหารหัสผ่าน หรือวิธีการอื่น หรือการใช้ข้อมูลบัญชีผู้ใช้ของผู้อื่น เพื่อเข้าถึงหรือใช้เว็บไซต์ของบริษัทหรือโอนสิทธิการเข้าถึงบัญชีผู้ใช้ของลูกค้า หรือโอนสิทธิในบัญชีผู้ใช้ของลูกค้าให้กับบุคคลภายนอกเว้นแต่เป็นการดำเนินการตามกฎหมายที่เกี่ยวข้อง หรือได้รับอนุญาตโดยชัดแจ้งจากบริษัทการใช้สิทธิที่กระทบสิทธิของผู้ใช้อื่น: การรบกวนการเข้าสู่ระบบของบุคคลอื่นหรือขององค์กรอื่น ในการใช้บริการของบริษัท การหมิ่นประมาท ข่มเหง บู่เข็ญ ข่มขู่ เฝ้าติดตาม คุกคาม หรือ กระทำการใดที่เป็นการละเมิด หรือฝ่าฝืนสิทธิทางกฎหมาย (เช่น สิทธิในความเป็นส่วนตัว สิทธิในการเผยแพร่ข้อมูล และ สิทธิในทรัพย์สินทางปัญญา) ของผู้อื่น รวมถึง ดำเนินการยั่วยุ ข่มขู่ กระตุ้น สนับสนุน หรือ ส่งเสริมความเกลียดชังการไม่ยอมรับความแตกต่างในเชื้อชาติ หรือการกระทำรุนแรงต่อผู้อื่น เก็บ หรือ ทำการอื่นใด ในการรวบรวมข้อมูลจากเว็บไซต์ของบริษัท อันเกี่ยวกับบุคคลอื่น เช่น ที่อยู่อีเมล โดยไม่ได้รับอนุญาตอย่างถูกต้อง<br /><br />&nbsp;&nbsp;การฉ้อโกง: กิจกรรมที่ก่อให้เกิดการหลอกลวงบริษัท ผู้ใช้อื่นที่ใช้เว็บไซต์ของบริษัทหรือบุคคลอื่นใด หรือให้ข้อมูลที่ผิด หรือไม่ถูกต้องหรือข้อมูลที่สร้างความเข้าใจผิดแก่บริษัท<br /><br />&nbsp;&nbsp;การพนัน: การซื้อสลากกินรวบ การประมูลแบบต้องเสียเงินค่าธรรมเนียม การทายผลกีฬา หรือ การพนัน เกมกีฬาแฟนตาซีที่มีเงินเป็นรางวัลเกมทางอินเตอร์เน็ต การประกวด การชิงโชค การละเล่นที่เสี่ยงโชค<br /><br />&nbsp;&nbsp;การละเมิดทรัพย์สินทางปัญญา: การกระทำเกี่ยวข้องกับ ธุรกรรมที่ฝ่าฝืน หรือ ละเมิดลิขสิทธิ์ เครื่องหมายการค้า สิทธิในการทำให้ปรากฏต่อสาธารณะ สิทธิในความเป็นส่วนตัว การรักษาความลับ หรือ สิทธิในการเป็นเจ้าของทรัพย์สิน ภายใต้กฎหมาย เช่นการขาย การจำหน่าย หรือ การเข้าถึงเพลง ภาพยนตร์ ซอฟต์แวร์ที่ละเมิดลิขสิทธิ์ หรือวัตถุใด ๆ ซึ่งต้องได้รับอนุญาตจากเจ้าของสิทธิ แต่ไม่ได้รับการอนุญาตที่ถูกต้องจากเจ้าของสิทธิ หรือการใช้ทรัพย์สินทางปัญญา ชื่อ หรือ เครื่องหมาย รวมถึงการใช้เครื่องหมายการค้าหรือเครื่องหมายบริการของบริษัท โดยไม่ได้รับการอนุญาตชัดแจ้ง เป็นลายลักษณ์ อักษรจากบริษัท หรือ จากการกระทำใด ๆหรือ การกระทำที่อาจตีความเป็นนัยให้เข้าใจผิดได้ว่า ได้รับความ ยินยอมจากบริษัท</p>"
+Yes,Yes,ใช่
+No,No,ไม่ใช่
+fromreceiving, from receiving the request in accordance with the Personal Data Protection Act 2019 Section 30 Paragraph 4.,นับแต่ได้รับคำขอตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 มาตรา 30 วรรค 4
+takeactionwithin30days,take action within 30 days,ดำเนินการภายใน 30 วัน
+theofficerswill,The officers will,โดยเจ้าหน้าที่จะ
+UsAmerican,You are a US citizen,ท่านเป็นพลเมืองอเมริกัน
+UsGreenCard,You are a lawful permanent resident of the United States (Green Card holder),ท่านเป็นผู้ถือบัตรประจำตัวผู้มีถิ่นที่อยู่ถาวรอย่างถูก ต้องตามกฎหมายในสหรัฐอเมริกา (กรีนการ์ด)
+UsResident,You have the status of a U.S. resident for U.S. tax purposes,ท่านมีสถานะเป็นผู้มีถิ่นที่อยู่ในสหรัฐอเมริกาเพื่อวัตถุประสงค์ในการเก็บภาษีอากรของสหรัฐอเมริกา
+UsBorn,You were born in the United States (or a U.S. territory) but have legally renounced your U.S. citizenship,ท่านเกิดในสหรัฐอเมริกา (หรือดินแดนที่เป็นของสหรัฐอเมริกา) แต่ได้สละความเป็นพลเมืองอเมริกันอย่างสมบูรณ์ตามกฎหมายแล้ว
+UsCurrentResidence,You have a current residence or mailing address in the United States for the investment fund account opened with/through the recipient,ท่านมีที่อยู่อาศัยในปัจจุบันหรือที่อยู่เพื่อการติดต่อในสหรัฐอเมริกาสำหรับบัญชีกลยุทธ์จัดการเงินทุนที่เปิดไว้กับ/ผ่านผู้รับ
+UsTelephoneNumber,You have a U.S. phone number for contacting you or any other person associated with the investment fund account opened with/through or maintained with the recipient,ท่านมีหมายเลขโทรศัพท์ในสหรัฐอเมริกา เพื่อการติดต่อท่านหรือบุคคลอื่นที่เกี่ยวข้องกับบัญชีกลยุทธ์จัดการเงินทุนที่เปิดไว้กับ/ผ่าน /หรือมีอยู่กับผู้รับ
+UsTransfers,You have make regular automatic transfers from the investment fund account opened with/through or maintained with the recipient to an account in the United States,ท่านมีคำสั่งทำรายการโอนเงินเป็นประจำโดยอัตโนมัติจากบัญชีกลยุทธ์จัดการเงินทุนที่เปิดไว้กับ/ ผ่าน/ หรือ มีอยู่กับผู้รับ ไปยังบัญชีในสหรัฐอเมริกา
+UsAuthorized,You have granted power of attorney or signature authority to a person with a U.S. address for any matters related to the investment fund account opened with/through or maintained with the recipient,ท่านมีการมอบอำนาจหรือให้อำนาจการลงลายมือชื่อแก่บุคคลที่มีที่อยู่ในสหรัฐอเมริกาเพื่อการใด ๆ ที่เกี่ยวข้องกับบัญชีกลยุทธ์จัดการเงินทุนที่เปิดไว้กับ/ ผ่าน/ หรือมีอยู่กับผู้รับ
+VerifyFatcaInformation,Confirm FATCA information,ยืนยันข้อมูล FATCA
+ConfirmedThat,You confirmed that,ท่านยืนยันว่า
+UsRecipientReserves,Show that you are an American person according to FATCA law. The recipient reserves the right to refuse to accept the management of digital asset funds for you.,แสดงว่าท่านเป็นบุคคล อเมริกัน ตามกฎหมาย FATCA ผู้รับขอสงวนสิทธิ์ในการปฏิเสธการรับจัดการเงินทุนสินทรัพย์ดิจิทัลให้แก่ท่าน
+SavedCannotEdit,This information is saved and cannot be edited. Please confirm. You have read and checked for accuracy.,ข้อมูลนี้จะถูกบันทึกและไม่สามารถแก้ไขได้โปรดยืนยัน ท่านได้อ่านและตรวจสอบความถูกต้องแล้ว
+ConfirmKycInformation,Confirm KYC information,ยืนยันข้อมูล KYC
+MerkelCapitalCompanyLimited,Merkel Capital Company Limited,บริษัท เมอร์เคิล แคปปิตอล จำกัด
+MerkleCapitalNoPolicyUs,The company apologizes \nfor being unable to provide service to you due to the company's customer acceptance policy,บริษัทขออภัยไม่สามารถให้บริการ \nกับท่านได้ เนื่องจากนโยบายการรับ \nลูกค้าของบริษัท
+SorryFor,Sorry for,ขออภัยเนื่องด้วย
+Wedonothaveapolicy,The company apologizes for being unable to provide service to you due to the company's customer acceptance policy,บริษัทขออภัยไม่สามารถให้บริการกับท่านได้ เนื่องจากนโยบายการรับลูกค้าของบริษัท
+ThereNoPolicyUs,Unfortunately the company reserves \nthe right to decline provide you with digital asset fund management services \ndue to inconsistency with the company's customer acceptance policy.,ขออภัย บริษัทขอสงวนสิทธิ์ในการให้บริการ \nเงินทุนสินทรัพย์ดิจิทัลให้แก่ท่าน เนื่องจากข้อมูล\nไม่สอดคล้องกับนโยบายการรับลูกค้าของบริษัท
+QuestionsPleaseContact,Please contact customer service.Phone number 02-1148314 Email admin@merkle.capital Line @merkle.capital ,กรุณาติดต่อฝ่ายบริการลูกค้าเบอร์โทรศัพท์ 02-1148314 อีเมล admin@merkle.capital Line @merkle.capital 
+BackToMain,Back to Home,กลับสู่หน้าหลัก
+DigitalContract,<p>&nbsp; &nbsp; &nbsp; &nbsp;สัญญาฉบับนี้ทำขึ้นระหว่าง <strong>บริษัท เมอร์เคิล แคปปิตอล จำกัด</strong> (ซึ่งต่อไปนี้เรียกว่า &ldquo;บริษัทฯ&rdquo;) สำนักงานใหญ่<br />ตั้งอยู่เลขที่ 944 มิตรทาวน์ ออฟฟิศ ทาวเวอร์ ชั้น 16 ห้องเลขที่ 1608 ถนนพระราม 4 แขวงวังใหม่ เขตปทุมวัน กรุงเทพฯ<br />10330 เลขประจำตัวผู้เสียภาษี 0105563028096 ฝ่ายหนึ่ง กับ ข้าพเจ้า ซึ่งเป็นผู้ใช้บริการ (ซึ่งต่อไปนี้ เรียกว่า <strong>&ldquo;ผู้</strong><br /><strong>มอบหมาย&ldquo;</strong>)<br />&nbsp; &nbsp; &nbsp; &nbsp;โดยผู้มอบหมายมีความประสงค์ที่จะมอบหมายให้บริษัทฯ ทำหน้าที่จัดการเงินทุนและมอบอำนาจให้บริษัทฯนำ<br />เงินทุนของผู้มอบหมายไปลงทุนตามดุลพินิจที่บริษัทฯ เห็นสมควรภายใต้ข้อกำหนดและเงื่อนไขของบริษัทฯ<br />&nbsp; &nbsp; &nbsp; &nbsp;บริษัทฯและผู้มอบหมายจึงได้ตกลงทำข้อตกลงกันโดยมีเงื่อนไขและรายละเอียดดังต่อไปนี้<br /><strong>1.&nbsp; &nbsp; คำนิยาม</strong><br />&nbsp; &nbsp; &nbsp; &nbsp;เว้นแต่จะได้กำหนดไว้เป็นอย่างอื่นในสัญญานี้ ให้คำและถ้อยคำดังต่อไปนี้มีความหมายตามที่กำหนดไว้ในข้อนี้<br />&nbsp; &nbsp; &nbsp; &nbsp;&ldquo;<strong>เงินทุน</strong>&rdquo; หมายความว่า ทรัพย์สินที่ผู้มอบหมายส่งมอบให้กับบริษัทฯ เพื่อจัดการตามสัญญานี้ และ บริษัทฯ ตก<br />ลงยอมรับจัดการตามสัญญานี้<br />&nbsp; &nbsp; &nbsp; &nbsp;&ldquo;<strong>ผู้จัดการเงินทุน</strong>&rdquo; หมายความว่า กรรมการหรือพนักงานของบริษัทฯ ที่ได้รับมอบหมายจากบริษัทฯ ให้มีอำนาจ<br />ตัดสินใจจัดการเงินทุนเพื่อแสวงหาผลประโยชน์จากสินทรัพย์ดิจิทัล และ หรือ ทรัพย์สินให้แก่ผู้มอบหมาย<br />&nbsp; &nbsp; &nbsp; &nbsp; &ldquo;<strong>วันทําการ</strong>&rdquo; หมายความว่า วันและเวลาทําการของบริษัทฯ<br />&nbsp; &nbsp; &nbsp; &nbsp; &ldquo;<strong>กลยุทธ์</strong>&rdquo; หมายความว่า กลยุทธ์การจัดการเงินทุนในสินทรัพย์ดิจิทัลของบริษัทฯ และหมายความรวมถึง กล<br />ยุทธ์ที่บริษัทฯ จะกําหนดเพิ่มเติมในอนาคต<br /><strong>2.&nbsp; &nbsp; &nbsp;การแต่งตั้งและการมอบอำนาจ</strong><br />2.1.&nbsp; &nbsp;ผู้มอบหมายตกลงแต่งตั้งบริษัทฯ ให้เป็นผู้จัดการและบริหารเงินทุนโดยชอบด้วยกฎหมายและบริษัทฯ ตกลง<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;ดำเนินการดังกล่าวตามเงื่อนไขที่กำหนดไว้ในสัญญานี้</p>,<p>&nbsp; &nbsp; &nbsp; &nbsp;สัญญาฉบับนี้ทำขึ้นระหว่าง <strong>บริษัท เมอร์เคิล แคปปิตอล จำกัด</strong> (ซึ่งต่อไปนี้เรียกว่า &ldquo;บริษัทฯ&rdquo;) สำนักงานใหญ่<br />ตั้งอยู่เลขที่ 944 มิตรทาวน์ ออฟฟิศ ทาวเวอร์ ชั้น 16 ห้องเลขที่ 1608 ถนนพระราม 4 แขวงวังใหม่ เขตปทุมวัน กรุงเทพฯ<br />10330 เลขประจำตัวผู้เสียภาษี 0105563028096 ฝ่ายหนึ่ง กับ ข้าพเจ้า ซึ่งเป็นผู้ใช้บริการ (ซึ่งต่อไปนี้ เรียกว่า <strong>&ldquo;ผู้</strong><br /><strong>มอบหมาย&ldquo;</strong>)<br />&nbsp; &nbsp; &nbsp; &nbsp;โดยผู้มอบหมายมีความประสงค์ที่จะมอบหมายให้บริษัทฯ ทำหน้าที่จัดการเงินทุนและมอบอำนาจให้บริษัทฯนำ<br />เงินทุนของผู้มอบหมายไปลงทุนตามดุลพินิจที่บริษัทฯ เห็นสมควรภายใต้ข้อกำหนดและเงื่อนไขของบริษัทฯ<br />&nbsp; &nbsp; &nbsp; &nbsp;บริษัทฯและผู้มอบหมายจึงได้ตกลงทำข้อตกลงกันโดยมีเงื่อนไขและรายละเอียดดังต่อไปนี้<br /><strong>1.&nbsp; &nbsp; คำนิยาม</strong><br />&nbsp; &nbsp; &nbsp; &nbsp;เว้นแต่จะได้กำหนดไว้เป็นอย่างอื่นในสัญญานี้ ให้คำและถ้อยคำดังต่อไปนี้มีความหมายตามที่กำหนดไว้ในข้อนี้<br />&nbsp; &nbsp; &nbsp; &nbsp;&ldquo;<strong>เงินทุน</strong>&rdquo; หมายความว่า ทรัพย์สินที่ผู้มอบหมายส่งมอบให้กับบริษัทฯ เพื่อจัดการตามสัญญานี้ และ บริษัทฯ ตก<br />ลงยอมรับจัดการตามสัญญานี้<br />&nbsp; &nbsp; &nbsp; &nbsp;&ldquo;<strong>ผู้จัดการเงินทุน</strong>&rdquo; หมายความว่า กรรมการหรือพนักงานของบริษัทฯ ที่ได้รับมอบหมายจากบริษัทฯ ให้มีอำนาจ<br />ตัดสินใจจัดการเงินทุนเพื่อแสวงหาผลประโยชน์จากสินทรัพย์ดิจิทัล และ หรือ ทรัพย์สินให้แก่ผู้มอบหมาย<br />&nbsp; &nbsp; &nbsp; &nbsp; &ldquo;<strong>วันทําการ</strong>&rdquo; หมายความว่า วันและเวลาทําการของบริษัทฯ<br />&nbsp; &nbsp; &nbsp; &nbsp; &ldquo;<strong>กลยุทธ์</strong>&rdquo; หมายความว่า กลยุทธ์การจัดการเงินทุนในสินทรัพย์ดิจิทัลของบริษัทฯ และหมายความรวมถึง กล<br />ยุทธ์ที่บริษัทฯ จะกําหนดเพิ่มเติมในอนาคต<br /><strong>2.&nbsp; &nbsp; &nbsp;การแต่งตั้งและการมอบอำนาจ</strong><br />2.1.&nbsp; &nbsp;ผู้มอบหมายตกลงแต่งตั้งบริษัทฯ ให้เป็นผู้จัดการและบริหารเงินทุนโดยชอบด้วยกฎหมายและบริษัทฯ ตกลง<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;ดำเนินการดังกล่าวตามเงื่อนไขที่กำหนดไว้ในสัญญานี้</p>
+UnderstoodContractDigitalAssets,I have read and understand the contents of the contract. And I agree to allow the company to manage digital asset funds.,ข้าพเจ้าได้อ่านและเข้าใจโดยตลอดในเนื้อหาของสัญญา และข้าพเจ้าตกลงยินยอมให้บริษัทดำเนินการรับจัดการเงินทุนสินทรัพย์ดิจิทัล
+UnderstoodContractAuthorizeCompany,I have read and understood the contents of the power of attorney and I hereby appoint and authorize the company. Acting on my behalf under Specified authorization,ข้าพเจ้าได้อ่านและเข้าใจโดยตลอดในเนื้อหาของหนังสือมอบอำนาจและข้าพเจ้าขอแต่งตั้งและมอบอำนาจให้บริษัท ทำการแทนข้าพเจ้าภายใต้ การมอบอำนาจที่ระบุไว้
+UnderstoodContractPolicy,I have read and understand the contents of the investment policy and restrictions.,ข้าพเจ้าได้อ่านและเข้าใจโดยตลอดในเนื้อหาของนโยบายและข้อจำกัดการลงทุน
+UnderstoodContractBenefit,I hereby confirm and certify that my account opening was entirely done by myself. The information provided is all my information. and opening the account is for my own benefit,ข้าพเจ้าขอยืนยันและรับรองว่าการเปิดบัญชีของข้าพเจ้าเป็นการดำเนินการด้วยตนเองทั้งสิ้น โดยข้อมูลที่ได้ให้ไว้เป็นข้อมูลของข้าพเจ้าทั้งหมด และการเปิดบัญชีเป็นการดำเนินการเพื่อผลประโยชน์ของตัวข้าพเจ้าเอง
+DigitalAssetContract,Digital asset fund management contract,สัญญารับจัดการเงินทุนสินทรัพย์ดิจิทัล
+VideoIdentityVerification,Video of identity verification,วีดีโอประกอบการยืนยันตัวตน
+InformationVerifyIdentity,Information required to verify identity,ข้อมูลที่ต้องใช้ยืนยันตัวตน
+ConfirmConsent,Consent Agreement,ข้อตกลงให้ความยินยอม
+ConsentRequestForm,Merkle Capital Consent Request Form,Merkle Capital แบบฟอร์มขอความยินยอม
+IHaveReadAndAccept,I have read and accept the,ฉันได้อ่านและยอมรับ
+Whatcanwehelpyouwith,What can we help you with?,ให้เราช่วยอะไรคุณได้บ้าง?	
+Search,Search,ค้นหา
+SavedSuccessfully,Data saved successfully,บันทึกข้อมูลสำเร็จ	
+Unread,Unread,ยังไม่ได้อ่าน	
+Notificationsubject,Notification subject,หัวเรื่องของการแจ้งเตือน	
+Notificationdetails,Notification details,รายละเอียดการแจ้งเตือน	
+Populartopics,Popular topics,หัวข้อยอดนิยม	
+Error,Error,ข้อผิดพลาด	
+TheOldCodeDuplicated,The old code and the new code must not be the same.,รหัสเก่ากับรหัสใหม่ห้ามซ้ำกัน	
+AcceptInformation,I accept to receive the latest updates from Merkle Capital for business including news events and product updates,ฉันได้ยินดีในการยอมรับการประชาสัมพันธ์ ข้อมูลข่าวสาร
+IDonotAccept,Decline,ไม่ยอมรับ
+IAccept,Accept,ยอมรับ
+Later,Later,ทำภายหลัง
+StartNow,Start now,เริ่มตอนนี้
+VerificationLiveness,Verification of identity (Liveness),การยืนยันตัวตน (Liveness)
+PleaseIdentificationDocuments,Please prepare identification documents,โปรดเตรียมเอกสารยืนยันตัวตน
+DisplayingIdentification,Please stay in a well-lit area and prepare your ID card to use your cell phone to take pictures of yourself and your ID card.,กรุณาอยู่ในที่ที่มีแสงสว่างเพียงพอเตรียมบัตรประจำตัวประชาชนเพื่อใช้มือถือถ่ายรูปตนเองและบัตรประชาชน
+BeginIdentityVerification,Begin identity verification,เริ่มต้นการยืนยันตัวตน
+DataVerification,Information verification,การตรวจสอบข้อมูล
+SorryCannotContinueIdCard,We regret to inform you that we cannot proceed with your request as you already have an account with the company.,ขออภัย ไม่สามารถดำเนินการต่อได้  \nเนื่องจากท่านมีบัญชีกับบริษัทอยู่แล้ว 
+SorryyCannotContinue,Sorry the system cannot continue,ขออภัยระบบไม่สามารถดำเนินการต่อได้
+HaveAccountWithCompany,Please log in to continue. \nOr if you are unable to log in to use,กรุณาเข้าสู่ระบบเพื่อดำเนินการต่อ \nหรือหากท่านไม่สามารถเข้าสู่ระบบเพื่อใช้งานได้ 
+PleaseContactCustomerService,Please contact our customer support phone 02-1148314 email admin@merkle.capital LINE @merkle.capital,กรุณาติดต่อฝ่ายบริการลูกค้า เบอร์โทรศัพท์ 02-1148314 อีเมล admin@merkle.capital Line @merkle.capital
+OrSendEmail,or send an email to,หรือ ส่งอีเมลมาที่
+OrLineChannele,or Line channel,หรือช่องทาง Line
+ToInquireForInformation,To inquire for more information,เพื่อสอบถามข้อมูลเพิ่มเติม
+TheSystemProcessing,The system is processing,ระบบกำลังประมวลผล
+PleaseWaitMoment,Please wait a moment,กรุณารอสักครู่
+AuthenticationStatus,Authentication status,สถานะการยืนยันตัวตน
+SuccessfullyPhotoVerifyIdentity,Successfully took a photo to verify identity,ถ่ายภาพยืนยันตัวตนสำเร็จ
+SuccessIdentify,Your identity verification system \nSuccessful  click the Next button \nTo continue verifying your identity,ระบบตรวจสอบการยืนยันตัวตนของท่าน\nสำเร็จคลิกปุ่ม Next \nเพื่อทำการยืนยัตัวตนต่อไป
+FailedToVerifyIdentity,The system failed to verify your identity Please try again,ระบบตรวจสอบการยืนยันตัวตนของท่านไม่สำเร็จกรุณาลองใหม่อีกครั้ง
+FailedTakePhotoVerifyIdentity,Failed to take photo to verify identity,ถ่ายภาพยืนยันตัวตนไม่ผ่าน
+IdentityVerificationUnderVerification,Identity verification is under verification.,ยืนยันตัวตนอยู่ระหว่างตรวจสอบ
+OfficersCheckingInfo,Officers are checking your information. Click the Next button to continue verifying your identity.,เจ้าหน้าที่กำลังตรวจสอบข้อมูลของท่านคลิกปุ่ม Next เพื่อทำการยืนยัตัวตนต่อไป
+DoYouWantToLogOut,Do you want to log out?,คุณต้องการออกจากระบบใช่หรือไม่
+Position,Job position,ตำแหน่งงาน
+SubDistrict,Sub district,ตำบล
+StateProvince,State,รัฐ
+CityDistrict,City,เมือง
+SelectStateProvince,Select state/province,เลือก รัฐ/จังหวัด
+SelectCityDistrict,Select city/district,เลือก เมือง/เขต
+SelectSubDistrict,Select sub district,เลือกตำบล
+PleaseProvince,Please select province,กรุณาเลือกจังหวัด
+PleaseSelectDistrict,Please select district,กรุณาเลือกอำเภอ
+PleaseSelectSubDistrict,Please select sub district,กรุณาเลือกตำบล
+GetStarted,Get Started,เริ่ม
+DigitalFirstOfThailand,Thailand's first Digital Asset Fund Manager,ผู้จัดการเงินทุนสินทรัพย์ดิจิทัล แห่งแรกของประเทศไทย
+InvestmentStrategyDigital,Wide Range of Digital Assets Strategies,กลยุทธ์การลงทุน สินทรัพย์ดิจิทัลที่หลากหลาย
+ManageInvestmentsDigital,Professionally Managed by Digital Asset experts,บริหารเงินลงทุนโดยมืออาชีพ ผู้เชี่ยวชาญด้านสินทรัพย์ดิจิทัล
+SafeAndReliableOfSec,Secure and Trusted Under the regulation of the SEC.,ปลอดภัยและเชื่อถือได้ ภายใต้การกำกับดูแลของสำนักงาน ก.ล.ต.
+LoginSuccessful,Login successful,เข้าสู่ระบบสำเร็จ
+Inspection,Invalid Information,ข้อมูลไม่ถูกต้อง
+Identityverification,Identity verification was successful.,ยืนยันตัวตนสำเร็จ
+Pleaseupdateyouridentification,Please update your identification information first,โปรดอัพเดทข้อมูลยืนยันตัวตนของคุณก่อน
+Youraccountopening,Your account opening has not been completed.,การเปิดบัญชีของท่านยังไม่เสร็จสมบูรณ์
+StartInvestingwithus,Start Investing with us,เริ่มลงทุนกับเรา 
+IdentificationKYC,Please proceed and complete KYC,โปรดดำเนินการยืนยันตัวตน	
+UsernameOrPasswordIncorrect,Invalid user or password. Please try again.,ข้อมูลบัญชีหรือรหัสผ่านไม่ถูกต้อง โปรดลองใหม่อีกครั้ง
+SetupPinCode,Setup PIN code,ตั้งค่ารหัส PIN
+PleaseEnterYourPinCode,Please Enter your PIN Code,กรุณากรอกรหัส PIN ของคุณ
+PinCodeConfirm,PIN Code confirm,ยืนยัน รหัส PIN
+PinCodeNotMatch,PIN Code not match,รหัส PIN ไม่ตรงกัน
+EnableFaceScanning,Enable face scanning,เปิดใช้งานสแกนใบหน้า
+EnableFingerprintScanning,Enable fingerprint scanning,เปิดใช้งานสแกนลายนิ้วมื้อ
+ForEaseAccessNextTime,For ease of access next time,เพื่อความสะดวกในการเข้าใช้งานในครั้งต่อไป
+Activate,Activate,เปิดใช้งาน
+Successfully,Successfully,สำเร็จ
+StartKyc,Start KYC,เริ่มขั้นตอนการยืนยัน
+PleaseEnterValidEmailAddress,Please enter valid email address,กรุณากรอกอีเมลที่ถูกต้อง
+EnterEmailVerifyAccount,Enter your email to verify your account. Ensure the email provided is correct and accessible. This step enhances security and confirms your identity,ป้อนอีเมลของคุณเพื่อยืนยันบัญชีของคุณ ตรวจสอบให้แน่ใจว่าอีเมลที่ให้มานั้นถูกต้องและสามารถเข้าถึงได้ ขั้นตอนนี้ช่วยเพิ่มความปลอดภัยและยืนยันตัวตนของคุณ
+EnterVerificationCode,Enter the Verification Code,ป้อนรหัสยืนยัน
+EnterOtpSentToEmail,Enter the OTP sent to your email,กรอก OTP ที่ส่งไปยังอีเมลของคุณ
+InvalidCodePleaseEnterAgain,Invalid code Please enter again,รหัสไม่ถูกต้อง กรุณากรอกใหม่
+DidNotReceiveOtpCode,Didn’t receive OTP code ?,ไม่ได้รับรหัส OTP
+PleaseResend,Please Resend,กรุณาส่งอีกครั้ง
+OrSignUpWith,Or Sign up with,หรือสมัครสมาชิกกับ
+TimeExpiredGetNewPinCode,OTP code has expired. Please press resend to receive a new OTP code.,รหัส OTP หมดอายุ โปรดกด ส่ง เพื่อรับรหัส OTP ใหม่
+PleaseEnterCodePromptly,Please enter the code promptly,กรุณากรอกรหัสทันที
+YourOtpWillExpire,The OTP will expire in SS minutes.,รหัส OTP จะหมดอายุใน SS นาที
+MerkleCapitalNotChosenOrYourNationality,The company apologizes for being unable to provide service to you due to the company's customer acceptance policy,บริษัทขออภัยไม่สามารถให้บริการกับท่านได้ เนื่องจากนโยบายการรับลูกค้าของบริษัท
+WeApologizeNotPolicyWeReserveRighProvideService,Unfortunately the company reserves the right to decline provide you with digital asset fund management services due to inconsistentcy with the company's customer acceptance policy.,ขออภัย บริษัทขอสงวนสิทธิ์ในการให้บริการจัดการเงินทุนสินทรัพย์ดิจิทัลให้แก่ท่าน เนื่องจากข้อมูลไม่สอดคล้องกับนโยบายการรับลูกค้าของบริษัท
+didntrecieveOTPcode,Didn't recieve OTP code ? Please,ไม่ได้รับรหัส OTP ? กรุณา
+resend,Resend,กดส่ง
+timeexpiregetnewcode,OTP code has expired. Please press resend to receive a new OTP code.,รหัส OTP หมดอายุ โปรดกด ส่ง เพื่อรับรหัส OTP ใหม่
+NotConfirmed,NotConfirmed,ยังไม่ยืนยัน
+OldPassword,Old password,รหัสผ่านเก่า
+NewPassword,New password,รหัสผ่านใหม่
+ConfirmNewPassword,Confirm new password,ยืนยันรหัสผ่านใหม่
+ConfirmationWillBeSentToYourEmail,Confirmation will be sent to your email,การยืนยันจะถูกส่งไปยังอีเมลของคุณ
+ConfirmEdits,Confirm edits,ยืนยันการแก้ไข
+PleaseEnterValidPassword,Please enter valid Password,กรุณากรอกรหัสผ่านที่ถูกต้อง
+emailAddressMalformed,The email address is malformed,ที่อยู่อีเมลมีรูปแบบไม่ถูกต้อง
+PleaseEnterValiPasswordConfirm,Please enter valid password confirm,กรุณากรอกรหัสผ่านที่ถูกต้องเพื่อยืนยัน
+PasswordDoNotMatch,Passwords do not match,รหัสผ่านไม่ตรงกัน
+Length8To16Characters,Length 8 - 16 characters,ความยาว 8 - 16 ตัวอักษร
+Least1LowercaseLetter,Contain at least 1 lowercase letter,มีตัวอักษรพิมพ์เล็กอย่างน้อย 1 ตัว
+Least1UppercaseLetter,Contain at least 1 uppercase letter,มีตัวอักษรพิมพ์ใหญ่อย่างน้อย 1 ตัว
+Least1Symbol,Contains at least 1 symbol,มีสัญลักษณ์อย่างน้อย 1 ตัว
+Least1Number,Contain at least 1 number,มีหมายเลขอย่างน้อย 1 ตัว
+TermsOfService,Terms of service,ข้อกำหนดการให้บริการ
+closeModal,Close,ปิด
+TryAgain,Try again,ลองอีกครั้ง
+FillDopaInformation,Fill DOPA information,กรอกข้อมูล DOPA
+ConfirmInformation,Confirm,ยืนยันข้อมูล
+IdentityVerification,Identity Verification (DOPA Information),การยืนยันตัวตน (DOPA Information)
+DopaDitalIdSystemVerify,DOPA-Digital ID is a system used to verify and authenticate digital identities. by the Department of Provincial Administration Ministry of Interior,DOPA-Digital ID คือระบบที่ใช้สำหรับพิสูจน์และยืนยันตัวตนทางดิจิทัล โดยกรมการปกครอง กระทรวงมหาดไทย
+VerifyIdentityInformation,Verify your identity information,ตรวจสอบข้อมูลประจำตัวประชาชนของคุณ
+IdentificationNumber,National identification number,หมายเลขประจำตัวประชาชน
+NameThaiLanguage,First Name (Thai),ชื่อตัว (ภาษาไทย) 
+MiddleNameThaiLanguage,Middle Name (Thai),ชื่อกลาง (ภาษาไทย)
+LastNameThaiLanguage,Last Name (Thai),นามสกุล (ภาษาไทย)
+NameEnglish,Name (English),ชื่อตัว (ภาษาอังกฤษ)
+MiddleNameEnglish,Middle Name (English),ชื่อกลาง (ภาษาอังกฤษ)
+SurnameEnglish,Last Name (English),นามสกุล (ภาษาอังกฤษ)
+ThainameError,Please specify first name (Thai),กรุณาระบุชื่อภาษาไทย
+ThaimiddlenameError,Please specify middle name (Thai),กรุณาระบุชื่อกลางภาษาไทย
+ThailastnameError,Please specify last name (Thai),กรุณาระบุนามสกุลภาษาไทย
+EnglishnameError,Please specify first name (English),กรุณาระบุชื่อภาษาอังกฤษ
+EnglishmiddlenameError,Please specify middle name (English),กรุณาระบุชื่อกลางภาษาอังกฤษ
+EnglishlastnameError,Please specify last name (English),กรุณาระบุนามสกุุลภาษาอังกฤษ
+Birthday,Date of Birth (DD/MM/YYYY),วัน / เดือน / ปี (ค.ศ.) เกิด
+InCaseExpirationDateIdCard,In the case where the expiration date for the ID card is "lifetime",กรณีที่วันหมดอายุบัตรประชาชนเป็น “ตลอดชีพ”
+CardExpirationDate,Card expiration date,วันบัตรหมดอายุ
+LaserNumber,Number on back of card (Laser ID),หมายเลขหลังบัตร (Laser ID)
+AfterVerificationCheckAgencySystemDopa,After verification our system will check the information from your card with the agency's system.,หลังจากตรวจสอบแล้วระบบของเราจะทำการตรวจสอบข้อมูลจากหน้าบัตรของคุณกับระบบหน่วยงาน
+CustomizeHomePage,Customize page,ปรับแต่งหน้า
+ManageWidgetsHomePage,Manage Widgets,จัดการ Widget
+ImportantMattersDay,Important matters of the day,เรื่องสำคัญวันนี้
+ArticlesBitCoinAddict,Articles BitCoin Addict,บทความ BitCoin Addict
+ArticlesCryptoMind,Articles Crypto Mind,บทความ Crypto Mind
+EventCalendar,Event calendar,ปฎิททินกิจกรรม
+Save,Save,บันทึก
+Failed,Unable to process the transaction,ไม่สามารถทำรายการได้	
+UnitsExceedsMaximum,The number of units exceeds the maximum number.,จำนวนหน่วยเกิน จำนวนสูงสุด	
+InvestmentUnitsInsufficient,Your investment units \nare insufficient for a fund switch transaction. (Minimum transaction amount is 10000 baht),หน่วยลงทุนของท่านมีจำนวน\nไม่เพียงพอสำหรับการทำรายการสับเปลี่ยนกองทุน (ขั้นต่ำการทำรายการสับเปลี่ยน 10000 บาท)	
+WantConfirmCancelInfo,Do you want to confirm to cancel the transaction?,ท่านต้องการยืนยันที่จะเลิกการทำรายการหรือไม่	
+ConfirmSaveInfo,Do you want to confirm to save information?,ท่านต้องการยืนยันที่จะบันทึกข้อมูลหรือไม่
+RegisterLogin,Register / Login,ลงทะเบียน / เข้าสู่ระบบ
+RegistrationFreeCharge,Registration is free of charge,ลงทะเบียนฟรีไม่มีค่าใช้จ่าย
+EasyAndEfficientPortManagement,Easy and efficient port management,จัดการพอร์ตง่ายได้ประสิทธิภาพ
+BuySellTradeFundsAndMuchMore,"Buy, sell, trade funds and much more",ซื้อ ขาย สับเปลี่ยน กองทุน และอื่นๆอีกมากมาย
+SeeExclusiveInvestmentIdeas,See the most See the most exclusive investment ideas,ดูไอเดียการลงทุนสุด Exclusive
+VerifyBankAccountOwnerName,"Verify bank account By the account owner's name",ยืนยันบัญชีธนาคาร โดยชื่อเจ้าของบัญชี 
+MustMatchIdCard,must match ID card,ต้องตรงกับบัตรประชาชน
+Only,only,เท่านั้น
+Bank,Bank,ธนาคาร
+proceduresforperforming,Procedures for performing the duties \n of the data controller upon request by the data subject,ขั้นตอนสำหรับการปฏิบัติหน้าที่ \n ของผู้ควบคุมข้อมูลเมื่อเจ้าของข้อมูลร้องขอ
+BankAccountNumber,Bank account number,เลขที่บัญชีธนาคาร
+EnterYourBankaccountNumber,Please enter your bank account number.,กรุณากรอกเลขที่บัญชีธนาคาร	
+PleaseEnterYourBankAccountNumber,Please specify bank account number,กรุณาระบุเลขที่บัญชีธนาคาร
+Search,Search,ค้นหา
+contactnumber,Contact number,เบอร์โทรติดต่อ
+IdentityVerificationDocument,Verification documents,เอกสารยืนยันตัวตน	
+EditBankAccount,Edit bank account,แก้ไขบัญชีธนาคาร
+IdentificationDocumentSignatureBankIdentificationAccountNumber,Identification document with signature and bank identification card with account number,เอกสารยืนยันตัวตันพร้อมลายเซ็นและระบุธนาคาร พร้อมเลขบัญชี
+BankAccountPassbookPage,Bank account passbook page,หน้าสมุดบัญชีธนาคาร
+PhotoIDCard,Photo with ID card,รูปถ่ายพร้อมบัตรประชาชน
+Submitacomplaint,Submit a complaint,ส่งคำร้องเรียน
+Registeredphonenumber,Registered phone number,เบอร์โทรศัพท์ที่ลงทะเบียน
+telephonenumber,Telephone number,เบอร์โทรศัพท์
+Pleaseprovide,Please provide an explanation of your request.,โปรดให้คำอธิบายเกี่ยวกับคำร้องของคุณ
+Whatproblem,What problem do you want to report?,ต้องการแจ้งปัญหาเรื่องใด
+Formforrequesting,Form for requesting the exercise of the rights of the owner of personal data,แบบฟอร์มการขอใช้สิทธิของเจ้าของข้อมูลส่วนบุคคล
+FileExtensioNotMoreThan10mb,File formats .pdf .png .jpg jpeg only (file size not more than 10MB),สกุลไฟล์ .Pdf .Png .Jpg .Jpeg เท่านั้น (ไม่เกิน10MB)
+Invest,Invest,ลงทุน
+Follow,Favorite,ติดตาม
+Compare,Compare,เปรียบเทียบ
+Submitacomplaint,Submit a complaint,	ยื่นเรื่องร้องเรียน	
+Doyouwanttoconfirmyourcomplaint,Do you want to confirm your complaint?,	ท่านต้องการยืนยันที่จะส่งคําร้องเรียนหรือไม่	
+Submitrequestcomplete,Submit request complete,	ส่งคําร้อง เสร็จสมบูรณ์	
+Youhavesentusarequest,You have sent us a request.If the complaint has been received We will proceed immediately.,คุณได้ส่งคำร้องมาให้กับพวกเราแล้ว\nหากได้รับคำร้องเรียนแล้ว\nเราจะรีบดำเนินการให้ทันที
+AllStrategies,All strategies,กลยุทธ์ทั้งหมด
+ListOfBuyingSellingSwitchingFunds,List of buying/selling/switching funds,รายการซื้อ/ขาย/สลับกองทุน
+TradingHistory,Trading history,ประวัติการซื้อขาย
+ConnectingToServer,Connecting to server,กำลังเชื่อมต่อกับเซิร์ฟเวอร์
+ForgotYourPinCode,Forgot your PIN code?,ลืมรหัส PIN ของคุณ?
+ResetPinCode,Reset PIN Code,รีเซ็ตรหัส PIN
+DisableFingerprintScanning,Disable fingerprint scanning,ปิดใช้งานสแกนลายนิ้วมื้อ
+DisableFaceScanning,Disable face scanning,ปิดการใช้งานสแกนใบหน้า
+Disablenotifications,Disable notifications,ปิดใช้งานการแจ้งเตือน	
+Enablenotifications,Enable notifications,เปิดใช้งานการแจ้งเตือน	
+TimeoutOfUse,Timeout of use,หมดเวลาการใช้งาน
+IdentitynumberError,Please specify National identification number,กรุณาระบุหมายเลขประจำตัวประชาชน
+IncompleteInformationFilled,Please fill in all __ characters,กรุณากรอกข้อมูลให้ครบ __ ตัวอักษร
+PleaseSelectGender,Please select gender,กรุณาเลือกเพศ
+PleaseSelectMaritalStatus,Please select marital status,กรุณาเลือกสถานะภาพสมรส
+PleaseEnterYourPhoneNumber,Please specify phone number,กรุณาระบุหมายเลขโทรศัพท์
+PleaseEnterYourAddress,Please enter your address,กรุณากรอกที่อยู่
+PleaseEnterCompanyEmployerGovernmenAgency,"Please enter the name of the company / employer / government agency (if not, enter -)",กรุณากรอกชื่อบริษัท / ผู้จ้างงาน / หน่วยงานรัฐ (ถ้าไม่มีให้ใส่ -)
+PlaceWorkSameCurrentAddress,The place of work is the same as the current address,สถานที่ทำงานเป็นที่เดียวกับที่อยู่ปัจจุบัน
+PleaseEnterYourWorkplaceAddress,Please enter your workplace address,กรุณากรอกที่อยู่สถานที่ทำงาน
+PleaseSpecifyNameAndSurnameBeneficiary,Please specify the name and surname of the beneficiary,โปรดระบุ ชื่อ นามสกุล ผู้รับผลประโยชน์
+NotHave,Not Have,ไม่มี
+YesSpecify,have (Specify),มี (ระบุ)
+FundDetails,Fund details,รายละเอียดกองทุน
+Recommend,Recommend,แนะนำ
+Factsheet,Factsheet,หนังสือชี้ชวน	
+ValueAsOfdate,Value as of date,	มูลค่า ณ วันที่่
+Presentvalue,Present value,มูลค่าปัจจุบัญ	
+InvestmentAmount,Investment Amount,จำนวนการลงทุน	
+ThereThisStrategy,There's a strategy.,มีกลยุทธ์แล้ว
+DigitalAssetsAndinvestments,Digital assets and investments,สินทรัพย์ดิจิทัลและการลงทุน	
+Trigger3MT3,What does Trigger 3 (M-T3) capital management strategy invest in?,กลยุทธ์จัดการเงินทุน Trigger 3 (M-T3) ลงทุนในอะไร
+WhatFundUnvest,What does __ capital management strategy invest in?,กลยุทธ์จัดการเงินทุน __ ลงทุนในอะไร
+Overview,Overview,ภาพรวม
+Bath,THB,บาท
+NavChange,% NAV Change,% เปลี่ยนแปลง
+InvestOverview,Investment Overview,ภาพรวมการลงทุน
+InvestThisStrategy,Invest,ลงทุนกลยุทธ์นี้
+FillInvestment,Fill in your details to receive investment advice.,กรอกรายละเอียดเพื่อรับคำแนะนำการลงทุน
+Increase,Increase,เพิ่มทุน
+Shuffle,Shuffle,สับเปลี่ยน
+Capitalreduction,Reduce,ลดทุน
+Reduction,Reduction,ลดทุน
+details,Details,รายละเอียด
+Proportion,Proportion,สัดส่วน
+ExampleProportion,Example of investment proportion,ตัวอย่างสัดส่วนการลงทุน
+ExampleAssetProportion,Example of asset proportion,ตัวอย่างสัดส่วนของสินทรัพย์
+Exampleofproportion,*Investment proportion is only an example. The company will make adjustments as appropriate.,*สัดส่วนการลงทุนเป็นเพียงตัวอย่างเท่านั้น โดยบริษัทจะมีการปรับเปลี่ยนตามความเหมาะสม	
+Risk,Risk,ความเสี่ยง
+StrategyRisk,Strategy Risk,ความเสี่ยงในกลยุทธ์
+RisksManagementStrategies,Risks in Capital Management Strategies,ความเสี่ยงในกลยุทธ์จัดการเงินทุน
+Note,Note,หมายเหตุ
+Fee,Fee,ค่าธรรมเนียม
+InformationServiceDetails,Information and service details,ข้อมูลและรายละเอียดการให้บริการ
+IncreaseStrategicCapital,Increase strategic capital,เพิ่มทุนกลยุทธ์
+FeeForCapitalIncrease,Fee for capital increase,ค่าธรรมเนียมในการเพิ่่มทุน	
+Warning,Warning,คําเตือน	
+AccountNotMatch ,The account name and ID card must match. If not the company reserves the right toRefusal of entry.,ชื่อบัญชีกับบัตรประชาชนต้องตรงกันหากไม่ตรงบริษัทขอสงวนสิทธิ์ในการปฏิเสธรายการ 
+QRCode,QR Code,QR Code	
+Confirmtheincreaseininvestmentamount,Confirm the increase in investment amount.,ยืนยันการเพิ่มจํานวนลงทุน	
+transfermoney,Transfer,โอนเงิน	
+Ifyouincreasedecrease,If you increase/decrease capital before 2:00 p.m. you will receive the transaction at the price of that day (Date T). If you confirm capital increase/decrease after 2:00 p.m. onwards you will receive the transaction at the price of the next business day (date T+1).,หากท่านเพิ่ม/ลดทุนในช่วงก่อนเวลา 14:00 น. ท่านจะได้รับการทํารายการในราคาของวันนั้น (วันที่ T) หากท่านยืนยันการเพิ่ม/ลดทุนหลัง 14:00 น. เป็นต้นไป ท่านจะได้รับการทํารายการในราคาของวันทําการถัดไป (วันที่ T+1)
+Currency,Currency.,สกุลเงิน
+Waitingforpayment,Waiting for payment.,รอชำระเงิน	
+Totalamounttobepaid,Total amount to be paid,ยอดที่ต้องชําระ
+ScanQRCodetopay,Scan QR Code to pay,สแกน QR Code เพื่อชําระเงิน	
+QRCodeexpires at,QR Code expires at,QR Code จะหมดอายุตอน  	
+Amount,Amount,จํานวนเงิน	
+Paymentdate,Payment date,วันที่ชําระ	
+Effectivedate,Effective date,วันที่มีผล	
+Thainame,Thai name,ชื่อไทย
+Thailastname,Thai last name,นามสกุลไทย	
+Englishname,English name,ชื่ออังกฤษ	
+DateMonthYearofbirth,Date/Month/Year of birth,วัน / เดือน / ปีเกิด	
+AddressaccordingtoIDcard,Address according to ID card,ที่อยู่ตามบัตรประชาชน	
+Currentaddress,Current address,ที่อยู่ปัจจุบัน	
+Acceptablerisklevel,Acceptable risk level,ระดับความเสี่ยงที่รับได้	
+Riskdetails,Risk details,รายละเอียดความเสี่ยง	
+Savechanges,Save changes.,บันทึกการเปลี่ยนแปลง	
+BankAccountSetting,Bank Account Setting,การตั้งค่าบัญชีธนาคาร	
+Bankaccountinformation,Bank account information,ข้อมูลบัญชีธนาคาร	
+Editbankaccount,Edit bank account,แก้ไขบัญชีธนาคาร	
+Bankaccountpassbookpage,Bank account passbook page,หน้าสมุดบัญชีธนาคาร	
+Identificationdocument,Identification document with signature and bank identification with account number,เอกสารยืนยันตัวตันพร้อมลายเซ็นและระบุธนาคารพร้อมเลขบัญชี	
+Image,Image,รูปภาพ	
+Camera,Camera,กล้อง	
+BankTranfer,Bank Tranfer,โอนไปยังธนาคาร	
+Evidenceoftransfer,Evidence of transfer,หลักฐานการโอน	
+Download,Download,ดาวน์โหลด	
+DateAndTimeOfcapitalincrease,Date and time of capital increase,วันเวลาที่เพิ่มทุน	
+Allinvested,All invested,ลงทุนอยู่ทั้งหมด	
+ReduceCapitalAmount,Reduce capital amount,ลดทุนจำนวน	
+ValueAmount,Value Amount,จำนวนมูลค่า	
+Capitalreductionfee,Capital reduction fee,ค่าธรรมเนียมในการลดทุน	
+Confirmreductionofinvestmentamount,Confirm reduction of investment amount,ยืนยันการลดจํานวนลงทุน	
+Dateandtimeofcapitalreduction,Date and time of capital reduction,วันเวลาที่ลดทุน	
+Switchstrategies,Switch strategies,	สับเปลี่ยนกลยุทธ์	
+Theaccountname,The account name and ID card must match. If not the company reserves the right to Refusal of entry.,ชื่อบัญชีกับบัตรประชาชนต้องตรงกันหากไม่ตรงบริษัทขอสงวนสิทธิ์ในการปฏิเสธรายการ
+Attachmoneytransferslip,Attach Slip,แนบสลิป	
+FileExtension,File extension,สกุลไฟล์	
+Limit,Limit,ไม่เกิน	
+confirmConfirm,Confirm,ยืนยัน
+Accountnumber,Account number,เลขที่บัญชี	
+Paymentmethod,Payment method,วิธีการชําระ	
+Paymentinformation,Payment information,ข้อมูลการชําระเงิน	
+timepay,23:59,23:59
+todaypay,today,ของวันนี้
+DownloadQRcode,Download QR code,ดาวน์โหลดรหัส QR	
+ConfirmQR,Confirm QR,ยืนยันQR	
+Amount,Amount (THB),จํานวน (บาท)	
+PaymentMethod,Payment Method,วิธีชำระเงิน
+StrategyChangeOut,Strategy Change Out,กลยุทธเปลี่ยนออก
+StrategyChangeInto,Strategy to change into,กลยุทธ์เปลี่ยนเข้า
+ConfirmStrategySwitchOut,Confirm strategy switch out,ยืนยันการสับเปลี่ยนกลยุทธ์ออก
+TransactionDate,Transaction Date,วันที่ทำธุรกรรม
+TotalUnit,Total Unit,หน่วยทั้งหมด	
+ReduceStrategicCapital,Reduce strategic capital,ลดทุนกลยทุธ์
+TransfertoBank,Transfer to bank,โอนไปยังธนาคาร
+SwitchStrategies,Switch Strategies,สับเปลี่ยนกลยุทธ์
+WaitingApprovedChangeOut,Waiting for approved to change out,รออนุมัติเปลี่ยนออก
+ApproveChangeOut,Approve Change Out,อนุมัติเปลี่ยนออก
+Successfully,Successfully,ทำรายการสำเร็จ
+WaitingApprovedChangeIn,Waiting for Approved to change in,รออนุมัติเปลี่ยนเข้า
+ViewhistoryTransactions,History Transactions,ประวัติทำรายการ
+Approved,Approved,อนุมัติ
+Payment,Payment,ชำระเงิน
+TotalAmountPaid,Total Amount Paid,ยอดที่ต้องชำระ
+ScanQRCodePay,Scan QR Code to pay,สแกน QR Code เพื่อชำระเงิน
+Profit,ROI Chart,ผลตอบแทน
+Baht,baht,บาท
+TotalValue,Total value,มูลค่ารวม
+CostValue,Cost value,มูลค่าต้นทุน
+ProfitFromCosts,Profit/Loss,กำไร/ขาดทุน
+TotalPl,%Profit/Loss,%กำไร/ขาดทุน
+strategychangeinto,Strategy to change into,กลยุทธเปลี่ยนเข้า	
+Minimum,Minimum,ขั้นต่ํา	
+Maximum,Maximum,สูงสุด	
+Numberofunits,Number of units,จํานวนหน่วย	
+Unitprice,Unit price,ราคาต่อหน่วย	
+PerformanceFee,Performance Fee,ค่าธรรมเนียมดำเนินการ	
+SwitchInFee,Switch In Fee,ค่าธรรมเนียมเปลี่ยนเข้า	
+Confirmtransaction,Confirm transaction,	ยืนยันการทำธุรกรรม	
+confirmtocancelthetransaction,Do you want to confirm to cancel the transaction?,ท่านต้องการยืนยันที่จะยกเลิกการทำรายการหรือไม่	
+Tradinghistory,Trading history,ประวัติการซื้อขาย	
+SelectReportReleaseDate,Select report release date,เลือกวันที่ออกรายงาน
+InvestmentInformation,Investment information,ข้อมูลการลงทุน
+NoTransactionHistoryFound,No transaction history found,ไม่พบประวัติการทำรายการ
+PleaseCreateYourInvestment,Please create your investment,กรุณาสร้างการลงทุนของคุณ
+StartInvestingWithUs,Start investing with us,เริ่มลงทุนกับเรา
+CompareStrategies,Compare strategies,เปรียบเทียบกลยุทธ์
+ListStrategiesCompared,List of strategies compared,รายการกลยุทธ์ที่เปรียบเทียบม
+Fund,Fund,กองทุนที่
+SelectFund,Select Fund,เลือกกลยุทธ์ที่	
+status,status,สถานะ	
+Openstrategy,Open strategy,เปิดกลยุทธ์	
+Closestrategy,Close strategy,ปิดกลยุทธ์	
+ComparisonTable,Comparison table,ตารางเปรียบเทียบ
+Strategydetails,Strategy details,รายละเอียดกลยุทธ์	
+Managedby,Managed by,บริหารโดย	
+Strategytype,Strategy type,ประเภทกลยุทธ์	
+Riskvalue,Risk value,ค่าความเสี่ยง	
+startingprice,starting price,ราคาเริ่มต้น	
+Currencypolicy,Currency policy,นโยบายค่าเงิน	
+Initialfeecapital,Initial fee/capital increase,ค่าธรรมเนียมแรกเข้า/เพิ่มทุน	
+Capitalreductionfee,Capital reduction fee ,ค่าธรรมเนียมการลดทุน 
+fromprofits,(from profits),(จากผลกำไร)	
+TotalStrategyCost,Total Strategy Cost,ค่าใช้จ่ายกลยุทธ์รวม	
+MinimumInitialInvestment,Minimum initial investment,ลงทุนครั้งแรกขั้นต่ำ	
+MinimumNextInvestment,Minimum next investment,ลงทุนครั้งต่อไปขั้นต่ำ
+StrategyRegistrationDate,Strategy registration date,วันที่จดทะเบียนกลยุทธ์	
+NetAssetValue,Net asset value,	มูลค่าทรัพย์สินสุทธิ	
+DuplicatePincode,Duplicate Pincode,รหัส Pincode ซ้ำกัน
+Open,Open,เปิด
+AddressAccordingIdCard,Address according to ID card,ที่อยู่ตามบัตรประชาชน

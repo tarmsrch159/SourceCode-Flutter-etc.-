@@ -1,0 +1,11 @@
+{
+  "item": {
+    "shiftId": 9999999999,
+    "shiftName": "shiftName shiftName",
+    "hour": 2,
+    "in1": "08:00",
+    "out1": "12:00",
+    "in2": "13:00",
+    "out2": "18:00"
+  }
+}

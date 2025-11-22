@@ -1,0 +1,34 @@
+About Webview
+	Webview แสดงแค่content
+
+merkle API 
+	-API สำหรับ fetch ข่าว 
+	** กุลยุทธ์แนะนำ
+		-API Graph หมายเหตุ ตาม Period
+		- API Graph plot กราฟใน card
+	-API สำหรับ coin
+		ใช้ https://cryptorank.io/
+
+User API
+	- Favorite สำหรับ user ที่กดไว้ใน web
+
+POrtfolio API
+	- Period default สำหรับ chart
+
+รายงานการเดินบัญชี API
+	-[
+    {
+        "month": 4,
+        "year": "2024"
+    },
+    {
+        "month": 3,
+        "year": "2024"
+    }
+]
+{ "monthYearsList": [ { "month": 4, "year": "2024" }, { "month": 3, "year": "2024" } ] }
+
+
+Data Merkle
+	- data ของ ราคา NAV มีหลังบ้าน
+	

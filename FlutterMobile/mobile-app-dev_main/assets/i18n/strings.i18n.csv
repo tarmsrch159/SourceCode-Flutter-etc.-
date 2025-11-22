@@ -1,0 +1,153 @@
+,en,th,lo,mm,cb,vn
+LoginToYourAccount,Login to your Account,ลงชื่อเข้าใช้ระบบ,ເຂົ້າ​ສູ່​ລະ​ບົບ​,Login to your Account,Login to your Account,Login to your Account
+Username,Username,ชื่อผู้ใช้,ຊື່ຜູ້ໃຊ້,Username,Username,Username
+Password,Password,รหัสผ่าน,ລະຫັດຜ່ານ,Password,Password,Password
+Login,Login,เข้าสู่ระบบ,ເຂົ້າ​ສູ່​ລະ​ບົບ,Login,Login,Login
+Home,Home,หน้าหลัก,ຫນ້າທໍາອິດ,Home,Home,Home
+LeaveOnline,Leave Online,ระบบลา,ອອກຈາກລະບົບ,Leave Online,Leave Online,Leave Online
+ForgotAttendance,Forgot Attendance,ใบลืมรูดบัตร,ລືມຮູດບັດ,Forgot Attendance,Forgot Attendance,Forgot Attendance
+TravelAllowance,Travel / Allowance,เดินทาง/เบี้ยเลี้ยง,ການເດີນທາງ/ເງິນອຸດໜູນ,Travel / Allowance,Travel / Allowance,Travel / Allowance
+EpaySlip,E-Pay Slip,สลิปเงินเดือน,ໃບປະກາດເງິນເດືອນ,E-Pay Slip,E-Pay Slip,E-Pay Slip
+Attendance,Attendance,เวลาเข้างาน,ເວລາເຮັດວຽກ,Attendance,Attendance,Attendance
+Role,Role,งานที่รับผิดชอบ,ວຽກງານທີ່ຮັບຜິດຊອບ,Role,Role,Role
+PMS,PMS,ผลประเมิน,ຜົນການປະເມີນຜົນ,PMS,PMS,PMS
+Performance,Performance,ประสิทธิภาพ,ປະສິດທິພາບ,Performance,Performance,Performance
+TaskList,TaskList,งานที่ต้องทำ,ວຽກທີ່ຕ້ອງເຮັດ,TaskList,TaskList,TaskList
+ViewAll,ViewAll,ดูทั้งหมด,ເບິ່ງ​ທັງ​ຫມົດ,ViewAll,ViewAll,ViewAll
+Todo,TODO,TODO,TODO,TODO,TODO,TODO
+Doing,DOING,DOING,DOING,DOING,DOING,DOING
+Done,DONE,DONE,DONE,DONE,DONE,DONE
+Personal,Personal,พนักงาน,ລູກ​ຈ້າງ,Personal,Personal,Personal
+PersonalInfo,Personal Info,ข้อมูลพนักงาน,ຂໍ້ມູນພະນັກງານ,Personal Info,Personal Info,Personal Info
+RoleAndResponsible,Role and Responsible,หน้าที่ความรับผิดชอบ,ຄວາມຮັບຜິດຊອບ,Role and Responsible,Role and Responsible,Role and Responsible
+AttendanceSummary,Attendance Summary,สรุปวันทำงาน,ສະຫຼຸບມື້ເຮັດວຽກ,Attendance Summary,Attendance Summary,Attendance Summary
+Potential,Potential,สมรรถนะ,ຄວາມອາດສາມາດ,Potential,Potential,Potential
+NineBox,9 Box,9 Box,9 Box,9 Box,9 Box,9 Box
+WorkingDetail,WorkingDetail,รายละเอียดการเข้างาน,ລາຍລະອຽດການເຂົ້າຮ່ວມ,WorkingDetail,WorkingDetail,WorkingDetail
+ActualAbsentDay,Actual Absent Day,จำนวนวันที่ขาดงาน,ຈຳນວນມື້ທີ່ຂາດວຽກ,Actual Absent Day,Actual Absent Day,Actual Absent Day
+ActualLeaveDay,Actual Leave Day,จำนวนวันที่ลา,ຈຳນວນມື້ອອກ,Actual Leave Day,Actual Leave Day,Actual Leave Day
+ActualLateDay,Actual Late Day,จำนวนวันที่สาย,ຈຳນວນມື້ຊ້າ,Actual Late Day,Actual Late Day,Actual Late Day
+ActualWorkingDay,Actual Working Day,จำนวนวันที่ทำงานจริง,ຈໍານວນມື້ເຮັດວຽກຕົວຈິງ,Actual Working Day,Actual Working Day,Actual Working Day
+TotalWorkingDay,Total Working Day,จำนวนวันที่ต้องทำงาน,ຈໍານວນມື້ທີ່ຈະເຮັດວຽກ,Total Working Day,Total Working Day,Total Working Day
+KpiType,KPIs Type,ประเภทตัวชี้วัด,ປະເພດເມຕຣິກ,KPIs Type,KPIs Type,KPIs Type
+KpiAssessmentProportion,KPIs Assessment Proportion,สัดส่วนการประเมินผลตัวชี้วัด,ອັດຕາສ່ວນຂອງຕົວຊີ້ວັດການປະເມີນຜົນ,KPIs Assessment Proportion,KPIs Assessment Proportion,KPIs Assessment Proportion
+CompetencyType,Competency Type,ประเภทสมรรถนะ,ປະເພດການປະຕິບັດ,Competency Type,Competency Type,Competency Type
+CompetencyList,Competency List,รายการสมรรถนะ,ລາຍການປະສິດທິພາບ,Competency List,Competency List,Competency List
+PerformanceAndPotential,Performance &  Potential,ประสิทธิภาพ &  สมรรถนะ,ປະສິດທິພາບ & ປະສິດທິພາບ,Performance &  Potential,Performance &  Potential,Performance &  Potential
+HumanResource,Human Resource,ฝ่ายบุคคล,ພະແນກຊັບພະຍາກອນມະນຸດ,Human Resource,Human Resource,Human Resource
+TimeAttendance,Time Attendance,การลงเวลา,ສະແຕມເວລາ,Time Attendance,Time Attendance,Time Attendance
+LeaveOnlineList,Leave Online List,รายการที่ลา,ອອກຈາກລາຍການ,Leave Online List,Leave Online List,Leave Online List
+To,to,ถึง,ກັບ,to,to,to
+Remark,Remark,หมายเหตุ,ຫມາຍ​ເຫດ,Remark,Remark,Remark
+Filter,Filter,ตัวกรอง,ການກັ່ນຕອງ,Filter,Filter,Filter
+CreateDate,Create Date,วันที่สร้าง,ວັນທີສ້າງ,Create Date,Create Date,Create Date
+Status,Status,สถานะ,ສະຖານະ,Status,Status,Status
+LeaveType,Leave Type,ประเภทการลา,ອອກຈາກປະເພດ,Leave Type,Leave Type,Leave Type
+LeaveDetail,LeaveDetail,รายละเอียดการลา,ອອກຈາກລາຍລະອຽດ,LeaveDetail,LeaveDetail,LeaveDetail
+DateTime,DateTime,วันเวลา,ວັນທີແລະເວລາ,DateTime,DateTime,DateTime
+ViewLeaveRemain,View Leave Remain,ดูวันลาคงเหลือทั้งหมด,ເບິ່ງວັນອອກເດີນທາງທີ່ຍັງເຫຼືອທັງໝົດ,View Leave Remain,View Leave Remain,View Leave Remain
+ShiftName,Shift Name,กะการทำงาน,ປ່ຽນວຽກ,Shift Name,Shift Name,Shift Name
+LeaveFormat,Leave Format,สถานะการลา,ອອກຈາກສະຖານະ,Leave Format,Leave Format,Leave Format
+StartTimeAndEndTime,Start Time/End Time,เวลาเริ่มต้น / เวลาสิ้นสด,ເວລາເລີ່ມຕົ້ນສົດ/ເວລາສິ້ນສຸດ,Start Time/End Time,Start Time/End Time,Start Time/End Time
+Hour,Hour,ช.ม.,ສັງເກດເບິ່ງ.,Hour,Hour,Hour
+Minute,Minute,นาที,ນາທີ,Minute,Minute,Minute
+TimeHour,Time (Hour),เวลา (ช.ม.),ເວລາ (ຊົ່ວໂມງ),Time (Hour),Time (Hour),Time (Hour)
+TotalTimeDay,Total Time (Day),เวลารวม (วัน),ເວລາທັງໝົດ (ມື້),Total Time (Day),Total Time (Day),Total Time (Day)
+Remark,Remark,หมายเหตุ,ຫມາຍ​ເຫດ​,Remark,Remark,Remark
+AttachFIle,Attach FIle,แนบไฟล์,ແນບໄຟລ໌,Attach FIle,Attach FIle,Attach FIle
+Submit,Submit,ส่งอนุมัติ,ສົ່ງການອະນຸມັດ,Submit,Submit,Submit
+Annualleave,Annual leave,ลาพักร้อน,ພັກຜ່ອນປະຈຳປີ,Annual leave,Annual leave,Annual leave
+LeaveOverview,Leave Overview,ภาพรวมการลา,ອອກຈາກພາບລວມ,Leave Overview,Leave Overview,Leave Overview
+Month,Month,เดือน,ເດືອນ,Month,Month,Month
+LeaveDetail,Leave Detail,รายละเอียดการลา,ອອກຈາກລາຍລະອຽດ,Leave Detail,Leave Detail,Leave Detail
+RequestDate,Request Date,วันที่ร้องขอ,ວັນທີຮ້ອງຂໍ,Request Date,Request Date,Request Date
+LeaveDate,Leave Date,วันที่ลา,ອອກວັນທີ,Leave Date,Leave Date,Leave Date
+Approval,Approval,ผู้อนุมัติ,ຜູ້ອະນຸມັດ,Approval,Approval,Approval
+MonthPeriod,Month Period,ช่วงเดือน,ໃນລະຫວ່າງເດືອນ,Month Period,Month Period,Month Period
+Actual,Actual,จำนวนที่ทำงานจริง,ຈໍານວນຄົນທີ່ເຮັດວຽກຕົວຈິງ,Actual,Actual,Actual
+Working,Working,จำนวนที่ต้องทำงาน,ຈໍານວນການເຮັດວຽກ,Working,Working,Working
+Day,Day,วัน,ມື້,Day,Day,Day
+TaskType,Task Type,ประเภทงาน,ປະເພດຂອງການເຮັດວຽກ,Task Type,Task Type,Task Type
+All,All,ทั้งหมด,ທັງໝົດ,All,All,All
+Leave,Leave,ใบลา,ຝາກຈົດໝາຍ,Leave,Leave,Leave
+RecieveDate,Receive Date,วันที่รับงาน,ວັນທີຮັບວຽກ,Receive Date,Receive Date,Receive Date
+Approve,Approve,อนุมัติ,ອະນຸມັດ,Approve,Approve,Approve
+NotApprove,Not Approve,ไม่ อนุมัติ,ບໍ່ໄດ້ຮັບການອະນຸມັດ,Not Approve,Not Approve,Not Approve
+Setting,Setting,ตั้งค่า,ຕັ້ງ​ຄ່າ,Setting,Setting,Setting
+ChangeLanguage,Change Language,เปลี่ยนภาษา,ປ່ຽນ​ພາ​ສາ,Change Language,Change Language,Change Language
+PersonalInformation,Personal Information,ข้อมูลส่วนตัว,ຂໍ້​ມູນ​ສ່ວນ​ຕົວ,Personal Information,Personal Information,Personal Information
+Picture,Picture,รูปภาพ,ຮູບ,Picture,Picture,Picture
+Position,Position,ตำแหน่งงาน,ຕໍາແໜ່ງວຽກ,Position,Position,Position
+BOD,BOD,ผู้บริหาร,ຜູ້ບໍລິຫານ,BOD,BOD,BOD
+Division,Division,ส่วนงาน,ພະແນກ,Division,Division,Division
+Department,Department,ฝ่าย,ຝ້າຍ,Department,Department,Department
+Function,Function,แผนก,ພະແນກ,Function,Function,Function
+SubFunction,Sub Function,สังกัด,ພັນທະມິດ,Sub Function,Sub Function,Sub Function
+JobLevel,JobLevel,ระดับพนักงาน,ລະດັບພະນັກງານ,JobLevel,JobLevel,JobLevel
+ServiceYear,Service Year (Y:M:D),อายุงาน (ปี:เดือน:วัน),ປີຮັບໃຊ້ (ປີ: ເດືອນ: ມື້),Service Year (Y:M:D),Service Year (Y:M:D),Service Year (Y:M:D)
+MenuHome,Home,Home,Home,Home,Home,Home
+MenuPersonal,Personal,Personal,Personal,Personal,Personal,Personal
+MenuHr,HR,HR,HR,HR,HR,HR
+MenuEFrom,E-Form,E-Form,E-Form,E-Form,E-Form,E-Form
+MenuTask,Task,Task,Task,Task,Task,Task
+PotentialAndPerformance,Potential & Performance,"สมรรถนะ & ประสิทธิภาพ ",ປະສິດທິພາບ & ປະສິດທິພາບ,Potential & Performance,Potential & Performance,Potential & Performance
+ApproveTask,Approve Task,อนุมัติงาน,ອະນຸມັດໜ້າວຽກ,Approve Task,Approve Task,Approve Task
+DataNotFound,Data not found,ไม่พบข้อมูล,Data not found,Data not found,Data not found,Data not found
+LoginSuccessful,Login successful,เข้าสู่ระบบสำเร็จ,Login successful,Login successful,Login successful,Login successful
+InvalidLogin,Invalid login,การเข้าสู่ระบบไม่ถูกต้อง,Invalid login,Invalid login,Invalid login,Invalid login
+UsernameAndPasswordWereNotEntered,Username and password were not entered,ไม่ได้ป้อนชื่อผู้ใช้และรหัสผ่าน,Username and password were not entered,Username and password were not entered,Username and password were not entered,Username and password were not entered
+LoadingData,Loading data,กำลังโหลดข้อมูล,Loading data,Loading data,Loading data,Loading data
+SubmittingApproval,Submitting approval,กำลังส่งการอนุมัติ,Submitting approval,Submitting approval,Submitting approval,Submitting approval
+WantToSubmitSpproval,Want to submit approval?,ต้องการส่งการอนุมัติหรือไม่?,Want to submit approval?,Want to submit approval?,Want to submit approval?,Want to submit approval?
+Confirm,Confirm,ยืนยัน,Confirm,Confirm,Confirm,Confirm
+Cancel,Cancel,ยกเลิก,Cancel,Cancel,Cancel,Cancel
+AddAnAttachment,Add an attachment,เพิ่มไฟล์แนบ,Add an attachment,Add an attachment,Add an attachment,Add an attachment
+AddAnAttachmentDocument,Add an attachment document,เพิ่มไฟล์แนบเอกสาร,Add an attachment document,Add an attachment document,Add an attachment document,Add an attachment document
+AddAnAttachmentPicture,Add an attachment picture,เพิ่มไฟล์แนบรูปภาพ,Add an attachment picture,Add an attachment picture,Add an attachment picture,Add an attachment picture
+AlreadyApproved,Already approved,อนุมัติเรียบร้อย,Already approved,Already approved,Already approved,Already approved
+NotApproved,Not approved,ยกเลิก,Not approved,Not approved,Not approved,Not approved
+ApprovedOrNot,Approved or not?,ต้องการอนุมัติหรือไม่,Approved or not?,Approved or not?,Approved or not?,Approved or not?
+FailedToSendApproval,Failed to send approval,ส่งอนุมัติไม่สำเร็จ,Failed to send approval,Failed to send approval,Failed to send approval,Failed to send approval
+ApprovalHasBeenSent,Approval has been sent,ส่งการอนุมัติเรียบร้อยแล้ว,Approval has been sent,Approval has been sent,Approval has been sent,Approval has been sent
+TheFileSizeIsTooLarge,The file size is too large,ขนาดไฟล์ใหญ่เกินไป,The file size is too large,The file size is too large,The file size is too large,The file size is too large
+DownloadDocument,Download document,ดาวน์โหลดเอกสาร,ດາວໂຫລດເອກະສານ,Download document,Download document,Download document
+IAgreeToTheConditions,I agree to the conditions,ฉันยินยอมตามเงื่อนไข,I agree to the conditions,I agree to the conditions,I agree to the conditions,I agree to the conditions
+ChooseUpload,Choose Upload,เลือกอัปโหลด,Choose Upload,Choose Upload,Choose Upload,Choose Upload
+TakePhoto,Take Photo,ถ่ายรูป,Take Photo,Take Photo,Take Photo,Take Photo
+Document,Document,เอกสาร,Document,Document,Document,Document
+Gallery,Gallery,แกลเลอรี่,Gallery,Gallery,Gallery,Gallery
+CreatePINcode,Create PIN code,สร้าง PIN code,Create PIN code,Create PIN code,Create PIN code,Create PIN code
+EnterPINCode,Enter PIN code,ใส่ PIN code หลัก,Enter PIN code,Enter PIN code,Enter PIN code,Enter PIN code
+ConfirmPINCode,Confirm PIN code,ยืนยัน PIN code,Confirm PIN code,Confirm PIN code,Confirm PIN code,Confirm PIN code
+PINCodeNotMatchPleaseTryAgain,PIN code not match. Please try again,PIN code ไม่ตรงกัน โปรดลองอีกครั้ง,PIN code not match. Please try again,PIN code not match. Please try again,PIN code not match. Please try again,PIN code not match. Please try again
+DoYouIntendToUseThisPINCode,Do you intend to use this PIN code?,ท่านยืนที่จะใช้ PIN code นี้ใช่หรือไม่,Do you intend to use this PIN code?,Do you intend to use this PIN code?,Do you intend to use this PIN code?,Do you intend to use this PIN code?
+EmployeeDetails,Employee Details,รายละเอียดพนักงาน,Employee Details,Employee Details,Employee Details,Employee Details
+Back,Back,กลับไป,Back,Back,Back,Back
+PleaseFillInYourInformationCorrectly,Please fill in your information correctly,โปรดกรอกข้อมูลของท่านให้ถูกต้อง,Please fill in your information correctly,Please fill in your information correctly,Please fill in your information correctly,Please fill in your information correctly
+IncorrectInformation,Incorrect information,ข้อมูลไม่ถูกต้อง,Incorrect information,Incorrect information,Incorrect information,Incorrect information
+EmployeeId,Employee ID,รหัสพนักงาน,Employee ID,Employee ID,Employee ID,Employee ID
+EnterEmployeeID,Enter Employee ID,กรอกรหัสพนักงาน,Enter Employee ID,Enter Employee ID,Enter Employee ID,Enter Employee ID
+WorkStartDate,Work start date,วันที่เริ่มทำงาน,Work start date,Work start date,Work start date,Work start date
+IDCardNumber,ID card number,เลขบัตรประชาชน,ID card number,ID card number,ID card number,ID card number
+EnterIDCardNumber,Enter ID card number,กรอกเลขบัตรประชาชน,Enter ID card number,Enter ID card number,Enter ID card number,Enter ID card number
+DayMonthYear,Day/Month/Year,วัน/เดือน/ปี,Day/Month/Year,Day/Month/Year,Day/Month/Year,Day/Month/Year
+IDcard,ID Card,ปชช,ID Card,ID Card,ID Card,ID Card
+Birthday,Birthday,วันเกิด,Birthday,Birthday,Birthday,Birthday
+OTPConfirm,OTP Confirm,ยืนยัน OTP,OTP Confirm,OTP Confirm,OTP Confirm,OTP Confirm
+PleaseEnterYourVerificationCode,Please enter your verification code,กรุณาใส่รหัสยืนยันตัวตน,Please enter your verification code,Please enter your verification code,Please enter your verification code,Please enter your verification code
+PleaseEnterTheInternalCode,Please enter the internal code,กรุณากรอกรหัสภายใน,Please enter the internal code,Please enter the internal code,Please enter the internal code,Please enter the internal code
+minute,minute,นาที,minute,minute,minute,minute
+TheSpecifiedTimeHasExpiredPleaseGetNewCode,Time expired. Please get a new code,หมดเวลาที่กำหนด โปรดรับรหัสใหม่,Time expired. Please get a new code,Time expired. Please get a new code,Time expired. Please get a new code,Time expired. Please get a new code
+YouDidNotReceiveAnOTPcode,You did not receive an OTP code,ท่านไม่ได้รับรหัส OTP,You did not receive an OTP code,You did not receive an OTP code,You did not receive an OTP code,You did not receive an OTP code
+ResendOTP,Resend OTP,ส่ง OTP อีกครั้ง,Resend OTP,Resend OTP,Resend OTP,Resend OTP
+PINCode,PIN code,PIN code,PIN code,PIN code,PIN code,PIN code
+PinCodeIncorrectPleaseTryAgain,PIN code is incorrect. Please try again,PIN code ไม่ถูกต้อง กรุณาลองใหม่,PIN code is incorrect. Please try again,PIN code is incorrect. Please try again,PIN code is incorrect. Please try again,PIN code is incorrect. Please try again
+ChangePincode,Change PIN code,เปลี่ยน PIN code,Change PIN code,Change PIN code,Change PIN code,Change PIN code
+ChangePassword,Change Password,เปลี่ยนรหัสผ่าน,Change Password,Change password,Change Password,Change Password
+EnterCurrentPINCODE,Enter current PIN code,ใส่ PIN code ปัีจจุบัน,Enter current PIN code,Enter current PIN code,Enter current PIN code,Enter current PIN code
+EnterNewPINCODE,Enter a new PIN code,ใส่ PIN code ใหม่,Enter a new PIN code,Enter a new PIN code,Enter a new PIN code,Enter a new PIN code
+EnterTheNewPINCODEAgain,Enter the new PIN code again,ใส่ PIN code ใหม่อีกครั้ง,Enter the new PIN code again,Enter the new PIN code again,Enter the new PIN code again,Enter the new PIN code again
+Notification,Notification,การแจ้งเตือน,Notification,Notification,Notification,Notification
+UsernameNotFound,Username not found,ไม่พบชื่อผู้ใช้,Username not found,Username not found,Username not found,Username not found
+EmployeeCode,Employee Code,Employee Code,Employee Code,Employee Code,Employee Code,Employee Code
+IdKyc,ID,ปชช,ID,ID,ID,ID

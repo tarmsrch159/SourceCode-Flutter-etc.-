@@ -1,0 +1,3 @@
+Merkle Capital
+	- ใช้ Webview เป็นหลักใน liveness
+	- เลือกที่อยู่จากรหัสไปร์ษณีย์
